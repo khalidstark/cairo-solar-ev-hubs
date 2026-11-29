@@ -1,0 +1,301 @@
+{
+ "baseline": [
+  {
+   "budget_musd": 2,
+   "milp_sites": 15,
+   "milp_served": 18311.039999999997,
+   "naive_sites": 16,
+   "naive_served": 14192.64,
+   "uplift_pct": 29.01785714285714
+  },
+  {
+   "budget_musd": 5,
+   "milp_sites": 33,
+   "milp_served": 45619.20000000001,
+   "naive_sites": 40,
+   "naive_served": 34997.86577246645,
+   "uplift_pct": 30.348519811426854
+  },
+  {
+   "budget_musd": 8,
+   "milp_sites": 54,
+   "milp_served": 70456.32000000046,
+   "naive_sites": 64,
+   "naive_served": 48085.03441669576,
+   "uplift_pct": 46.52442460462729
+  },
+  {
+   "budget_musd": 12,
+   "milp_sites": 91,
+   "milp_served": 100235.52,
+   "naive_sites": 96,
+   "naive_served": 59147.057058222636,
+   "uplift_pct": 69.46831336228799
+  }
+ ],
+ "erlang": [
+  {
+   "tier": "S",
+   "utilisation": 0.3,
+   "dc_installed": 1,
+   "dc_needed_for_20pct_wait": 1,
+   "offered_load_erlangs": 0.14
+  },
+  {
+   "tier": "S",
+   "utilisation": 0.6,
+   "dc_installed": 1,
+   "dc_needed_for_20pct_wait": 2,
+   "offered_load_erlangs": 0.29
+  },
+  {
+   "tier": "S",
+   "utilisation": 1.0,
+   "dc_installed": 1,
+   "dc_needed_for_20pct_wait": 2,
+   "offered_load_erlangs": 0.48
+  },
+  {
+   "tier": "M",
+   "utilisation": 0.3,
+   "dc_installed": 2,
+   "dc_needed_for_20pct_wait": 2,
+   "offered_load_erlangs": 0.29
+  },
+  {
+   "tier": "M",
+   "utilisation": 0.6,
+   "dc_installed": 2,
+   "dc_needed_for_20pct_wait": 2,
+   "offered_load_erlangs": 0.58
+  },
+  {
+   "tier": "M",
+   "utilisation": 1.0,
+   "dc_installed": 2,
+   "dc_needed_for_20pct_wait": 3,
+   "offered_load_erlangs": 0.97
+  },
+  {
+   "tier": "L",
+   "utilisation": 0.3,
+   "dc_installed": 4,
+   "dc_needed_for_20pct_wait": 2,
+   "offered_load_erlangs": 0.7
+  },
+  {
+   "tier": "L",
+   "utilisation": 0.6,
+   "dc_installed": 4,
+   "dc_needed_for_20pct_wait": 4,
+   "offered_load_erlangs": 1.41
+  },
+  {
+   "tier": "L",
+   "utilisation": 1.0,
+   "dc_installed": 4,
+   "dc_needed_for_20pct_wait": 5,
+   "offered_load_erlangs": 2.35
+  }
+ ],
+ "battery_lp": [
+  {
+   "tariff": "flat 2.2 EGP",
+   "grid_cost_no_batt_usd": 61612.91947955391,
+   "saving_usd_yr": 0.0,
+   "batt_capex_usd": 62500,
+   "simple_payback_yr": null
+  },
+  {
+   "tariff": "illustrative TOU 0.5x night / 2x 18-23h",
+   "grid_cost_no_batt_usd": 69199.31616957393,
+   "saving_usd_yr": 5139.3557459188605,
+   "batt_capex_usd": 62500,
+   "simple_payback_yr": 12.161057356193131
+  }
+ ],
+ "phasing": [
+  {
+   "phase": 1,
+   "sites": 22,
+   "capex": 3790505.344141362,
+   "served": 37255.68
+  },
+  {
+   "phase": 2,
+   "sites": 23,
+   "capex": 3945351.9833723195,
+   "served": 33073.920000000006
+  },
+  {
+   "phase": 3,
+   "sites": 46,
+   "capex": 4254363.535113906,
+   "served": 29905.92
+  }
+ ],
+ "type_tier_npv": [
+  {
+   "host": "compound",
+   "tier": "L",
+   "n": 2,
+   "npv_solar": -55539.0,
+   "npv_nosolar": -17405.0,
+   "capex": 216553.0,
+   "margin": 23153.0
+  },
+  {
+   "host": "compound",
+   "tier": "M",
+   "n": 2,
+   "npv_solar": -60552.0,
+   "npv_nosolar": -22653.0,
+   "capex": 139913.0,
+   "margin": 11093.0
+  },
+  {
+   "host": "compound",
+   "tier": "S",
+   "n": 2,
+   "npv_solar": -42118.0,
+   "npv_nosolar": -26921.0,
+   "capex": 76919.0,
+   "margin": 4889.0
+  },
+  {
+   "host": "fuel",
+   "tier": "L",
+   "n": 5,
+   "npv_solar": -133081.0,
+   "npv_nosolar": -10286.0,
+   "capex": 316169.0,
+   "margin": 25331.0
+  },
+  {
+   "host": "fuel",
+   "tier": "M",
+   "n": 70,
+   "npv_solar": -33174.0,
+   "npv_nosolar": -14970.0,
+   "capex": 99692.0,
+   "margin": 9558.0
+  },
+  {
+   "host": "fuel",
+   "tier": "S",
+   "n": 70,
+   "npv_solar": -34435.0,
+   "npv_nosolar": -19239.0,
+   "capex": 70349.0,
+   "margin": 5053.0
+  },
+  {
+   "host": "hospital",
+   "tier": "L",
+   "n": 106,
+   "npv_solar": -62726.0,
+   "npv_nosolar": -12132.0,
+   "capex": 232113.0,
+   "margin": 24325.0
+  },
+  {
+   "host": "hospital",
+   "tier": "M",
+   "n": 106,
+   "npv_solar": -53614.0,
+   "npv_nosolar": -15685.0,
+   "capex": 133954.0,
+   "margin": 11259.0
+  },
+  {
+   "host": "hospital",
+   "tier": "S",
+   "n": 106,
+   "npv_solar": -35162.0,
+   "npv_nosolar": -19954.0,
+   "capex": 70960.0,
+   "margin": 5040.0
+  },
+  {
+   "host": "mall",
+   "tier": "L",
+   "n": 224,
+   "npv_solar": -85417.0,
+   "npv_nosolar": -9131.0,
+   "capex": 271897.0,
+   "margin": 26498.0
+  },
+  {
+   "host": "mall",
+   "tier": "M",
+   "n": 224,
+   "npv_solar": -50686.0,
+   "npv_nosolar": -12779.0,
+   "capex": 131445.0,
+   "margin": 11303.0
+  },
+  {
+   "host": "mall",
+   "tier": "S",
+   "n": 224,
+   "npv_solar": -32216.0,
+   "npv_nosolar": -17047.0,
+   "capex": 68474.0,
+   "margin": 5100.0
+  },
+  {
+   "host": "parking",
+   "tier": "L",
+   "n": 61,
+   "npv_solar": -137602.0,
+   "npv_nosolar": -11246.0,
+   "capex": 307782.0,
+   "margin": 23821.0
+  },
+  {
+   "host": "parking",
+   "tier": "M",
+   "n": 61,
+   "npv_solar": -63848.0,
+   "npv_nosolar": -15464.0,
+   "capex": 133708.0,
+   "margin": 9689.0
+  },
+  {
+   "host": "parking",
+   "tier": "S",
+   "n": 61,
+   "npv_solar": -37503.0,
+   "npv_nosolar": -19732.0,
+   "capex": 70771.0,
+   "margin": 4662.0
+  },
+  {
+   "host": "university",
+   "tier": "L",
+   "n": 37,
+   "npv_solar": -83815.0,
+   "npv_nosolar": -8843.0,
+   "capex": 272620.0,
+   "margin": 26579.0
+  },
+  {
+   "host": "university",
+   "tier": "M",
+   "n": 37,
+   "npv_solar": -52084.0,
+   "npv_nosolar": -14090.0,
+   "capex": 132590.0,
+   "margin": 11281.0
+  },
+  {
+   "host": "university",
+   "tier": "S",
+   "n": 37,
+   "npv_solar": -33649.0,
+   "npv_nosolar": -18359.0,
+   "capex": 69596.0,
+   "margin": 5066.0
+  }
+ ]
+}
