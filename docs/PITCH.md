@@ -1,7 +1,7 @@
 # Solar EV Hubs for Greater Cairo: pitch pack (Track 2, Home & Community EV Charging + Solar)
 
 ## 1. Problem
-Egypt's EV market is tiny but doubling (about 7,900 sold in 2025, ~18,500 licensed since 2021). Cairo's 457 mapped chargers are mostly 22 kW AC units in hotels and malls, 303 without an operator tag, only 95 with DC. Charging is concentrated where it is easy to install, not where drivers will need it, and grid power for fast charging adds load. Question: where should solar-canopy community hubs go, how big, and do they pay?
+Egypt's EV market is tiny but doubling (about 7,900 sold in 2025, ~18,500 licensed since 2021). Cairo's 457 mapped chargers have a median power of 44 kW, 303 have no operator tag, only 95 with DC. Charging is concentrated where it is easy to install, not where drivers will need it, and grid power for fast charging adds load. Question: where should solar-canopy community hubs go, how big, and do they pay?
 
 ## 2. Data (all real, see DATA_SOURCES.md)
 OSM Egypt (17,028 road ways, 950 parking lots, 1,039 malls and supermarkets, 408 hospitals/universities, 4,452 residential areas, 225 substations/plants, 307 power lines); TomTom EV Search (457 stations with connector kW) and Traffic Flow at 600 candidates; WorldPop (20.9 M people, 2,955 cells); PVGIS yield (54 points) and hourly series; Egyptian tariffs, fuel and fleet statistics from cited news. Not obtained: OpenChargeMap (key), Earth Engine building heights, medium-voltage grid, income statistics (proxy used).
@@ -32,7 +32,7 @@ Charging-as-a-service margin (about USD 0.05/kWh net), host revenue share 12%, P
 ## 6. Ten-minute video storyboard
 | Time | Scene | Content |
 |---|---|---|
-| 0:00-0:45 | Hook | Night-time map of Cairo; 457 charger dots, mostly clustered in New Cairo, Zamalek, Sheikh Zayed. "Where will the next 100,000 EVs charge?" |
+| 0:00-0:45 | Hook | Night-time map of Cairo; 457 charger dots, clustered in a few districts (check the map before recording). "Where will the next 100,000 EVs charge?" |
 | 0:45-1:45 | Problem and market | EV counts, tariff rise, petrol EGP 24; why solar canopy plus battery plus host load. |
 | 1:45-3:15 | Data | Layer-by-layer reveal in the app: roads, grid, parking lots, malls, WorldPop, TomTom flow; real counts on screen. Mention what was NOT available. |
 | 3:15-4:30 | Demand model | Heatmap toggle demand vs unserved; spatial-CV chart (AUC 0.88); honesty slide. |
