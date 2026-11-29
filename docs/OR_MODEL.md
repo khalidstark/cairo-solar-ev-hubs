@@ -25,7 +25,7 @@ Code: `scripts/07_optimise.py` (MILP, HiGHS via `scipy.optimize.milp`), `scripts
 This is a capacitated maximal covering / p-median hybrid with distance-weighted assignment. Because x is continuous, the integer part is only y (about 1,435 binaries); HiGHS solves each budget in 1-60 s, relative gap target 1%.
 
 ## 2. Pareto frontier
-Nine budgets (USD 0.5-30 M) x two objectives solved independently; the app's slider switches precomputed solutions. Coverage objective: 3.5% of residual demand served at USD 0.5 M, 51% at 8 M, 91% saturated at ~USD 20 M. Profit objective saturates at ~USD 12.5 M (about 56-62 hubs): beyond that extra sites lose money.
+Nine budgets (USD 0.5-30 M) x two objectives solved independently; the app's slider switches precomputed solutions. Coverage objective: about 3% of residual demand served at USD 0.5 M, 51% at 8 M, 91% saturated at ~USD 20 M. Profit objective saturates at ~USD 12.5 M (about 56-62 hubs): beyond that extra sites lose money.
 
 ## 3. Baseline comparison
 Naive baseline: rank sites by population within 3 km, build tier M until the budget is spent, then give it the *optimal* demand assignment (LP). The MILP serves **+29% (USD 2 M), +30% (5 M), +47% (8 M), +69% (12 M)** more kWh/day than the naive population ranking (`web/data/or_extras.json`). The gain comes from accounting for existing chargers (competition), capacity and tier mix.
