@@ -54,7 +54,7 @@ for (mode,b),sel in sols.items():
     res=[]
     for r in sel.itertuples():
         e=eval_site(r,r.served,A)
-        res.append(dict(cid=r.cid,tier=r.tier,kwp=round(r.kwp),batt=r.batt,served=round(r.served),capex=round(e["capex"]),npv=round(e["npv"]),irr=None if np.isnan(e["irr"]) else round(e["irr"],3),payback=None if np.isnan(e["payback"]) else round(e["payback"],1),co2_2030=round(e["co2"][3],1),rev_2030=round(e["rev"][3]),pv_share=round(e["pvshare"][3],2),pv_gwh=round(r.kwp*C.loc[r.cid,"pv_kwh_kwp"]/1000)))
+        res.append(dict(cid=r.cid,tier=r.tier,kwp=round(r.kwp),batt=r.batt,served=round(r.served),capex=round(e["capex"]),npv=round(e["npv"]),irr=None if np.isnan(e["irr"]) else round(e["irr"],3),payback=None if np.isnan(e["payback"]) else round(e["payback"],1),co2_2030=round(e["co2"][3],1),rev_2030=round(e["rev"][3]),pv_share=round(e["pvshare"][3],2),pv_mwh=round(r.kwp*C.loc[r.cid,"pv_kwh_kwp"]/1000)))
         allsites[r.cid]=1
     df=pd.DataFrame(res)
     pts=[(C.loc[c,"x"],C.loc[c,"y"]) for c in df.cid]; new=covered_pop(pts)|ex
