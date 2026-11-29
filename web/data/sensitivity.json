@@ -1,0 +1,86 @@
+{
+ "base_npv": -679043.9022763759,
+ "base_capex": 7975299.908238146,
+ "rows": [
+  {
+   "case": "Base",
+   "npv": -679043.9022763759,
+   "delta": 0
+  },
+  {
+   "case": "Demand -50% (slower EV adoption)",
+   "npv": -2434151.103149783,
+   "delta": -1755107.200873407
+  },
+  {
+   "case": "Demand -25%",
+   "npv": -1366348.0405435115,
+   "delta": -687304.1382671356
+  },
+  {
+   "case": "Demand +50%",
+   "npv": 106119.69468644555,
+   "delta": 785163.5969628214
+  },
+  {
+   "case": "Grid purchase price EGP 1.6/kWh",
+   "npv": 337472.8639212119,
+   "delta": 1016516.7661975878
+  },
+  {
+   "case": "Grid purchase price EGP 3.5/kWh",
+   "npv": -2881496.8957044813,
+   "delta": -2202452.9934281055
+  },
+  {
+   "case": "DC price -20% (price competition)",
+   "npv": -2653341.100262945,
+   "delta": -1974297.1979865693
+  },
+  {
+   "case": "AC+DC price +20%",
+   "npv": 1734464.4498969512,
+   "delta": 2413508.352173327
+  },
+  {
+   "case": "Capex +30%",
+   "npv": -3442148.816186805,
+   "delta": -2763104.913910429
+  },
+  {
+   "case": "Capex -30%",
+   "npv": 2084061.0116340544,
+   "delta": 2763104.9139104304
+  },
+  {
+   "case": "Discount rate 8%",
+   "npv": 1230831.0145332597,
+   "delta": 1909874.9168096357
+  },
+  {
+   "case": "Discount rate 18%",
+   "npv": -2623824.2894874276,
+   "delta": -1944780.3872110518
+  },
+  {
+   "case": "Host revenue share 0%",
+   "npv": 546621.3645734132,
+   "delta": 1225665.266849789
+  },
+  {
+   "case": "Host revenue share 25%",
+   "npv": -2006847.941363647,
+   "delta": -1327804.0390872713
+  },
+  {
+   "case": "EV fleet path 2x slower (mult halves)",
+   "npv": -471627.2271082602,
+   "delta": 207416.6751681157
+  },
+  {
+   "case": "EGP depreciates, tariffs lag: fx 70, prices fixed in EGP",
+   "npv": -2609230.768189276,
+   "delta": -1930186.8659129003
+  }
+ ]
+}

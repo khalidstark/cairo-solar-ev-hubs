@@ -10,11 +10,11 @@ A=dict(  # every number here is an ASSUMPTION unless a source is noted; see docs
  capex_ac=1500, capex_dc60=18000, capex_dc90=26000, capex_kwp=850, capex_kwh=250, # USD (ASSUMPTIONS, global ranges; PV ~1100 USD/kW Egypt market report)
  conn_fixed=8000, conn_per_m=4.0, xfmr_per_kw=60,
  opex_pct=0.025, fee_pct=0.05, host_share=0.12,
- disc=0.12, years=10, deg=0.005,
+ disc=0.12, years=12, deg=0.005,
  ef_grid=0.45,                   # tCO2/MWh (ASSUMPTION ~ IEA order of magnitude for gas-dominated Egypt grid)
  ice_kg_km=0.185, ev_kwh_km=0.18, petrol_egp_l=24.0, ice_l_km=0.08,   # petrol: Ahram Oct 2026
  fleet_now=11100, kwh_ev_day=2.2, # 18,500 EVs licensed 2021-25 (Majalla) x 60% Greater Cairo (assumption); 30% of ~7 kWh/day via public
- mult={2026:1.6,2027:2.4,2028:3.6,2029:5.2,2030:7.5,2031:9.4,2032:11.7,2033:14.6,2034:18.3,2035:22.9,2036:28.6},
+ mult={2026:1.6,2027:2.4,2028:3.6,2029:5.2,2030:7.5,2031:9.4,2032:11.7,2033:14.6,2034:18.3,2035:22.9,2036:28.6,2037:33.0,2038:37.0},
  umin=0.30,
 )
 TIERS={"S":dict(ac=2,dc=1,dckw=60,maxkwp=60,minkwp=20,batt=100),
@@ -77,3 +77,7 @@ def phi(Ld,cap,P=A):
     for t,y in enumerate(range(2027,2027+P["years"]),1):
         tot+=np.minimum(cap/Ld,P["mult"][y]/P["mult"][2030])/(1+P["disc"])**t
     return tot
+
+def terminal(kwp,P=A):
+    """end-of-horizon value of canopy PV: remaining life share of a 25-year asset, 50% haircut (ASSUMPTION)"""
+    return 0.5*max(0,1-P["years"]/25)*kwp*P["capex_kwp"]

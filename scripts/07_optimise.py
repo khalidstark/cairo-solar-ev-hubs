@@ -65,7 +65,7 @@ sim=simulate(cf.kwp.values,cf.batt.values,cf.Ld.values*1.0,cf.host.values,cf.pca
 cf["capex"]=[capex(dict(tier=r.tier,kwp=r.kwp,batt=r.batt,d_grid=r.d_grid)) for r in cf.itertuples()]
 cf["margin"]=margin_year(sim,cf.capex.values)
 cf["cap_kwh"]=cf.tier.map(lambda t:TIERS[t]["cap_kwh"]); cf["phi"]=phi(cf.Ld.values,cf.cap_kwh.values)
-cf["score"]=cf.margin*cf.phi-cf.capex
+cf["tv"]=[terminal(k) for k in cf.kwp]; cf["score"]=cf.margin*cf.phi-cf.capex+cf.tv/(1+A["disc"])**A["years"]
 nosol=cf[cf.sf==0].set_index(["cid","tier"])
 cf_s=cf[cf.sf>0]
 best=cf_s.loc[cf_s.groupby(["cid","tier"]).score.idxmax()].reset_index(drop=True)
@@ -92,7 +92,7 @@ def solve(budget,mode):
     umax=best.groupby("cid").unit_margin.max()
     for k,(s,j,a) in enumerate(xv):
         cvec[ny+k]=-(a if mode=="coverage" else umax[sites[s]]*K)
-    if mode=="profit": cvec[:ny]=opts.capex.values
+    if mode=="profit": cvec[:ny]=(opts.capex-opts.tv/(1+A["disc"])**A["years"]).values
     nrow=len(sites)*3+len(cells)+1
     M=lil_matrix((nrow,N)); lb=np.full(nrow,-np.inf); ub=np.zeros(nrow); r=0
     ysite={}
