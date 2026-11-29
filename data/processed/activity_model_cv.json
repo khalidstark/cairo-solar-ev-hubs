@@ -1,0 +1,27 @@
+{
+ "auc_gbm": 0.8756562291805463,
+ "auc_pop": 0.45753878366803086,
+ "auc_mall_compound": 0.7962691538974017,
+ "n_pos": 190,
+ "n_cells": 2955,
+ "importance": {
+  "compounds_s": 0.219,
+  "mall_s": 0.027,
+  "host_s": 0.032,
+  "fuel_s": 0.036,
+  "park_area_s": 0.11,
+  "hwy_len_s": 0.039,
+  "prim_len_s": 0.071,
+  "sec_len_s": 0.098,
+  "compounds": 0.045,
+  "mall": 0.004,
+  "host": 0.008,
+  "fuel": 0.06,
+  "park_area": 0.049,
+  "hwy_len": 0.035,
+  "prim_len": 0.036,
+  "sec_len": 0.034,
+  "pop": 0.051,
+  "pop_s": 0.048
+ }
+}
