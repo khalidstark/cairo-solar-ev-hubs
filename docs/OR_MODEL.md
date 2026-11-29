@@ -41,3 +41,28 @@ Fleet multiplier path (2027-2038) drives the yearly load; the 12 M max-coverage 
 
 ## Limits
 Euclidean distance with decay (no network routing), single demand scenario inside the MILP (scenarios are tested on the fixed portfolio), no grid-capacity constraint (MV network unmapped), no flow-capturing (no OD volumes).
+
+## 7. Hourly demand, queue-aware capacity and uncertainty (added 2026-11-30)
+Code: `scripts/hourly_demand.py` (hook), `10_conformal_demand.py`, `11_hourly_effects.py`, `12_hourly_milp.py`. Results: `data/processed/conformal_demand.json`, `hourly_effects.json`, `hourly_milp_summary.json`, `hourly_options.parquet`. Existing scripts 01-09 are unchanged.
+
+**Hourly hook (`hourly_demand.py`).** (a) Profiles: a fallback 24-h shape per host type (mall, hospital, university, compound, fuel, parking) mixed 50/50 with the earlier shared double-peak shape. **Every shape is an assumption built from dwell logic; none is measured.** (b) An adapter `PopAdapter` loads `/Users/khalid/projects/_shared_data/population/pop_api.py` when `READY` exists there; at the time of these runs READY did not exist, so all numbers below use the fallback (label `profile_source = fallback_assumption` is written into the JSON). (c) M(t)/M/c queue: piecewise-constant hourly arrival rate, Kolmogorov forward equations by matrix exponential, periodic steady state; verified against Erlang C for a constant rate (0.11837 vs 0.11837). (d) Battery/PV dispatch LP (HiGHS) against any hourly EV profile.
+
+**Peak-hour capacity constraint.** For site i, tier t: Qmax_it = largest daily kWh with P(wait in the worst hour) <= 20% (DC share 70%, 30 kWh, 35 min). Constraint 2 becomes sum_j x_ij <= min(cap_t, Qmax_it) y_it and constraint 3 uses the same capped capacity. Qmax (kWh/day): flat 8% peak S 253 / M 926 / L 2,597 against deliverable 444 / 887 / 2,154; host hourly shapes S 173-220, M 639-813, L 1,811-2,307. Tier S (1 DC) is therefore queue-limited even under the flat model. Per selected hub the script reports DC units needed for its served load at the 20% target.
+
+**Variants.** F = original; FQ = original economics plus queue cap under the flat peak (control); H = host hourly shapes plus queue cap. Solved with HiGHS, relative gap target 1%, 90 s limit, budgets USD 2/5/8/12 M.
+| Coverage, USD 8 M | hubs | served kWh/day | NPV of the portfolio (re-simulated) | gap |
+|---|---|---|---|---|
+| F | 58 | 72,801 | -1.14 M | 0.2% |
+| FQ | 54 | 73,244 | -1.09 M | 0.3% |
+| H | 46 | 72,455 | -1.16 M | 0.6% |
+MILP gaps are <= 0.9% for F and H and 1.7% for FQ at USD 12 M (time limit). Under F, 9 of 58 hubs at USD 8 M need more DC units than installed to meet the queue target; under FQ and H none do (the optimiser moves to bigger tiers, fewer hubs). A portfolio chosen under F and then re-assigned under H capacities serves 66.4 k kWh/day against 72.5 k for the H-optimal one (-8.4% at USD 8 M; -4.7% at 5 M; -22% at 12 M).
+*Baselines (H capacities):* the MILP's access-weighted coverage is +107-127% above the naive population-ranked tier-M portfolio and +28-45% above a served-per-capex greedy (+88-122% and +25-56% under F); in raw kWh served the MILP is +62-81% above naive (H), but only +11% and +22% above greedy at USD 8 and 12 M and **2-6% below greedy at USD 2-5 M**, because the MILP maximises distance-weighted coverage, not raw kWh. The profit-mode MILP objective (USD 2.9 M at 8 M under H) is a linearised value and overstates NPV; the re-simulated NPV of that portfolio is -0.71 M (-0.64 M under F), no site positive.
+
+**Ranking and economics (500 pre-selected sites, best tier, solar config).** Spearman F vs H 0.85, top-10 overlap 5, top-25 8, top-50 18. The control FQ vs H gives 0.97, 10, 23, 41, so almost all ranking movement comes from the queue cap on tier S, not from the shape. Median site NPV -34 k (F), -43 k (FQ), -49 k (H). Chargers-only: share of sites with NPV > 0 falls from 6.2% to 1.4%. Battery LP: unchanged, USD 0 saving under the flat tariff, USD 5.1 k/yr under the illustrative ToU (payback 12.2 y), identical across profiles because the battery can also serve the 180 kW flat host load.
+
+**Break-even (steady load, chargers only, 12 y, 12%).** 700 kWh/day for a 2-DC hub with the flat shape. With host hourly shapes: 700 for hospital/compound/fuel/parking, **910 for mall and university** (a 3rd DC is needed because Qmax of 2 DC is 639-654 kWh/day). Closed form, no canopy; the earlier repo numbers (550-1,200) used a different design.
+
+**Conformal demand intervals (`10_conformal_demand.py`).** See `docs/BUSINESS_MODEL.md` section "Uncertainty and hourly evidence". The calibration target is installed charger kW within 3 km, not demand. Spatial-block split conformal: 5 km blocks split 50/25/25 into train/calibration/test, 400 repeats.
+
+## Limits added
+The hourly shapes are assumptions; the M(t)/M/c cap uses DC sessions only (AC ignored, as before); capex of tiers is not re-sized to the queue (tiers S/M/L keep 1/2/4 DC); hub load is still a share of a 3.5 km reach that is not exclusive across hubs; MILP economics stay linear per kWh.
