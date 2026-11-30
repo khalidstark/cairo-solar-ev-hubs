@@ -1,21 +1,23 @@
 """Shared model: assumptions, hourly dispatch (vectorised over configs), financials."""
 import numpy as np, pandas as pd
-A=dict(  # every number here is an ASSUMPTION unless a source is noted; see docs/ASSUMPTIONS.md
- fx=53.8,                        # EGP/USD, NBE quote 15 Nov 2026 (arabfinance.com)
- price_ac=3.4, price_dc=6.55,    # EGP/kWh, Ministry of Electricity EV tariff Sept 2025 as reported by Ahram (13 Sep 2025)
- grid_cost=2.2,                  # EGP/kWh commercial grid purchase (ASSUMPTION; EgyptERA 2024 top bracket 1.80, indexed)
- host_pv_price=0.9,              # host buys PV kWh at 90% of grid_cost
+A=dict(  # tags: [V] verified by fetching the source on 2026-11-30, [R] reported in a cited article, [A] assumption. Full register: docs/ASSUMPTIONS.md
+ fx=54.7,                        # [V] EGP/USD mid-rate 54.69 on 2026-11-30 (open.er-api.com); CBE table 29 Nov 2026 gives 0.0183 USD/EGP (globalexchangerates.org/cb_eg)
+ price_ac=3.97, price_dc=7.67,   # [V] EGP/kWh retail, Infinity, Masrawy 2026-08-07 (page read); = 1.45 x and 2.8 x the 274 pt supply price (Decision 101/2025 caps, as reported)
+ grid_cost=2.74,                 # [V] EGP/kWh EV supply at low voltage = EgyptERA tariff from April 2026, "low voltage, other users" 274 pt/kWh (egyptera.org/en/TarrifApril2026.aspx)
+ host_tariff=2.79,               # [V] value: EgyptERA April 2026 commercial bracket above 1,000 kWh/month, 279 pt/kWh; [A] that every host is billed on it (MV hosts pay 255 pt)
+ host_pv_price=0.9,              # [A] host buys PV kWh at 90% of host_tariff
  export_value=0.0,
  dc_share=0.7,                   # share of kWh delivered via DC
- capex_ac=1500, capex_dc60=18000, capex_dc90=26000, capex_kwp=850, capex_kwh=250, # USD (ASSUMPTIONS, global ranges; PV ~1100 USD/kW Egypt market report)
+ capex_ac=1500, capex_dc60=18000, capex_dc90=26000, capex_kwp=850, capex_kwh=250, # [A] USD, no Egyptian installed price found
  conn_fixed=8000, conn_per_m=4.0, xfmr_per_kw=60,
  opex_pct=0.025, fee_pct=0.05, host_share=0.12,
  disc=0.12, years=12, deg=0.005,
- ef_grid=0.45,                   # tCO2/MWh (ASSUMPTION ~ IEA order of magnitude for gas-dominated Egypt grid)
- ice_kg_km=0.185, ev_kwh_km=0.18, petrol_egp_l=24.0, ice_l_km=0.08,   # petrol: Ahram Oct 2026
- fleet_now=11100, kwh_ev_day=2.2, # 18,500 EVs licensed 2021-25 (Majalla) x 60% Greater Cairo (assumption); 30% of ~7 kWh/day via public
+ ef_grid=0.563,                  # [V] tCO2e/MWh, Egypt 2025, lifecycle carbon intensity of electricity, Ember via Our World in Data (fetched 2026-11-30)
+ ice_kg_km=0.185, ev_kwh_km=0.18, petrol_egp_l=24.0, ice_l_km=0.08,   # [A] 8 l/100 km x 2.31 kg CO2/l tailpipe; [A] EV 0.18 kWh/km; [R] petrol EGP 24/l (Ahram)
+ fleet_now=11100, kwh_ev_day=2.2, # end-2025 stock: [R] 18,500 EVs licensed 2021-25 (Majalla) x [A] 60% in Greater Cairo; [A] 30% of ~7 kWh/day via public chargers
+ # [A] fleet multiplier on the end-2025 stock (2026 = 17,760 EVs, 2030 = 83,250); about 40% yearly sales growth, no published forecast behind it
  mult={2026:1.6,2027:2.4,2028:3.6,2029:5.2,2030:7.5,2031:9.4,2032:11.7,2033:14.6,2034:18.3,2035:22.9,2036:28.6,2037:33.0,2038:37.0},
- umin=0.30,
+ umin=0.30,                      # [A] minimum utilisation of a built hub in the MILP
 )
 TIERS={"S":dict(ac=2,dc=1,dckw=60,maxkwp=60,minkwp=20,batt=100),
        "M":dict(ac=4,dc=2,dckw=60,maxkwp=150,minkwp=50,batt=250),
@@ -55,7 +57,7 @@ def annual_econ(sim,P=A):
     """per-year USD from sim outputs (arrays)"""
     ev=sim["ev"]; rev_ev=ev*(P["dc_share"]*P["price_dc"]+(1-P["dc_share"])*P["price_ac"])/P["fx"]
     cost_grid=sim["grid_ev"]*P["grid_cost"]/P["fx"]
-    rev_host=(sim["pv_host"]+sim["bat_host"])*P["grid_cost"]*P["host_pv_price"]/P["fx"]
+    rev_host=(sim["pv_host"]+sim["bat_host"])*P["host_tariff"]*P["host_pv_price"]/P["fx"]
     rev_exp=sim["spill"]*P["export_value"]/P["fx"]
     return rev_ev,cost_grid,rev_host,rev_exp
 def margin_year(sim,cap,P=A):

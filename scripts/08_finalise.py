@@ -74,8 +74,8 @@ def port(Pm,ls=1.0,cs=1.0,sel=base):
 def mod(**kw): p=copy.deepcopy(A); p.update(kw); return p
 b0,cap0=port(A); sens=[dict(case="Base",npv=b0,delta=0)]
 cases=[("Demand -50% (slower EV adoption)",dict(),0.5,1),("Demand -25%",dict(),0.75,1),("Demand +50%",dict(),1.5,1),
- ("Grid purchase price EGP 1.6/kWh",dict(grid_cost=1.6),1,1),("Grid purchase price EGP 3.5/kWh",dict(grid_cost=3.5),1,1),
- ("DC price -20% (price competition)",dict(price_dc=6.55*0.8),1,1),("AC+DC price +20%",dict(price_dc=6.55*1.2,price_ac=3.4*1.2),1,1),
+ ("Supply price EGP 2.55/kWh (medium-voltage tariff)",dict(grid_cost=2.55),1,1),("Supply price EGP 3.5/kWh",dict(grid_cost=3.5),1,1),
+ ("DC price -20% (price competition)",dict(price_dc=A["price_dc"]*0.8),1,1),("AC+DC price +20%",dict(price_dc=A["price_dc"]*1.2,price_ac=A["price_ac"]*1.2),1,1),
  ("Capex +30%",dict(),1,1.3),("Capex -30%",dict(),1,0.7),("Discount rate 8%",dict(disc=0.08),1,1),("Discount rate 18%",dict(disc=0.18),1,1),
  ("Host revenue share 0%",dict(host_share=0.0),1,1),("Host revenue share 25%",dict(host_share=0.25),1,1),
  ("EV fleet path 2x slower (mult halves)",dict(mult={k:1+(v-1)/2 for k,v in A["mult"].items()}),1,1),
@@ -105,5 +105,5 @@ sub=gpd.read_parquet(P+"osm_power_pts.parquet"); sub=sub[sub.power.isin(["substa
 json.dump([dict(lon=round(g.x,5),lat=round(g.y,5),kind=k,v=str(v)) for g,k,v in zip(sub.geometry,sub.power,sub.voltage)],open("web/data/substations.json","w"))
 ln=gpd.read_parquet(P+"osm_power_lines.parquet"); ln=ln[ln.voltage.fillna("").str.contains("66000|220000|500000")]; ln["geometry"]=ln.geometry.simplify(0.0005)
 ln[["voltage","geometry"]].to_file("web/data/lines.geojson",driver="GeoJSON")
-json.dump(dict(total_2030=float(D.sum()),total_2026=float(D.sum()/7.5*1.6),existing_supply=float(S.sum()),residual=float(R.sum()),existing_mw=float(chg.kw.sum()/1000),n_existing=len(chg),assumptions={k:v for k,v in A.items() if k!="mult"},tiers=TIERS),open("web/data/meta.json","w"),default=float)
+json.dump(dict(flow_snapshot=Z.get("flow_snapshot"),exist_util=Z.get("exist_util"),stations_by_source=chg.src.value_counts().to_dict(),total_2030=float(D.sum()),total_2026=float(D.sum()/7.5*1.6),existing_supply=float(S.sum()),residual=float(R.sum()),existing_mw=float(chg.kw.sum()/1000),n_existing=len(chg),assumptions={k:v for k,v in A.items() if k!="mult"},tiers=TIERS),open("web/data/meta.json","w"),default=float)
 print("exported")

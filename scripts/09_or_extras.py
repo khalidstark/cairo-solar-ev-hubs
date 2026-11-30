@@ -68,7 +68,7 @@ def annual_cost(price,batt,days=range(0,365,5)):
     return sum(day_lp(d,price,site["kwp"],batt,site["L"],site["host"]) for d in days)*365/len(list(days))
 flat=np.full(24,A["grid_cost"]); tou=flat.copy(); tou[18:23]=A["grid_cost"]*2.0; tou[0:6]=A["grid_cost"]*0.5   # ILLUSTRATIVE TOU (Egypt has no commercial TOU for this class today)
 bt=[]
-for name,price in(("flat 2.2 EGP",flat),("illustrative TOU 0.5x night / 2x 18-23h",tou)):
+for name,price in((f"flat {A['grid_cost']} EGP",flat),("illustrative TOU 0.5x night / 2x 18-23h",tou)):
     c0=annual_cost(price,0.0); c1=annual_cost(price,250.0)
     sav=(c0-c1)/A["fx"]; bt.append(dict(tariff=name,grid_cost_no_batt_usd=c0/A["fx"],saving_usd_yr=sav,batt_capex_usd=250*A["capex_kwh"],simple_payback_yr=250*A["capex_kwh"]/sav if sav>0 else None))
     print(bt[-1])

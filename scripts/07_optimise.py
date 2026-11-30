@@ -8,7 +8,16 @@ P="data/processed/"; U=32636
 cells=gpd.read_parquet(P+"cells.parquet").to_crs(U); cells["x"]=cells.geometry.centroid.x; cells["y"]=cells.geometry.centroid.y
 chg=gpd.read_parquet(P+"chargers_all.parquet").to_crs(U)
 C=pd.read_parquet(P+"candidates_raw.parquet")
-fl=json.load(open("data/raw/tomtom/flow_cache.json"))
+# measured lot areas (satellite imagery), optional: cid,lot_m2,source
+if os.path.exists(P+"lots_satellite.csv"):
+    ls=pd.read_csv(P+"lots_satellite.csv").drop_duplicates("cid").set_index("cid"); m=C.cid.isin(ls.index)
+    C.loc[m,"lot_m2"]=C.loc[m,"cid"].map(ls.lot_m2).values; C.loc[m,"lot_src"]="satellite"; print("satellite lots applied",int(m.sum()))
+# TomTom flow: daytime snapshot (06_tomtom_flow.py) where present, else the older night snapshot; sites in neither stay empty (shown as n/a)
+fl=json.load(open("data/raw/tomtom/flow_cache.json")) if os.path.exists("data/raw/tomtom/flow_cache.json") else {}
+if os.path.exists("data/raw/tomtom/flow_cache_day.json"):
+    fd=json.load(open("data/raw/tomtom/flow_cache_day.json")); FLOW_META=fd.pop("_meta",{}); fl.update({k:v for k,v in fd.items() if "err" not in v})
+else: FLOW_META={}
+C["tt_src"]=C.cid.map(lambda k:"day" if (os.path.exists("data/raw/tomtom/flow_cache_day.json") and k in fd and "err" not in fd[k]) else ("night" if k in fl and "err" not in fl[k] else None))
 C["tt_frc"]=C.cid.map(lambda k:fl.get(k,{}).get("frc")); C["tt_free_kmh"]=C.cid.map(lambda k:fl.get(k,{}).get("freeFlowSpeed")); C["tt_cur_kmh"]=C.cid.map(lambda k:fl.get(k,{}).get("currentSpeed"))
 C["tt_ratio"]=C.tt_cur_kmh/C.tt_free_kmh
 pvg=pd.read_csv(P+"pvgis_yield_grid.csv")
@@ -44,6 +53,8 @@ def pairs(idx):
         out.append((js,np.exp(-d[js]/1500)*C.acc.values[i]))
     return out
 allp=pairs(range(len(C))); C["reach"]=[ (a*R[js]).sum() for js,a in allp]
+C[["cid","lat","lon","reach","acc","tt_src"]].to_csv(P+"reach_all.csv",index=False)   # used by 06_tomtom_flow.py to decide which sites to query
+if "--reach-only" in sys.argv: sys.exit(0)
 C=C.sort_values("reach",ascending=False).head(500).reset_index(drop=True); allp=pairs(range(len(C))); Cx=C[["x","y"]].values
 print("preselected",len(C),"reach median",C.reach.median().round())
 # ---------- configs: site x tier, choose battery option by annual margin - capex annuity
@@ -133,4 +144,5 @@ for mode in("coverage","profit"):
         sel=o[0]; sel['served']=pd.to_numeric(sel['served']).astype(float) if len(sel) else sel['served']; sols[(mode,b)]=sel
         if len(sel)==0: print(mode,b,'none selected'); continue
         print(f"{mode:8s} ${b:>4}M -> {len(sel):3d} sites, served {sel.served.sum():8.0f} kWh/d ({sel.served.sum()/R.sum()*100:4.1f}% of residual), capex {sel.capex.sum()/1e6:5.2f}M  {time.time()-t0:.0f}s",flush=True)
-import pickle; pickle.dump(dict(sols=sols,C=C,R=R,D=D,S=S,cells=cells,chg=chg,best=best),open(P+"solutions.pkl","wb"))
+import pickle; snap=(FLOW_META.get("started","")[:16].replace("T"," ")+" EET, daytime") if FLOW_META else "night of 2026-11-29"
+pickle.dump(dict(sols=sols,C=C,R=R,D=D,S=S,cells=cells,chg=chg,best=best,flow_snapshot=snap,exist_util=EXIST_UTIL),open(P+"solutions.pkl","wb"))

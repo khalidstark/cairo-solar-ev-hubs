@@ -125,7 +125,7 @@ res["context"] = dict(median_d_hat_2030=float((0.5 * C.reach).median()), p90_d_h
 price_flat = np.full(24, A["grid_cost"]); price_tou = price_flat.copy(); price_tou[18:23] *= 2.0; price_tou[0:6] *= 0.5
 L0 = 532.0; bl = {}
 for nm, shp in (("shared_EV_SHAPE", EV_SHAPE), ("hourly_peakiest_cluster", CENT[int(CENT.max(1).argmax())]), ("hourly_flattest_cluster", CENT[int(CENT.max(1).argmin())])):
-    for tn, pr in (("flat 2.2", price_flat), ("illustrative TOU", price_tou)):
+    for tn, pr in ((f"flat {A['grid_cost']}", price_flat), ("illustrative TOU", price_tou)):
         sav = hd.battery_value(pv, 150, 250, L0, shp, HOST_PROF["hospital"], pr) / A["fx"]
         bl[f"{nm}|{tn}"] = dict(saving_usd_yr=float(sav), payback_yr=float(250 * A["capex_kwh"] / sav) if sav > 1 else None)
 res["battery_lp_hourly"] = bl; print(json.dumps(bl, indent=1))
