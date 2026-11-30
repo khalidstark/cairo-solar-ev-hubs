@@ -19,12 +19,20 @@ for x in tt:
 tt=pd.DataFrame(rows)
 oc=gpd.read_parquet(P+"osm_chargers.parquet"); oc["geometry"]=oc.geometry.representative_point(); oc=oc[(oc.geometry.x>31.0)&(oc.geometry.x<31.9)&(oc.geometry.y>29.7)&(oc.geometry.y<30.3)]
 oc=pd.DataFrame(dict(src="osm",id=oc.osm_id,name=oc.name,brand=oc.operator,lat=oc.geometry.y,lon=oc.geometry.x,n_conn=pd.to_numeric(oc.capacity,errors="coerce").fillna(2),kw=np.nan,max_kw=np.nan,dc=0))
-ch=pd.concat([tt,oc],ignore_index=True)
+# Open Charge Map public export (scripts/02b_ocm_export.py), operational POIs in bbox
+om=pd.read_parquet(P+"ocm_bbox.parquet")
+om=pd.DataFrame(dict(src="ocm",id=om.id,name=om.name,brand=None,lat=om.lat,lon=om.lon,n_conn=om.n_conn,kw=om.kw.where(om.kw>0),max_kw=om.max_kw.where(om.max_kw>0),dc=om.dc))
+ch=pd.concat([tt,oc,om],ignore_index=True)
 chg=gpd.GeoDataFrame(ch,geometry=gpd.points_from_xy(ch.lon,ch.lat),crs=4326).to_crs(U)
-# dedupe OSM within 120 m of a TomTom station
+# dedupe: keep TomTom; add OSM not within 120 m of TomTom; add OCM not within 120 m of TomTom/OSM or of an OCM point already kept
 t=chg[chg.src=="tomtom"]; o=chg[chg.src=="osm"]
 keep=[not (t.distance(g)<120).any() for g in o.geometry]
-chg=pd.concat([t,o[keep]]); chg=gpd.GeoDataFrame(chg,crs=U)
+base=pd.concat([t,o[keep]]); kept=list(base.geometry); add=[]
+for i,g in chg[chg.src=="ocm"].geometry.items():
+    if min(g.distance(k) for k in kept)<120: continue
+    kept.append(g); add.append(i)
+print("OCM matched to an existing station within 120 m:",int((chg.src=="ocm").sum())-len(add),"new from OCM:",len(add))
+chg=pd.concat([base,chg.loc[add]]); chg=gpd.GeoDataFrame(chg,crs=U)
 chg["kw"]=chg.kw.fillna(22*chg.n_conn)
 chg.to_crs(4326).to_parquet(P+"chargers_all.parquet"); print("chargers",len(chg),chg.src.value_counts().to_dict())
 # ---- population -> 1 km grid
