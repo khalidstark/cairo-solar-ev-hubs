@@ -363,7 +363,7 @@ function renderVerdict() {
   const neg = sn.rows.filter(r => r.case !== 'Base' && r.npv < 0).sort((a, b) => a.npv - b.npv);
   const best = sn.rows.filter(r => r.case !== 'Base').sort((a, b) => b.delta - a.delta).slice(0, 3);
   $('#p-verdict').innerHTML = `
-  <div class="verdict-hero">${posBase ? `At base inputs the max-NPV plan clears its 12% hurdle by only <span>${fmtM(sn.base_npv)}</span> over 12 years.` : `At base inputs the portfolio loses <span>${fmtM(-sn.base_npv)}</span> over 12 years.`}</div>
+  <div class="verdict-hero">${posBase ? `At base inputs the max-NPV plan clears its 12% hurdle by only <span style="color:var(--good)">${fmtM(sn.base_npv)}</span> over 12 years.` : `At base inputs the portfolio loses <span>${fmtM(-sn.base_npv)}</span> over 12 years.`}</div>
   <p>On ${fmtM(sn.base_capex, 1)} of capital the NPV is ${fmtM(sn.base_npv, 2, true)}, about ${nf(Math.abs(sn.base_npv) / sn.base_capex * 100, 1)}% of capex, with a median payback of <b>${nf(base.median_payback, 1)} years</b> against a 12-year horizon and a 12% discount rate. Mean IRR is ${pct(base.mean_irr)}. ${posBase ? `${base.npv_positive} of ${base.n} hubs are positive, each by a small amount. The coverage plan at the same budget is still negative (${fmtM(cov8.npv)}). Tariffs and the exchange rate are published values; charger and canopy costs, demand, host share and the discount rate are assumed, so the sign is not secure.` : 'Hubs earn their money back but not the cost of capital.'}</p>
   ${posBase ? `<div><h3>What turns it negative</h3><p style="margin-bottom:8px">Resulting portfolio NPV when one assumption changes.</p>
   <ul class="flips bad">${neg.map(r => `<li><span>${esc(r.case)}</span><span>${fmtM(r.npv)}</span></li>`).join('')}</ul></div>

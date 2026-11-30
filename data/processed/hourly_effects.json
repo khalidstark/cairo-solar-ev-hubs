@@ -3,52 +3,52 @@
  "ranking": {
   "solar": {
    "F_vs_H": {
-    "spearman": 0.9268345553382213,
-    "top10_overlap": 4,
-    "top25_overlap": 13,
-    "top50_overlap": 30,
-    "top100_overlap": 80
+    "spearman": 0.8970186600746402,
+    "top10_overlap": 5,
+    "top25_overlap": 14,
+    "top50_overlap": 29,
+    "top100_overlap": 71
    },
    "FQ_vs_H": {
-    "spearman": 0.9273927975711904,
-    "top10_overlap": 7,
-    "top25_overlap": 16,
-    "top50_overlap": 32,
-    "top100_overlap": 77
+    "spearman": 0.8700902643610574,
+    "top10_overlap": 8,
+    "top25_overlap": 15,
+    "top50_overlap": 27,
+    "top100_overlap": 65
    },
    "F_vs_FQ": {
-    "spearman": 0.8950960603842416,
-    "top10_overlap": 5,
-    "top25_overlap": 6,
-    "top50_overlap": 23,
-    "top100_overlap": 72
+    "spearman": 0.8853112212448849,
+    "top10_overlap": 7,
+    "top25_overlap": 13,
+    "top50_overlap": 22,
+    "top100_overlap": 56
    },
    "median_site_npv": {
-    "F": -34120.90649297333,
-    "FQ": -43110.66362839373,
-    "H": -51894.267248721924
+    "F": -27114.435878450644,
+    "FQ": -35749.37542074307,
+    "H": -47800.58284166554
    },
    "share_npv_pos": {
     "F": 0.0,
     "FQ": 0.0,
     "H": 0.0
    },
-   "n_sites_best_tier_changes_F_to_H": 0
+   "n_sites_best_tier_changes_F_to_H": 43
   },
   "chargers_only": {
    "F_vs_H": {
-    "spearman": 0.7344504578018312,
+    "spearman": 0.614559994239977,
     "top10_overlap": 3,
-    "top25_overlap": 8,
-    "top50_overlap": 21,
-    "top100_overlap": 53
+    "top25_overlap": 7,
+    "top50_overlap": 25,
+    "top100_overlap": 57
    },
    "FQ_vs_H": {
-    "spearman": 0.7344504578018312,
+    "spearman": 0.614559994239977,
     "top10_overlap": 3,
-    "top25_overlap": 8,
-    "top50_overlap": 21,
-    "top100_overlap": 53
+    "top25_overlap": 7,
+    "top50_overlap": 25,
+    "top100_overlap": 57
    },
    "F_vs_FQ": {
     "spearman": 1.0,
@@ -58,16 +58,16 @@
     "top100_overlap": 100
    },
    "median_site_npv": {
-    "F": -10251.34963005408,
-    "FQ": -10251.34963005408,
-    "H": -24865.291028952648
+    "F": 4420.009083244528,
+    "FQ": 4420.009083244528,
+    "H": -14061.488555030468
    },
    "share_npv_pos": {
-    "F": 0.062,
-    "FQ": 0.062,
-    "H": 0.0
+    "F": 0.644,
+    "FQ": 0.644,
+    "H": 0.14
    },
-   "n_sites_best_tier_changes_F_to_H": 237
+   "n_sites_best_tier_changes_F_to_H": 30
   }
  },
  "queue_cap_kwh_day": {
@@ -78,44 +78,44 @@
   },
   "hourly": {
    "cluster0": {
-    "S": 185.10841836734693,
-    "M": 685.3316326530612,
-    "L": 1942.3469387755101
+    "S": 141.62946428571428,
+    "M": 522.608418367347,
+    "L": 1473.9795918367345
    },
    "cluster1": {
-    "S": 158.41836734693877,
-    "M": 585.4591836734694,
-    "L": 1649.6173469387752
+    "S": 186.8303571428571,
+    "M": 692.2193877551019,
+    "L": 1963.0102040816325
    },
    "cluster2": {
-    "S": 138.61607142857144,
-    "M": 511.41581632653055,
-    "L": 1442.9846938775509
-   },
-   "cluster3": {
-    "S": 163.1536989795918,
-    "M": 604.4005102040816,
-    "L": 1711.6071428571427
-   },
-   "cluster4": {
-    "S": 116.6613520408163,
-    "M": 430.48469387755097,
-    "L": 1215.688775510204
-   },
-   "cluster5": {
-    "S": 186.39987244897958,
-    "M": 687.0535714285713,
-    "L": 1942.3469387755101
-   },
-   "cluster6": {
-    "S": 156.69642857142856,
-    "M": 576.8494897959183,
-    "L": 1628.9540816326528
-   },
-   "cluster7": {
     "S": 178.2206632653061,
     "M": 659.5025510204081,
     "L": 1870.0255102040812
+   },
+   "cluster3": {
+    "S": 164.87563775510202,
+    "M": 607.844387755102,
+    "L": 1715.051020408163
+   },
+   "cluster4": {
+    "S": 185.10841836734693,
+    "M": 683.609693877551,
+    "L": 1938.9030612244896
+   },
+   "cluster5": {
+    "S": 118.81377551020407,
+    "M": 438.23341836734687,
+    "L": 1236.3520408163265
+   },
+   "cluster6": {
+    "S": 158.84885204081633,
+    "M": 585.4591836734694,
+    "L": 1656.5051020408162
+   },
+   "cluster7": {
+    "S": 154.5440051020408,
+    "M": 572.5446428571429,
+    "L": 1622.066326530612
    },
    "cluster8": {
     "S": 207.9241071428571,
@@ -130,91 +130,91 @@
   }
  },
  "mean_pv_to_ev_share_best_solar": {
-  "F": 0.4334558281532088,
-  "FQ": 0.4356290041540482,
-  "H": 0.4822193827363658
+  "F": 0.43356567631272325,
+  "FQ": 0.43573605105132673,
+  "H": 0.48231527666840224
  },
  "break_even_kwh_day": {
   "fixed_2DC_no_queue": {
    "shared_EV_SHAPE": {
-    "kwh_day": 700.0,
+    "kwh_day": 640.0,
     "dc_units": 2
    }
   },
   "queue_sized_flat8": {
    "flat_peak8": {
-    "kwh_day": 700.0,
+    "kwh_day": 640.0,
     "dc_units": 2
    }
   },
   "queue_sized_hourly": {
-   "cluster0_peak0.084": {
-    "kwh_day": 910.0,
+   "cluster0_peak0.117": {
+    "kwh_day": 830.0,
     "dc_units": 3
    },
-   "cluster1_peak0.103": {
-    "kwh_day": 910.0,
+   "cluster1_peak0.085": {
+    "kwh_day": 640.0,
+    "dc_units": 2
+   },
+   "cluster2_peak0.087": {
+    "kwh_day": 640.0,
+    "dc_units": 2
+   },
+   "cluster3_peak0.099": {
+    "kwh_day": 830.0,
     "dc_units": 3
    },
-   "cluster2_peak0.120": {
-    "kwh_day": 910.0,
-    "dc_units": 3
+   "cluster4_peak0.084": {
+    "kwh_day": 640.0,
+    "dc_units": 2
    },
-   "cluster3_peak0.096": {
-    "kwh_day": 910.0,
-    "dc_units": 3
-   },
-   "cluster4_peak0.143": {
-    "kwh_day": 1110.0,
+   "cluster5_peak0.141": {
+    "kwh_day": 1010.0,
     "dc_units": 4
    },
-   "cluster5_peak0.086": {
-    "kwh_day": 910.0,
+   "cluster6_peak0.103": {
+    "kwh_day": 830.0,
     "dc_units": 3
    },
-   "cluster6_peak0.105": {
-    "kwh_day": 910.0,
-    "dc_units": 3
-   },
-   "cluster7_peak0.087": {
-    "kwh_day": 910.0,
+   "cluster7_peak0.101": {
+    "kwh_day": 830.0,
     "dc_units": 3
    },
    "cluster8_peak0.077": {
-    "kwh_day": 700.0,
+    "kwh_day": 640.0,
     "dc_units": 2
    }
   }
  },
  "context": {
-  "median_d_hat_2030": 2019.7383309452698,
-  "p90_d_hat_2030": 3330.5928510095196,
+  "median_d_hat_2030": 1964.9583408548315,
+  "p90_d_hat_2030": 2862.8536617974837,
   "median_Ld_flat": 532.2239999999999
  },
  "battery_lp_hourly": {
-  "shared_EV_SHAPE|flat 2.2": {
+  "shared_EV_SHAPE|flat 2.74": {
    "saving_usd_yr": 0.0,
    "payback_yr": null
   },
   "shared_EV_SHAPE|illustrative TOU": {
-   "saving_usd_yr": 5139.355745918901,
-   "payback_yr": 12.161057356193036
+   "saving_usd_yr": 6295.518607423888,
+   "payback_yr": 9.92769681060078
   },
-  "hourly_peakiest_cluster|flat 2.2": {
+  "hourly_peakiest_cluster|flat 2.74": {
    "saving_usd_yr": 0.0,
    "payback_yr": null
   },
   "hourly_peakiest_cluster|illustrative TOU": {
-   "saving_usd_yr": 5139.355745918858,
-   "payback_yr": 12.161057356193139
+   "saving_usd_yr": 6295.518607423888,
+   "payback_yr": 9.92769681060078
   },
-  "hourly_flattest_cluster|flat 2.2": {
+  "hourly_flattest_cluster|flat 2.74": {
    "saving_usd_yr": 0.0,
    "payback_yr": null
   },
   "hourly_flattest_cluster|illustrative TOU": {
-   "saving_usd_yr": 5139.355745918901,
-   "payback_yr": 12.161057356193036
+   "saving_usd_yr": 6295.518607423888,
+   "payback_yr": 9.92769681060078
   }
  }
 }

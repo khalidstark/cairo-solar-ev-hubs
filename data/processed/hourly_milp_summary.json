@@ -1,30 +1,24 @@
 {
  "F": {
   "coverage_2": {
-   "n": 15,
-   "served": 19198.079999999998,
-   "served_pct_resid": 0.13962913057642212,
-   "capex": 1996970.5542488152,
-   "npv_model": 397943.58128830354,
-   "objective": 15359.816907907396,
-   "gap": 0.004052134488207147,
-   "dual_bound": 15422.056951732475,
+   "n": 19,
+   "served": 18501.120000000054,
+   "served_pct_resid": 0.13573886247845296,
+   "capex": 1999132.2301999636,
+   "npv_model": 656185.2531166488,
+   "objective": 15377.005795579584,
+   "gap": 0.0022087258697510628,
+   "dual_bound": 15410.969386079592,
    "status": 0,
-   "sec": 2.9,
+   "sec": 4.2,
    "tiers": {
-    "M": 9,
-    "L": 5,
-    "S": 1
+    "M": 15,
+    "S": 2,
+    "L": 2
    },
-   "mean_dc_installed": 2.6,
-   "n_hubs_underqueued": 1,
+   "mean_dc_installed": 2.1052631578947367,
+   "n_hubs_underqueued": 2,
    "sel": [
-    {
-     "cid": "S0036",
-     "tier": "L",
-     "served": 2154.2,
-     "dc_needed": 4
-    },
     {
      "cid": "S0134",
      "tier": "S",
@@ -32,10 +26,10 @@
      "dc_needed": 2
     },
     {
-     "cid": "S0730",
-     "tier": "L",
-     "served": 2154.2,
-     "dc_needed": 4
+     "cid": "S0332",
+     "tier": "S",
+     "served": 443.5,
+     "dc_needed": 2
     },
     {
      "cid": "S1095",
@@ -62,7 +56,19 @@
      "dc_needed": 2
     },
     {
+     "cid": "S1207",
+     "tier": "M",
+     "served": 887.0,
+     "dc_needed": 2
+    },
+    {
      "cid": "S1208",
+     "tier": "M",
+     "served": 887.0,
+     "dc_needed": 2
+    },
+    {
+     "cid": "S1231",
      "tier": "M",
      "served": 887.0,
      "dc_needed": 2
@@ -74,13 +80,37 @@
      "dc_needed": 2
     },
     {
+     "cid": "S1255",
+     "tier": "M",
+     "served": 887.0,
+     "dc_needed": 2
+    },
+    {
+     "cid": "S1267",
+     "tier": "M",
+     "served": 887.0,
+     "dc_needed": 2
+    },
+    {
      "cid": "S1277",
      "tier": "M",
      "served": 887.0,
      "dc_needed": 2
     },
     {
+     "cid": "S1294",
+     "tier": "M",
+     "served": 887.0,
+     "dc_needed": 2
+    },
+    {
      "cid": "S1306",
+     "tier": "M",
+     "served": 887.0,
+     "dc_needed": 2
+    },
+    {
+     "cid": "S1328",
      "tier": "M",
      "served": 887.0,
      "dc_needed": 2
@@ -98,52 +128,34 @@
      "dc_needed": 2
     },
     {
-     "cid": "S1364",
-     "tier": "L",
-     "served": 2154.2,
-     "dc_needed": 4
-    },
-    {
      "cid": "S1651",
      "tier": "L",
      "served": 2154.2,
      "dc_needed": 4
     }
    ],
-   "npv_true_total": -221182.70115646004,
-   "n_npv_true_pos": 0
+   "npv_true_total": -67972.7461554405,
+   "n_npv_true_pos": 4
   },
   "coverage_5": {
-   "n": 37,
-   "served": 46696.319999999134,
-   "served_pct_resid": 0.3396259710720172,
-   "capex": 4995182.29988424,
-   "npv_model": 899936.8215087372,
-   "objective": 35372.64494314154,
-   "gap": 0.0020069687566242954,
-   "dual_bound": 35443.63673638159,
+   "n": 39,
+   "served": 45492.479999999996,
+   "served_pct_resid": 0.3337688467792087,
+   "capex": 4978568.403775997,
+   "npv_model": 1633976.8049440733,
+   "objective": 35382.61970237865,
+   "gap": 0.005384758231230895,
+   "dual_bound": 35573.14655506355,
    "status": 0,
-   "sec": 3.3,
+   "sec": 5.2,
    "tiers": {
-    "M": 22,
-    "L": 12,
-    "S": 3
+    "M": 25,
+    "L": 10,
+    "S": 4
    },
-   "mean_dc_installed": 2.5675675675675675,
-   "n_hubs_underqueued": 3,
+   "mean_dc_installed": 2.41025641025641,
+   "n_hubs_underqueued": 4,
    "sel": [
-    {
-     "cid": "S0035",
-     "tier": "S",
-     "served": 443.5,
-     "dc_needed": 2
-    },
-    {
-     "cid": "S0036",
-     "tier": "L",
-     "served": 2154.2,
-     "dc_needed": 4
-    },
     {
      "cid": "S0134",
      "tier": "S",
@@ -151,7 +163,19 @@
      "dc_needed": 2
     },
     {
+     "cid": "S0280",
+     "tier": "S",
+     "served": 443.5,
+     "dc_needed": 2
+    },
+    {
      "cid": "S0511",
+     "tier": "S",
+     "served": 443.5,
+     "dc_needed": 2
+    },
+    {
+     "cid": "S0618",
      "tier": "S",
      "served": 443.5,
      "dc_needed": 2
@@ -175,7 +199,13 @@
      "dc_needed": 4
     },
     {
-     "cid": "S0956",
+     "cid": "S0781",
+     "tier": "L",
+     "served": 2154.2,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0884",
      "tier": "L",
      "served": 2154.2,
      "dc_needed": 4
@@ -187,13 +217,7 @@
      "dc_needed": 4
     },
     {
-     "cid": "S1107",
-     "tier": "L",
-     "served": 2154.2,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S1155",
+     "cid": "S1176",
      "tier": "M",
      "served": 887.0,
      "dc_needed": 2
@@ -217,19 +241,19 @@
      "dc_needed": 2
     },
     {
-     "cid": "S1198",
-     "tier": "M",
-     "served": 887.0,
-     "dc_needed": 2
-    },
-    {
-     "cid": "S1200",
+     "cid": "S1199",
      "tier": "M",
      "served": 887.0,
      "dc_needed": 2
     },
     {
      "cid": "S1202",
+     "tier": "M",
+     "served": 887.0,
+     "dc_needed": 2
+    },
+    {
+     "cid": "S1207",
      "tier": "M",
      "served": 887.0,
      "dc_needed": 2
@@ -265,6 +289,12 @@
      "dc_needed": 2
     },
     {
+     "cid": "S1240",
+     "tier": "M",
+     "served": 887.0,
+     "dc_needed": 2
+    },
+    {
      "cid": "S1255",
      "tier": "M",
      "served": 887.0,
@@ -278,6 +308,12 @@
     },
     {
      "cid": "S1277",
+     "tier": "M",
+     "served": 887.0,
+     "dc_needed": 2
+    },
+    {
+     "cid": "S1282",
      "tier": "M",
      "served": 887.0,
      "dc_needed": 2
@@ -337,10 +373,10 @@
      "dc_needed": 4
     },
     {
-     "cid": "S1543",
-     "tier": "L",
-     "served": 2154.2,
-     "dc_needed": 4
+     "cid": "S1564",
+     "tier": "M",
+     "served": 887.0,
+     "dc_needed": 2
     },
     {
      "cid": "S1651",
@@ -355,27 +391,27 @@
      "dc_needed": 4
     }
    ],
-   "npv_true_total": -624629.3358255613,
-   "n_npv_true_pos": 0
+   "npv_true_total": -166932.8341466626,
+   "n_npv_true_pos": 11
   },
   "coverage_8": {
-   "n": 58,
-   "served": 72800.63999999997,
-   "served_pct_resid": 0.5294847228789075,
-   "capex": 7997999.087560926,
-   "npv_model": 1346747.7438017523,
-   "objective": 52991.9438576057,
-   "gap": 0.0019671025653524668,
-   "dual_bound": 53096.18444631101,
+   "n": 61,
+   "served": 71153.28,
+   "served_pct_resid": 0.5220367896003502,
+   "capex": 7999416.266076271,
+   "npv_model": 2527164.3402727414,
+   "objective": 52676.22760745802,
+   "gap": 0.004283470317502659,
+   "dual_bound": 52901.86466485258,
    "status": 0,
-   "sec": 4.9,
+   "sec": 7.1,
    "tiers": {
-    "M": 29,
-    "L": 20,
-    "S": 9
+    "M": 30,
+    "L": 18,
+    "S": 13
    },
-   "mean_dc_installed": 2.5344827586206895,
-   "n_hubs_underqueued": 9,
+   "mean_dc_installed": 2.377049180327869,
+   "n_hubs_underqueued": 13,
    "sel": [
     {
      "cid": "S0035",
@@ -384,13 +420,25 @@
      "dc_needed": 2
     },
     {
-     "cid": "S0036",
-     "tier": "L",
-     "served": 2154.2,
-     "dc_needed": 4
+     "cid": "S0042",
+     "tier": "S",
+     "served": 443.5,
+     "dc_needed": 2
     },
     {
      "cid": "S0068",
+     "tier": "S",
+     "served": 443.5,
+     "dc_needed": 2
+    },
+    {
+     "cid": "S0134",
+     "tier": "S",
+     "served": 443.5,
+     "dc_needed": 2
+    },
+    {
+     "cid": "S0280",
      "tier": "S",
      "served": 443.5,
      "dc_needed": 2
@@ -402,13 +450,7 @@
      "dc_needed": 2
     },
     {
-     "cid": "S0332",
-     "tier": "S",
-     "served": 443.5,
-     "dc_needed": 2
-    },
-    {
-     "cid": "S0511",
+     "cid": "S0317",
      "tier": "S",
      "served": 443.5,
      "dc_needed": 2
@@ -421,15 +463,9 @@
     },
     {
      "cid": "S0618",
-     "tier": "S",
-     "served": 443.5,
-     "dc_needed": 2
-    },
-    {
-     "cid": "S0707",
-     "tier": "S",
-     "served": 443.5,
-     "dc_needed": 2
+     "tier": "L",
+     "served": 2154.2,
+     "dc_needed": 4
     },
     {
      "cid": "S0710",
@@ -468,13 +504,13 @@
      "dc_needed": 4
     },
     {
-     "cid": "S0835",
+     "cid": "S0846",
      "tier": "L",
      "served": 2154.2,
      "dc_needed": 4
     },
     {
-     "cid": "S0846",
+     "cid": "S0853",
      "tier": "L",
      "served": 2154.2,
      "dc_needed": 4
@@ -486,13 +522,13 @@
      "dc_needed": 4
     },
     {
-     "cid": "S0884",
+     "cid": "S0876",
      "tier": "L",
      "served": 2154.2,
      "dc_needed": 4
     },
     {
-     "cid": "S0886",
+     "cid": "S0884",
      "tier": "L",
      "served": 2154.2,
      "dc_needed": 4
@@ -510,25 +546,25 @@
      "dc_needed": 2
     },
     {
+     "cid": "S0935",
+     "tier": "S",
+     "served": 443.5,
+     "dc_needed": 2
+    },
+    {
      "cid": "S0956",
      "tier": "L",
      "served": 2154.2,
      "dc_needed": 4
     },
     {
-     "cid": "S0970",
+     "cid": "S1095",
      "tier": "L",
      "served": 2154.2,
      "dc_needed": 4
     },
     {
-     "cid": "S1174",
-     "tier": "M",
-     "served": 887.0,
-     "dc_needed": 2
-    },
-    {
-     "cid": "S1175",
+     "cid": "S1176",
      "tier": "M",
      "served": 887.0,
      "dc_needed": 2
@@ -546,6 +582,18 @@
      "dc_needed": 2
     },
     {
+     "cid": "S1188",
+     "tier": "M",
+     "served": 887.0,
+     "dc_needed": 2
+    },
+    {
+     "cid": "S1199",
+     "tier": "M",
+     "served": 887.0,
+     "dc_needed": 2
+    },
+    {
      "cid": "S1200",
      "tier": "M",
      "served": 887.0,
@@ -558,19 +606,13 @@
      "dc_needed": 2
     },
     {
+     "cid": "S1207",
+     "tier": "M",
+     "served": 887.0,
+     "dc_needed": 2
+    },
+    {
      "cid": "S1208",
-     "tier": "M",
-     "served": 887.0,
-     "dc_needed": 2
-    },
-    {
-     "cid": "S1224",
-     "tier": "M",
-     "served": 887.0,
-     "dc_needed": 2
-    },
-    {
-     "cid": "S1228",
      "tier": "M",
      "served": 887.0,
      "dc_needed": 2
@@ -648,13 +690,7 @@
      "dc_needed": 2
     },
     {
-     "cid": "S1278",
-     "tier": "M",
-     "served": 887.0,
-     "dc_needed": 2
-    },
-    {
-     "cid": "S1279",
+     "cid": "S1282",
      "tier": "M",
      "served": 887.0,
      "dc_needed": 2
@@ -672,13 +708,13 @@
      "dc_needed": 2
     },
     {
-     "cid": "S1328",
+     "cid": "S1314",
      "tier": "M",
      "served": 887.0,
      "dc_needed": 2
     },
     {
-     "cid": "S1334",
+     "cid": "S1328",
      "tier": "M",
      "served": 887.0,
      "dc_needed": 2
@@ -690,28 +726,46 @@
      "dc_needed": 2
     },
     {
+     "cid": "S1346",
+     "tier": "M",
+     "served": 887.0,
+     "dc_needed": 2
+    },
+    {
      "cid": "S1347",
      "tier": "M",
      "served": 887.0,
      "dc_needed": 2
     },
     {
-     "cid": "S1364",
+     "cid": "S1442",
      "tier": "L",
      "served": 2154.2,
      "dc_needed": 4
     },
     {
      "cid": "S1445",
-     "tier": "L",
-     "served": 2154.2,
-     "dc_needed": 4
+     "tier": "S",
+     "served": 443.5,
+     "dc_needed": 2
     },
     {
-     "cid": "S1545",
-     "tier": "L",
-     "served": 2154.2,
-     "dc_needed": 4
+     "cid": "S1459",
+     "tier": "S",
+     "served": 443.5,
+     "dc_needed": 2
+    },
+    {
+     "cid": "S1564",
+     "tier": "M",
+     "served": 887.0,
+     "dc_needed": 2
+    },
+    {
+     "cid": "S1644",
+     "tier": "S",
+     "served": 443.5,
+     "dc_needed": 2
     },
     {
      "cid": "S1651",
@@ -726,32 +780,38 @@
      "dc_needed": 4
     }
    ],
-   "npv_true_total": -1135829.115825927,
-   "n_npv_true_pos": 0
+   "npv_true_total": -391825.5835492568,
+   "n_npv_true_pos": 16
   },
   "coverage_12": {
-   "n": 112,
-   "served": 96762.39055960371,
-   "served_pct_resid": 0.7037604003282445,
-   "capex": 11989784.260594098,
-   "npv_model": 717987.9341069091,
-   "objective": 69637.90130760527,
-   "gap": 0.005750544452066313,
-   "dual_bound": 70038.35715462326,
-   "status": 0,
-   "sec": 12.5,
+   "n": 107,
+   "served": 95483.52,
+   "served_pct_resid": 0.7005426909418768,
+   "capex": 11927756.087474413,
+   "npv_model": 2808082.785356427,
+   "objective": 68504.23116541162,
+   "gap": 0.019415414117595554,
+   "dual_bound": 69834.26918229558,
+   "status": 1,
+   "sec": 91.3,
    "tiers": {
-    "S": 54,
-    "M": 41,
-    "L": 17
+    "S": 53,
+    "M": 35,
+    "L": 19
    },
-   "mean_dc_installed": 1.8214285714285714,
-   "n_hubs_underqueued": 54,
+   "mean_dc_installed": 1.8598130841121496,
+   "n_hubs_underqueued": 53,
    "sel": [
     {
      "cid": "S0003",
      "tier": "S",
      "served": 443.5,
+     "dc_needed": 2
+    },
+    {
+     "cid": "S0028",
+     "tier": "M",
+     "served": 887.0,
      "dc_needed": 2
     },
     {
@@ -761,10 +821,10 @@
      "dc_needed": 2
     },
     {
-     "cid": "S0036",
-     "tier": "S",
-     "served": 443.5,
-     "dc_needed": 2
+     "cid": "S0042",
+     "tier": "L",
+     "served": 2154.2,
+     "dc_needed": 4
     },
     {
      "cid": "S0068",
@@ -785,22 +845,10 @@
      "dc_needed": 2
     },
     {
-     "cid": "S0101",
-     "tier": "S",
-     "served": 443.5,
-     "dc_needed": 2
-    },
-    {
      "cid": "S0102",
      "tier": "S",
      "served": 443.5,
      "dc_needed": 2
-    },
-    {
-     "cid": "S0103",
-     "tier": "L",
-     "served": 2154.2,
-     "dc_needed": 4
     },
     {
      "cid": "S0106",
@@ -827,16 +875,16 @@
      "dc_needed": 2
     },
     {
-     "cid": "S0146",
+     "cid": "S0135",
      "tier": "S",
      "served": 443.5,
      "dc_needed": 2
     },
     {
      "cid": "S0256",
-     "tier": "S",
-     "served": 443.5,
-     "dc_needed": 2
+     "tier": "L",
+     "served": 2154.2,
+     "dc_needed": 4
     },
     {
      "cid": "S0258",
@@ -857,13 +905,13 @@
      "dc_needed": 2
     },
     {
-     "cid": "S0306",
+     "cid": "S0302",
      "tier": "S",
      "served": 443.5,
      "dc_needed": 2
     },
     {
-     "cid": "S0316",
+     "cid": "S0306",
      "tier": "S",
      "served": 443.5,
      "dc_needed": 2
@@ -875,25 +923,19 @@
      "dc_needed": 2
     },
     {
+     "cid": "S0318",
+     "tier": "S",
+     "served": 443.5,
+     "dc_needed": 2
+    },
+    {
      "cid": "S0322",
      "tier": "S",
      "served": 443.5,
      "dc_needed": 2
     },
     {
-     "cid": "S0327",
-     "tier": "S",
-     "served": 443.5,
-     "dc_needed": 2
-    },
-    {
      "cid": "S0332",
-     "tier": "S",
-     "served": 443.5,
-     "dc_needed": 2
-    },
-    {
-     "cid": "S0336",
      "tier": "S",
      "served": 443.5,
      "dc_needed": 2
@@ -911,25 +953,13 @@
      "dc_needed": 2
     },
     {
-     "cid": "S0417",
-     "tier": "S",
-     "served": 443.5,
-     "dc_needed": 2
-    },
-    {
      "cid": "S0418",
      "tier": "S",
      "served": 443.5,
      "dc_needed": 2
     },
     {
-     "cid": "S0501",
-     "tier": "S",
-     "served": 443.5,
-     "dc_needed": 2
-    },
-    {
-     "cid": "S0513",
+     "cid": "S0515",
      "tier": "S",
      "served": 443.5,
      "dc_needed": 2
@@ -947,16 +977,22 @@
      "dc_needed": 2
     },
     {
+     "cid": "S0557",
+     "tier": "S",
+     "served": 443.5,
+     "dc_needed": 2
+    },
+    {
+     "cid": "S0559",
+     "tier": "S",
+     "served": 443.5,
+     "dc_needed": 2
+    },
+    {
      "cid": "S0561",
      "tier": "L",
      "served": 2154.2,
      "dc_needed": 4
-    },
-    {
-     "cid": "S0562",
-     "tier": "S",
-     "served": 443.5,
-     "dc_needed": 2
     },
     {
      "cid": "S0565",
@@ -971,13 +1007,25 @@
      "dc_needed": 2
     },
     {
-     "cid": "S0618",
+     "cid": "S0597",
      "tier": "S",
      "served": 443.5,
      "dc_needed": 2
     },
     {
+     "cid": "S0618",
+     "tier": "L",
+     "served": 2154.2,
+     "dc_needed": 4
+    },
+    {
      "cid": "S0673",
+     "tier": "S",
+     "served": 443.5,
+     "dc_needed": 2
+    },
+    {
+     "cid": "S0696",
      "tier": "S",
      "served": 443.5,
      "dc_needed": 2
@@ -1003,18 +1051,6 @@
     {
      "cid": "S0715",
      "tier": "L",
-     "served": 2141.4,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0721",
-     "tier": "S",
-     "served": 443.5,
-     "dc_needed": 2
-    },
-    {
-     "cid": "S0725",
-     "tier": "L",
      "served": 2154.2,
      "dc_needed": 4
     },
@@ -1026,6 +1062,12 @@
     },
     {
      "cid": "S0742",
+     "tier": "S",
+     "served": 443.5,
+     "dc_needed": 2
+    },
+    {
+     "cid": "S0746",
      "tier": "S",
      "served": 443.5,
      "dc_needed": 2
@@ -1047,6 +1089,12 @@
      "tier": "S",
      "served": 443.5,
      "dc_needed": 2
+    },
+    {
+     "cid": "S0821",
+     "tier": "L",
+     "served": 2154.2,
+     "dc_needed": 4
     },
     {
      "cid": "S0835",
@@ -1073,12 +1121,6 @@
      "dc_needed": 4
     },
     {
-     "cid": "S0853",
-     "tier": "S",
-     "served": 443.5,
-     "dc_needed": 2
-    },
-    {
      "cid": "S0858",
      "tier": "S",
      "served": 443.5,
@@ -1091,6 +1133,12 @@
      "dc_needed": 4
     },
     {
+     "cid": "S0872",
+     "tier": "S",
+     "served": 443.5,
+     "dc_needed": 2
+    },
+    {
      "cid": "S0880",
      "tier": "S",
      "served": 443.5,
@@ -1098,12 +1146,6 @@
     },
     {
      "cid": "S0884",
-     "tier": "L",
-     "served": 2134.8,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0886",
      "tier": "L",
      "served": 2154.2,
      "dc_needed": 4
@@ -1121,31 +1163,31 @@
      "dc_needed": 2
     },
     {
+     "cid": "S0899",
+     "tier": "S",
+     "served": 443.5,
+     "dc_needed": 2
+    },
+    {
      "cid": "S0918",
      "tier": "S",
      "served": 443.5,
      "dc_needed": 2
     },
     {
-     "cid": "S0940",
-     "tier": "S",
-     "served": 443.5,
-     "dc_needed": 2
-    },
-    {
-     "cid": "S0956",
+     "cid": "S0935",
      "tier": "L",
      "served": 2154.2,
      "dc_needed": 4
     },
     {
-     "cid": "S0957",
+     "cid": "S0956",
      "tier": "S",
      "served": 443.5,
      "dc_needed": 2
     },
     {
-     "cid": "S0978",
+     "cid": "S0957",
      "tier": "S",
      "served": 443.5,
      "dc_needed": 2
@@ -1157,13 +1199,13 @@
      "dc_needed": 2
     },
     {
-     "cid": "S1156",
-     "tier": "S",
-     "served": 443.5,
+     "cid": "S1176",
+     "tier": "M",
+     "served": 887.0,
      "dc_needed": 2
     },
     {
-     "cid": "S1174",
+     "cid": "S1177",
      "tier": "M",
      "served": 887.0,
      "dc_needed": 2
@@ -1181,7 +1223,13 @@
      "dc_needed": 2
     },
     {
-     "cid": "S1198",
+     "cid": "S1188",
+     "tier": "M",
+     "served": 887.0,
+     "dc_needed": 2
+    },
+    {
+     "cid": "S1197",
      "tier": "M",
      "served": 887.0,
      "dc_needed": 2
@@ -1217,18 +1265,6 @@
      "dc_needed": 2
     },
     {
-     "cid": "S1224",
-     "tier": "M",
-     "served": 887.0,
-     "dc_needed": 2
-    },
-    {
-     "cid": "S1228",
-     "tier": "M",
-     "served": 887.0,
-     "dc_needed": 2
-    },
-    {
      "cid": "S1230",
      "tier": "M",
      "served": 887.0,
@@ -1254,12 +1290,6 @@
     },
     {
      "cid": "S1239",
-     "tier": "M",
-     "served": 887.0,
-     "dc_needed": 2
-    },
-    {
-     "cid": "S1240",
      "tier": "M",
      "served": 887.0,
      "dc_needed": 2
@@ -1295,12 +1325,6 @@
      "dc_needed": 2
     },
     {
-     "cid": "S1278",
-     "tier": "M",
-     "served": 740.8,
-     "dc_needed": 2
-    },
-    {
      "cid": "S1279",
      "tier": "M",
      "served": 887.0,
@@ -1313,25 +1337,7 @@
      "dc_needed": 2
     },
     {
-     "cid": "S1288",
-     "tier": "S",
-     "served": 443.5,
-     "dc_needed": 2
-    },
-    {
-     "cid": "S1303",
-     "tier": "M",
-     "served": 887.0,
-     "dc_needed": 2
-    },
-    {
      "cid": "S1306",
-     "tier": "M",
-     "served": 887.0,
-     "dc_needed": 2
-    },
-    {
-     "cid": "S1334",
      "tier": "M",
      "served": 887.0,
      "dc_needed": 2
@@ -1355,15 +1361,15 @@
      "dc_needed": 2
     },
     {
-     "cid": "S1356",
+     "cid": "S1364",
      "tier": "M",
      "served": 887.0,
      "dc_needed": 2
     },
     {
-     "cid": "S1364",
-     "tier": "M",
-     "served": 887.0,
+     "cid": "S1373",
+     "tier": "S",
+     "served": 443.5,
      "dc_needed": 2
     },
     {
@@ -1380,15 +1386,33 @@
     },
     {
      "cid": "S1400",
-     "tier": "M",
-     "served": 887.0,
+     "tier": "S",
+     "served": 443.5,
      "dc_needed": 2
     },
     {
-     "cid": "S1445",
+     "cid": "S1416",
+     "tier": "S",
+     "served": 443.5,
+     "dc_needed": 2
+    },
+    {
+     "cid": "S1446",
      "tier": "L",
      "served": 2154.2,
      "dc_needed": 4
+    },
+    {
+     "cid": "S1459",
+     "tier": "S",
+     "served": 443.5,
+     "dc_needed": 2
+    },
+    {
+     "cid": "S1461",
+     "tier": "S",
+     "served": 443.5,
+     "dc_needed": 2
     },
     {
      "cid": "S1547",
@@ -1398,9 +1422,9 @@
     },
     {
      "cid": "S1564",
-     "tier": "M",
-     "served": 887.0,
-     "dc_needed": 2
+     "tier": "L",
+     "served": 2154.2,
+     "dc_needed": 4
     },
     {
      "cid": "S1644",
@@ -1421,20 +1445,20 @@
      "dc_needed": 4
     }
    ],
-   "npv_true_total": -2693188.6691543236,
-   "n_npv_true_pos": 0
+   "npv_true_total": -1478216.3245979084,
+   "n_npv_true_pos": 9
   },
   "profit_2": {
    "n": 10,
-   "served": 20275.199999999924,
-   "served_pct_resid": 0.1474631081995212,
-   "capex": 1998903.801826446,
-   "npv_model": 608060.4151372181,
-   "objective": 961825.4228266611,
-   "gap": 0.0,
-   "dual_bound": 961825.4228266611,
+   "served": 20275.20000000005,
+   "served_pct_resid": 0.14875491778460595,
+   "capex": 1999625.939344648,
+   "npv_model": 972344.1480885599,
+   "objective": 1490404.8061035539,
+   "gap": 0.0003116394487163367,
+   "dual_bound": 1490869.2750356921,
    "status": 0,
-   "sec": 2.3,
+   "sec": 3.3,
    "tiers": {
     "L": 9,
     "M": 1
@@ -1491,7 +1515,7 @@
      "dc_needed": 4
     },
     {
-     "cid": "S1228",
+     "cid": "S1275",
      "tier": "M",
      "served": 887.0,
      "dc_needed": 2
@@ -1503,20 +1527,20 @@
      "dc_needed": 4
     }
    ],
-   "npv_true_total": -104262.2335750068,
-   "n_npv_true_pos": 0
+   "npv_true_total": 132589.24966999458,
+   "n_npv_true_pos": 10
   },
   "profit_5": {
    "n": 24,
    "served": 49167.36000000001,
-   "served_pct_resid": 0.3575980373838403,
-   "capex": 4998538.389655869,
-   "npv_model": 1425340.1046024694,
-   "objective": 2230027.692681692,
-   "gap": 0.0006049528496689567,
-   "dual_bound": 2231376.7542892206,
+   "served_pct_resid": 0.36073067562766853,
+   "capex": 4994682.145611859,
+   "npv_model": 2394165.99660025,
+   "objective": 3517706.5633257986,
+   "gap": 0.001517933922984875,
+   "dual_bound": 3523046.2094493774,
    "status": 0,
-   "sec": 3.3,
+   "sec": 4.6,
    "tiers": {
     "L": 22,
     "M": 2
@@ -1567,12 +1591,6 @@
      "dc_needed": 4
     },
     {
-     "cid": "S0737",
-     "tier": "L",
-     "served": 2154.2,
-     "dc_needed": 4
-    },
-    {
      "cid": "S0744",
      "tier": "L",
      "served": 2154.2,
@@ -1592,6 +1610,12 @@
     },
     {
      "cid": "S0788",
+     "tier": "L",
+     "served": 2154.2,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0800",
      "tier": "L",
      "served": 2154.2,
      "dc_needed": 4
@@ -1627,13 +1651,13 @@
      "dc_needed": 4
     },
     {
-     "cid": "S0976",
+     "cid": "S0935",
      "tier": "L",
      "served": 2154.2,
      "dc_needed": 4
     },
     {
-     "cid": "S0978",
+     "cid": "S0976",
      "tier": "L",
      "served": 2154.2,
      "dc_needed": 4
@@ -1651,13 +1675,13 @@
      "dc_needed": 4
     },
     {
-     "cid": "S1152",
+     "cid": "S1266",
      "tier": "M",
      "served": 887.0,
      "dc_needed": 2
     },
     {
-     "cid": "S1228",
+     "cid": "S1275",
      "tier": "M",
      "served": 887.0,
      "dc_needed": 2
@@ -1669,20 +1693,20 @@
      "dc_needed": 4
     }
    ],
-   "npv_true_total": -350071.11088949686,
-   "n_npv_true_pos": 0
+   "npv_true_total": 244409.3305301391,
+   "n_npv_true_pos": 24
   },
   "profit_8": {
    "n": 36,
-   "served": 77552.64000000003,
-   "served_pct_resid": 0.5640463888631708,
-   "capex": 7987510.901586595,
-   "npv_model": 2215871.7546638963,
-   "objective": 3434682.464072291,
-   "gap": 0.0014126099854531431,
-   "dual_bound": 3439534.3308179,
+   "served": 77552.64,
+   "served_pct_resid": 0.5689875605261163,
+   "capex": 7995025.5456210915,
+   "npv_model": 3712267.3199115307,
+   "objective": 5460760.844164256,
+   "gap": 0.005446645440093943,
+   "dual_bound": 5490503.672315567,
    "status": 0,
-   "sec": 1.3,
+   "sec": 1.6,
    "tiers": {
     "L": 36
    },
@@ -1703,274 +1727,6 @@
     },
     {
      "cid": "S0036",
-     "tier": "L",
-     "served": 2154.2,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0360",
-     "tier": "L",
-     "served": 2154.2,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0696",
-     "tier": "L",
-     "served": 2154.2,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0709",
-     "tier": "L",
-     "served": 2154.2,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0712",
-     "tier": "L",
-     "served": 2154.2,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0722",
-     "tier": "L",
-     "served": 2154.2,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0730",
-     "tier": "L",
-     "served": 2154.2,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0731",
-     "tier": "L",
-     "served": 2154.2,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0737",
-     "tier": "L",
-     "served": 2154.2,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0738",
-     "tier": "L",
-     "served": 2154.2,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0740",
-     "tier": "L",
-     "served": 2154.2,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0744",
-     "tier": "L",
-     "served": 2154.2,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0746",
-     "tier": "L",
-     "served": 2154.2,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0747",
-     "tier": "L",
-     "served": 2154.2,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0750",
-     "tier": "L",
-     "served": 2154.2,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0782",
-     "tier": "L",
-     "served": 2154.2,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0785",
-     "tier": "L",
-     "served": 2154.2,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0788",
-     "tier": "L",
-     "served": 2154.2,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0822",
-     "tier": "L",
-     "served": 2154.2,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0850",
-     "tier": "L",
-     "served": 2154.2,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0867",
-     "tier": "L",
-     "served": 2154.2,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0868",
-     "tier": "L",
-     "served": 2154.2,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0872",
-     "tier": "L",
-     "served": 2154.2,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0876",
-     "tier": "L",
-     "served": 2154.2,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0884",
-     "tier": "L",
-     "served": 2154.2,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0925",
-     "tier": "L",
-     "served": 2154.2,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0926",
-     "tier": "L",
-     "served": 2154.2,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0961",
-     "tier": "L",
-     "served": 2154.2,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0976",
-     "tier": "L",
-     "served": 2154.2,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0978",
-     "tier": "L",
-     "served": 2154.2,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0980",
-     "tier": "L",
-     "served": 2154.2,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S1095",
-     "tier": "L",
-     "served": 2154.2,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S1107",
-     "tier": "L",
-     "served": 2154.2,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S1298",
-     "tier": "L",
-     "served": 2154.2,
-     "dc_needed": 4
-    }
-   ],
-   "npv_true_total": -638242.4761673176,
-   "n_npv_true_pos": 0
-  },
-  "profit_12": {
-   "n": 49,
-   "served": 104290.56000000001,
-   "served_pct_resid": 0.75851336280129,
-   "capex": 11048699.415461404,
-   "npv_model": 3159580.752699994,
-   "objective": 4524433.774360035,
-   "gap": 0.0037289833550070654,
-   "dual_bound": 4541305.312595455,
-   "status": 0,
-   "sec": 5.7,
-   "tiers": {
-    "L": 48,
-    "M": 1
-   },
-   "mean_dc_installed": 3.9591836734693877,
-   "n_hubs_underqueued": 0,
-   "sel": [
-    {
-     "cid": "S0031",
-     "tier": "L",
-     "served": 2154.2,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0036",
-     "tier": "L",
-     "served": 2154.2,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0256",
-     "tier": "L",
-     "served": 2154.2,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0316",
-     "tier": "L",
-     "served": 2154.2,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0327",
-     "tier": "L",
-     "served": 2154.2,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0360",
-     "tier": "L",
-     "served": 2154.2,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0417",
-     "tier": "L",
-     "served": 2154.2,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0419",
      "tier": "L",
      "served": 2154.2,
      "dc_needed": 4
@@ -2000,19 +1756,7 @@
      "dc_needed": 4
     },
     {
-     "cid": "S0715",
-     "tier": "L",
-     "served": 2154.2,
-     "dc_needed": 4
-    },
-    {
      "cid": "S0722",
-     "tier": "L",
-     "served": 2154.2,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0725",
      "tier": "L",
      "served": 2154.2,
      "dc_needed": 4
@@ -2025,12 +1769,6 @@
     },
     {
      "cid": "S0731",
-     "tier": "L",
-     "served": 2154.2,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0736",
      "tier": "L",
      "served": 2154.2,
      "dc_needed": 4
@@ -2096,31 +1834,13 @@
      "dc_needed": 4
     },
     {
+     "cid": "S0800",
+     "tier": "L",
+     "served": 2154.2,
+     "dc_needed": 4
+    },
+    {
      "cid": "S0822",
-     "tier": "L",
-     "served": 2154.2,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0826",
-     "tier": "L",
-     "served": 2154.2,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0835",
-     "tier": "L",
-     "served": 2154.2,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0841",
-     "tier": "L",
-     "served": 2154.2,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0850",
      "tier": "L",
      "served": 2154.2,
      "dc_needed": 4
@@ -2168,7 +1888,7 @@
      "dc_needed": 4
     },
     {
-     "cid": "S0956",
+     "cid": "S0935",
      "tier": "L",
      "served": 2154.2,
      "dc_needed": 4
@@ -2181,12 +1901,6 @@
     },
     {
      "cid": "S0976",
-     "tier": "L",
-     "served": 2154.2,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0978",
      "tier": "L",
      "served": 2154.2,
      "dc_needed": 4
@@ -2210,99 +1924,46 @@
      "dc_needed": 4
     },
     {
-     "cid": "S1288",
-     "tier": "M",
-     "served": 887.0,
-     "dc_needed": 2
-    },
-    {
      "cid": "S1298",
      "tier": "L",
      "served": 2154.2,
      "dc_needed": 4
     }
    ],
-   "npv_true_total": -1086294.5710398748,
-   "n_npv_true_pos": 0
+   "npv_true_total": 301256.2909720476,
+   "n_npv_true_pos": 36
   },
-  "baselines_coverage": {
-   "2": {
-    "naive_pop_served": 14192.64,
-    "naive_sites": 16,
-    "greedy_eff_served": 20401.920000000006,
-    "greedy_sites": 13,
-    "milp_served": 19198.079999999998,
-    "uplift_vs_naive_pct": 35.26785714285714,
-    "uplift_vs_greedy_pct": -5.900621118012461,
-    "milp_cov_obj": 15359.816907907396,
-    "naive_cov_obj": 8177.563252923323,
-    "greedy_cov_obj": 12303.223503201732,
-    "obj_uplift_vs_naive_pct": 87.82877530683184,
-    "obj_uplift_vs_greedy_pct": 24.843841972879943
-   },
-   "5": {
-    "naive_pop_served": 34997.86577246645,
-    "naive_sites": 40,
-    "greedy_eff_served": 47600.58166452724,
-    "greedy_sites": 29,
-    "milp_served": 46696.319999999134,
-    "uplift_vs_naive_pct": 33.42619319586082,
-    "uplift_vs_greedy_pct": -1.8996861653940211,
-    "milp_cov_obj": 35372.64494314154,
-    "naive_cov_obj": 18096.118331130303,
-    "greedy_cov_obj": 24325.725967543494,
-    "obj_uplift_vs_naive_pct": 95.47089765815056,
-    "obj_uplift_vs_greedy_pct": 45.41249453495182
-   },
-   "8": {
-    "naive_pop_served": 48085.03441669576,
-    "naive_sites": 64,
-    "greedy_eff_served": 61069.22066620253,
-    "greedy_sites": 45,
-    "milp_served": 72800.63999999997,
-    "uplift_vs_naive_pct": 51.39978765352122,
-    "uplift_vs_greedy_pct": 19.210036096448757,
-    "milp_cov_obj": 52991.9438576057,
-    "naive_cov_obj": 24109.48389736939,
-    "greedy_cov_obj": 33877.70640467752,
-    "obj_uplift_vs_naive_pct": 119.79708932461928,
-    "obj_uplift_vs_greedy_pct": 56.421285504407884
-   },
-   "12": {
-    "naive_pop_served": 59147.057058222636,
-    "naive_sites": 96,
-    "greedy_eff_served": 81524.44788327177,
-    "greedy_sites": 65,
-    "milp_served": 96762.39055960371,
-    "uplift_vs_naive_pct": 63.59628926990168,
-    "uplift_vs_greedy_pct": 18.691255288413487,
-    "milp_cov_obj": 69637.90130760527,
-    "naive_cov_obj": 31326.128372056923,
-    "greedy_cov_obj": 45923.95499840445,
-    "obj_uplift_vs_naive_pct": 122.29973803504764,
-    "obj_uplift_vs_greedy_pct": 51.63742171166381
-   }
-  }
- },
- "FQ": {
-  "coverage_2": {
-   "n": 16,
-   "served": 19261.440000000002,
-   "served_pct_resid": 0.14008995278954567,
-   "capex": 1999863.732118756,
-   "npv_model": 401684.4619151988,
-   "objective": 15396.303208779591,
-   "gap": 0.0018095198314268931,
-   "dual_bound": 15424.16312476654,
+  "profit_12": {
+   "n": 50,
+   "served": 102199.68,
+   "served_pct_resid": 0.7498177574580274,
+   "capex": 10813876.291956823,
+   "npv_model": 5015330.714445561,
+   "objective": 7044171.1490657125,
+   "gap": 0.009802028028576912,
+   "dual_bound": 7113218.312106947,
    "status": 0,
-   "sec": 2.9,
+   "sec": 5.8,
    "tiers": {
-    "M": 12,
-    "L": 4
+    "L": 46,
+    "M": 3,
+    "S": 1
    },
-   "mean_dc_installed": 2.5,
-   "n_hubs_underqueued": 0,
+   "mean_dc_installed": 3.82,
+   "n_hubs_underqueued": 1,
    "sel": [
+    {
+     "cid": "S0016",
+     "tier": "L",
+     "served": 2154.2,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0031",
+     "tier": "L",
+     "served": 2154.2,
+     "dc_needed": 4
+    },
     {
      "cid": "S0036",
      "tier": "L",
@@ -2310,131 +1971,61 @@
      "dc_needed": 4
     },
     {
-     "cid": "S0730",
+     "cid": "S0041",
      "tier": "L",
      "served": 2154.2,
      "dc_needed": 4
     },
     {
-     "cid": "S1178",
-     "tier": "M",
-     "served": 887.0,
-     "dc_needed": 2
-    },
-    {
-     "cid": "S1188",
-     "tier": "M",
-     "served": 887.0,
-     "dc_needed": 2
-    },
-    {
-     "cid": "S1202",
-     "tier": "M",
-     "served": 887.0,
-     "dc_needed": 2
-    },
-    {
-     "cid": "S1208",
-     "tier": "M",
-     "served": 887.0,
-     "dc_needed": 2
-    },
-    {
-     "cid": "S1236",
-     "tier": "M",
-     "served": 887.0,
-     "dc_needed": 2
-    },
-    {
-     "cid": "S1255",
-     "tier": "M",
-     "served": 887.0,
-     "dc_needed": 2
-    },
-    {
-     "cid": "S1267",
-     "tier": "M",
-     "served": 887.0,
-     "dc_needed": 2
-    },
-    {
-     "cid": "S1277",
-     "tier": "M",
-     "served": 887.0,
-     "dc_needed": 2
-    },
-    {
-     "cid": "S1306",
-     "tier": "M",
-     "served": 887.0,
-     "dc_needed": 2
-    },
-    {
-     "cid": "S1328",
-     "tier": "M",
-     "served": 887.0,
-     "dc_needed": 2
-    },
-    {
-     "cid": "S1334",
-     "tier": "M",
-     "served": 887.0,
-     "dc_needed": 2
-    },
-    {
-     "cid": "S1344",
-     "tier": "M",
-     "served": 887.0,
-     "dc_needed": 2
-    },
-    {
-     "cid": "S1364",
+     "cid": "S0042",
      "tier": "L",
      "served": 2154.2,
      "dc_needed": 4
     },
     {
-     "cid": "S1651",
-     "tier": "L",
-     "served": 2154.2,
-     "dc_needed": 4
-    }
-   ],
-   "npv_true_total": -218812.38091510968,
-   "n_npv_true_pos": 0
-  },
-  "coverage_5": {
-   "n": 34,
-   "served": 46632.95999999998,
-   "served_pct_resid": 0.3391651488588998,
-   "capex": 4988630.234240856,
-   "npv_model": 912422.9829461584,
-   "objective": 35312.31407195001,
-   "gap": 0.003749153453094514,
-   "dual_bound": 35444.70535618962,
-   "status": 0,
-   "sec": 3.2,
-   "tiers": {
-    "M": 21,
-    "L": 13
-   },
-   "mean_dc_installed": 2.764705882352941,
-   "n_hubs_underqueued": 0,
-   "sel": [
-    {
-     "cid": "S0036",
-     "tier": "L",
-     "served": 2154.2,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0134",
+     "cid": "S0109",
      "tier": "M",
      "served": 887.0,
      "dc_needed": 2
     },
     {
-     "cid": "S0711",
+     "cid": "S0170",
+     "tier": "S",
+     "served": 443.5,
+     "dc_needed": 2
+    },
+    {
+     "cid": "S0256",
+     "tier": "L",
+     "served": 2154.2,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0360",
+     "tier": "L",
+     "served": 2154.2,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0673",
+     "tier": "L",
+     "served": 2154.2,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0696",
+     "tier": "L",
+     "served": 2154.2,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0697",
+     "tier": "L",
+     "served": 2154.2,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0709",
      "tier": "L",
      "served": 2154.2,
      "dc_needed": 4
@@ -2446,7 +2037,139 @@
      "dc_needed": 4
     },
     {
+     "cid": "S0722",
+     "tier": "L",
+     "served": 2154.2,
+     "dc_needed": 4
+    },
+    {
      "cid": "S0730",
+     "tier": "L",
+     "served": 2154.2,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0731",
+     "tier": "L",
+     "served": 2154.2,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0737",
+     "tier": "L",
+     "served": 2154.2,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0738",
+     "tier": "L",
+     "served": 2154.2,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0740",
+     "tier": "L",
+     "served": 2154.2,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0742",
+     "tier": "L",
+     "served": 2154.2,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0744",
+     "tier": "L",
+     "served": 2154.2,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0746",
+     "tier": "L",
+     "served": 2154.2,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0747",
+     "tier": "L",
+     "served": 2154.2,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0750",
+     "tier": "L",
+     "served": 2154.2,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0763",
+     "tier": "L",
+     "served": 2154.2,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0782",
+     "tier": "L",
+     "served": 2154.2,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0785",
+     "tier": "L",
+     "served": 2154.2,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0788",
+     "tier": "L",
+     "served": 2154.2,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0800",
+     "tier": "L",
+     "served": 2154.2,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0822",
+     "tier": "L",
+     "served": 2154.2,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0826",
+     "tier": "L",
+     "served": 2154.2,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0841",
+     "tier": "L",
+     "served": 2154.2,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0867",
+     "tier": "L",
+     "served": 2154.2,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0868",
+     "tier": "L",
+     "served": 2154.2,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0872",
+     "tier": "L",
+     "served": 2154.2,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0876",
      "tier": "L",
      "served": 2154.2,
      "dc_needed": 4
@@ -2458,7 +2181,43 @@
      "dc_needed": 4
     },
     {
-     "cid": "S0956",
+     "cid": "S0894",
+     "tier": "L",
+     "served": 2154.2,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0925",
+     "tier": "L",
+     "served": 2154.2,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0926",
+     "tier": "L",
+     "served": 2154.2,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0935",
+     "tier": "L",
+     "served": 2154.2,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0961",
+     "tier": "L",
+     "served": 2154.2,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0976",
+     "tier": "L",
+     "served": 2154.2,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0980",
      "tier": "L",
      "served": 2154.2,
      "dc_needed": 4
@@ -2476,10 +2235,116 @@
      "dc_needed": 4
     },
     {
-     "cid": "S1174",
+     "cid": "S1238",
      "tier": "M",
      "served": 887.0,
      "dc_needed": 2
+    },
+    {
+     "cid": "S1267",
+     "tier": "M",
+     "served": 887.0,
+     "dc_needed": 2
+    },
+    {
+     "cid": "S1298",
+     "tier": "L",
+     "served": 2154.2,
+     "dc_needed": 4
+    }
+   ],
+   "npv_true_total": 200986.88896507293,
+   "n_npv_true_pos": 42
+  },
+  "baselines_coverage": {
+   "2": {
+    "naive_pop_served": 14192.639999999996,
+    "naive_sites": 16,
+    "greedy_eff_served": 19895.040000000005,
+    "greedy_sites": 11,
+    "milp_served": 18501.120000000054,
+    "uplift_vs_naive_pct": 30.35714285714328,
+    "uplift_vs_greedy_pct": -7.0063694267513466,
+    "milp_cov_obj": 15377.005795579584,
+    "naive_cov_obj": 8101.176758405464,
+    "greedy_cov_obj": 11065.944499935045,
+    "obj_uplift_vs_naive_pct": 89.81200206037974,
+    "obj_uplift_vs_greedy_pct": 38.95791539230875
+   },
+   "5": {
+    "naive_pop_served": 35481.59999999999,
+    "naive_sites": 40,
+    "greedy_eff_served": 42529.01404559926,
+    "greedy_sites": 27,
+    "milp_served": 45492.479999999996,
+    "uplift_vs_naive_pct": 28.214285714285726,
+    "uplift_vs_greedy_pct": 6.968104060026725,
+    "milp_cov_obj": 35382.61970237865,
+    "naive_cov_obj": 18358.980631380397,
+    "greedy_cov_obj": 21389.939559622206,
+    "obj_uplift_vs_naive_pct": 92.72649398572987,
+    "obj_uplift_vs_greedy_pct": 65.41710930857623
+   },
+   "8": {
+    "naive_pop_served": 47484.62685117281,
+    "naive_sites": 64,
+    "greedy_eff_served": 57653.70477741664,
+    "greedy_sites": 45,
+    "milp_served": 71153.28,
+    "uplift_vs_naive_pct": 49.844875527841694,
+    "uplift_vs_greedy_pct": 23.414931052047905,
+    "milp_cov_obj": 52676.22760745802,
+    "naive_cov_obj": 24090.503172047913,
+    "greedy_cov_obj": 30358.30780139379,
+    "obj_uplift_vs_naive_pct": 118.65972342403369,
+    "obj_uplift_vs_greedy_pct": 73.51503236632837
+   },
+   "12": {
+    "naive_pop_served": 55295.50505816488,
+    "naive_sites": 96,
+    "greedy_eff_served": 72309.12430768787,
+    "greedy_sites": 66,
+    "milp_served": 95483.52,
+    "uplift_vs_naive_pct": 72.67862894020351,
+    "uplift_vs_greedy_pct": 32.04906146242492,
+    "milp_cov_obj": 68504.23116541162,
+    "naive_cov_obj": 30402.81300299632,
+    "greedy_cov_obj": 42001.738775901234,
+    "obj_uplift_vs_naive_pct": 125.3220159551034,
+    "obj_uplift_vs_greedy_pct": 63.09856011179318
+   }
+  }
+ },
+ "FQ": {
+  "coverage_2": {
+   "n": 18,
+   "served": 18501.12,
+   "served_pct_resid": 0.13573886247845257,
+   "capex": 1996166.6638514167,
+   "npv_model": 674083.1758730285,
+   "objective": 15353.49201272264,
+   "gap": 0.002659054179524834,
+   "dual_bound": 15394.317779829371,
+   "status": 0,
+   "sec": 3.8,
+   "tiers": {
+    "M": 16,
+    "L": 2
+   },
+   "mean_dc_installed": 2.2222222222222223,
+   "n_hubs_underqueued": 0,
+   "sel": [
+    {
+     "cid": "S0134",
+     "tier": "M",
+     "served": 887.0,
+     "dc_needed": 2
+    },
+    {
+     "cid": "S1095",
+     "tier": "L",
+     "served": 2154.2,
+     "dc_needed": 4
     },
     {
      "cid": "S1178",
@@ -2494,31 +2359,19 @@
      "dc_needed": 2
     },
     {
-     "cid": "S1188",
-     "tier": "M",
-     "served": 887.0,
-     "dc_needed": 2
-    },
-    {
-     "cid": "S1198",
-     "tier": "M",
-     "served": 887.0,
-     "dc_needed": 2
-    },
-    {
      "cid": "S1202",
      "tier": "M",
      "served": 887.0,
      "dc_needed": 2
     },
     {
-     "cid": "S1208",
+     "cid": "S1207",
      "tier": "M",
      "served": 887.0,
      "dc_needed": 2
     },
     {
-     "cid": "S1230",
+     "cid": "S1208",
      "tier": "M",
      "served": 887.0,
      "dc_needed": 2
@@ -2549,6 +2402,220 @@
     },
     {
      "cid": "S1277",
+     "tier": "M",
+     "served": 887.0,
+     "dc_needed": 2
+    },
+    {
+     "cid": "S1294",
+     "tier": "M",
+     "served": 887.0,
+     "dc_needed": 2
+    },
+    {
+     "cid": "S1306",
+     "tier": "M",
+     "served": 887.0,
+     "dc_needed": 2
+    },
+    {
+     "cid": "S1328",
+     "tier": "M",
+     "served": 887.0,
+     "dc_needed": 2
+    },
+    {
+     "cid": "S1334",
+     "tier": "M",
+     "served": 887.0,
+     "dc_needed": 2
+    },
+    {
+     "cid": "S1344",
+     "tier": "M",
+     "served": 887.0,
+     "dc_needed": 2
+    },
+    {
+     "cid": "S1651",
+     "tier": "L",
+     "served": 2154.2,
+     "dc_needed": 4
+    }
+   ],
+   "npv_true_total": -58100.068687566454,
+   "n_npv_true_pos": 4
+  },
+  "coverage_5": {
+   "n": 37,
+   "served": 45492.479999999996,
+   "served_pct_resid": 0.3337688467792087,
+   "capex": 4992102.478611361,
+   "npv_model": 1656529.2969777086,
+   "objective": 35466.44275842895,
+   "gap": 0.0024882465214585633,
+   "dual_bound": 35554.69201125112,
+   "status": 0,
+   "sec": 5.3,
+   "tiers": {
+    "M": 27,
+    "L": 10
+   },
+   "mean_dc_installed": 2.5405405405405403,
+   "n_hubs_underqueued": 0,
+   "sel": [
+    {
+     "cid": "S0511",
+     "tier": "M",
+     "served": 887.0,
+     "dc_needed": 2
+    },
+    {
+     "cid": "S0618",
+     "tier": "M",
+     "served": 887.0,
+     "dc_needed": 2
+    },
+    {
+     "cid": "S0711",
+     "tier": "L",
+     "served": 2154.2,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0715",
+     "tier": "L",
+     "served": 2154.2,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0730",
+     "tier": "L",
+     "served": 2154.2,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0781",
+     "tier": "L",
+     "served": 2154.2,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0876",
+     "tier": "L",
+     "served": 2154.2,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0884",
+     "tier": "L",
+     "served": 2154.2,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S1095",
+     "tier": "L",
+     "served": 2154.2,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S1176",
+     "tier": "M",
+     "served": 887.0,
+     "dc_needed": 2
+    },
+    {
+     "cid": "S1178",
+     "tier": "M",
+     "served": 887.0,
+     "dc_needed": 2
+    },
+    {
+     "cid": "S1180",
+     "tier": "M",
+     "served": 887.0,
+     "dc_needed": 2
+    },
+    {
+     "cid": "S1188",
+     "tier": "M",
+     "served": 887.0,
+     "dc_needed": 2
+    },
+    {
+     "cid": "S1199",
+     "tier": "M",
+     "served": 887.0,
+     "dc_needed": 2
+    },
+    {
+     "cid": "S1200",
+     "tier": "M",
+     "served": 887.0,
+     "dc_needed": 2
+    },
+    {
+     "cid": "S1202",
+     "tier": "M",
+     "served": 887.0,
+     "dc_needed": 2
+    },
+    {
+     "cid": "S1207",
+     "tier": "M",
+     "served": 887.0,
+     "dc_needed": 2
+    },
+    {
+     "cid": "S1208",
+     "tier": "M",
+     "served": 887.0,
+     "dc_needed": 2
+    },
+    {
+     "cid": "S1230",
+     "tier": "M",
+     "served": 887.0,
+     "dc_needed": 2
+    },
+    {
+     "cid": "S1231",
+     "tier": "M",
+     "served": 887.0,
+     "dc_needed": 2
+    },
+    {
+     "cid": "S1236",
+     "tier": "M",
+     "served": 887.0,
+     "dc_needed": 2
+    },
+    {
+     "cid": "S1240",
+     "tier": "M",
+     "served": 887.0,
+     "dc_needed": 2
+    },
+    {
+     "cid": "S1255",
+     "tier": "M",
+     "served": 887.0,
+     "dc_needed": 2
+    },
+    {
+     "cid": "S1267",
+     "tier": "M",
+     "served": 887.0,
+     "dc_needed": 2
+    },
+    {
+     "cid": "S1277",
+     "tier": "M",
+     "served": 887.0,
+     "dc_needed": 2
+    },
+    {
+     "cid": "S1282",
      "tier": "M",
      "served": 887.0,
      "dc_needed": 2
@@ -2596,22 +2663,16 @@
      "dc_needed": 2
     },
     {
-     "cid": "S1364",
-     "tier": "L",
-     "served": 2154.2,
-     "dc_needed": 4
-    },
-    {
      "cid": "S1442",
      "tier": "L",
      "served": 2154.2,
      "dc_needed": 4
     },
     {
-     "cid": "S1543",
-     "tier": "L",
-     "served": 2154.2,
-     "dc_needed": 4
+     "cid": "S1564",
+     "tier": "M",
+     "served": 887.0,
+     "dc_needed": 2
     },
     {
      "cid": "S1651",
@@ -2626,41 +2687,35 @@
      "dc_needed": 4
     }
    ],
-   "npv_true_total": -617344.7596208279,
-   "n_npv_true_pos": 0
+   "npv_true_total": -163549.59331790617,
+   "n_npv_true_pos": 11
   },
   "coverage_8": {
-   "n": 54,
-   "served": 73244.16,
-   "served_pct_resid": 0.5327104783707722,
-   "capex": 7995852.657551301,
-   "npv_model": 1403867.561659262,
-   "objective": 52747.16917870766,
-   "gap": 0.003051846023404665,
-   "dual_bound": 52908.145417211555,
+   "n": 55,
+   "served": 72864.00000000004,
+   "served_pct_resid": 0.5345879857884266,
+   "capex": 7988730.165238656,
+   "npv_model": 2801744.7525506313,
+   "objective": 52324.016246508574,
+   "gap": 0.0032250456710897334,
+   "dual_bound": 52492.763588598405,
    "status": 0,
-   "sec": 7.8,
+   "sec": 13.5,
    "tiers": {
-    "M": 34,
-    "L": 20
+    "M": 36,
+    "L": 19
    },
-   "mean_dc_installed": 2.740740740740741,
+   "mean_dc_installed": 2.690909090909091,
    "n_hubs_underqueued": 0,
    "sel": [
     {
-     "cid": "S0035",
+     "cid": "S0134",
      "tier": "M",
      "served": 887.0,
      "dc_needed": 2
     },
     {
-     "cid": "S0036",
-     "tier": "L",
-     "served": 2154.2,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0134",
+     "cid": "S0317",
      "tier": "M",
      "served": 887.0,
      "dc_needed": 2
@@ -2670,6 +2725,12 @@
      "tier": "L",
      "served": 2154.2,
      "dc_needed": 4
+    },
+    {
+     "cid": "S0618",
+     "tier": "M",
+     "served": 887.0,
+     "dc_needed": 2
     },
     {
      "cid": "S0710",
@@ -2708,6 +2769,12 @@
      "dc_needed": 4
     },
     {
+     "cid": "S0800",
+     "tier": "L",
+     "served": 2154.2,
+     "dc_needed": 4
+    },
+    {
      "cid": "S0835",
      "tier": "L",
      "served": 2154.2,
@@ -2720,13 +2787,13 @@
      "dc_needed": 4
     },
     {
-     "cid": "S0852",
+     "cid": "S0871",
      "tier": "L",
      "served": 2154.2,
      "dc_needed": 4
     },
     {
-     "cid": "S0871",
+     "cid": "S0876",
      "tier": "L",
      "served": 2154.2,
      "dc_needed": 4
@@ -2744,13 +2811,13 @@
      "dc_needed": 4
     },
     {
-     "cid": "S0970",
+     "cid": "S1095",
      "tier": "L",
      "served": 2154.2,
      "dc_needed": 4
     },
     {
-     "cid": "S1175",
+     "cid": "S1176",
      "tier": "M",
      "served": 887.0,
      "dc_needed": 2
@@ -2774,6 +2841,12 @@
      "dc_needed": 2
     },
     {
+     "cid": "S1199",
+     "tier": "M",
+     "served": 887.0,
+     "dc_needed": 2
+    },
+    {
      "cid": "S1200",
      "tier": "M",
      "served": 887.0,
@@ -2786,6 +2859,12 @@
      "dc_needed": 2
     },
     {
+     "cid": "S1207",
+     "tier": "M",
+     "served": 887.0,
+     "dc_needed": 2
+    },
+    {
      "cid": "S1208",
      "tier": "M",
      "served": 887.0,
@@ -2793,12 +2872,6 @@
     },
     {
      "cid": "S1224",
-     "tier": "M",
-     "served": 887.0,
-     "dc_needed": 2
-    },
-    {
-     "cid": "S1228",
      "tier": "M",
      "served": 887.0,
      "dc_needed": 2
@@ -2823,6 +2896,12 @@
     },
     {
      "cid": "S1238",
+     "tier": "M",
+     "served": 887.0,
+     "dc_needed": 2
+    },
+    {
+     "cid": "S1239",
      "tier": "M",
      "served": 887.0,
      "dc_needed": 2
@@ -2876,18 +2955,6 @@
      "dc_needed": 2
     },
     {
-     "cid": "S1278",
-     "tier": "M",
-     "served": 887.0,
-     "dc_needed": 2
-    },
-    {
-     "cid": "S1279",
-     "tier": "M",
-     "served": 887.0,
-     "dc_needed": 2
-    },
-    {
      "cid": "S1282",
      "tier": "M",
      "served": 887.0,
@@ -2930,25 +2997,25 @@
      "dc_needed": 2
     },
     {
+     "cid": "S1346",
+     "tier": "M",
+     "served": 887.0,
+     "dc_needed": 2
+    },
+    {
      "cid": "S1347",
      "tier": "M",
      "served": 887.0,
      "dc_needed": 2
     },
     {
-     "cid": "S1364",
+     "cid": "S1442",
      "tier": "L",
      "served": 2154.2,
      "dc_needed": 4
     },
     {
      "cid": "S1445",
-     "tier": "L",
-     "served": 2154.2,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S1545",
      "tier": "L",
      "served": 2154.2,
      "dc_needed": 4
@@ -2972,47 +3039,35 @@
      "dc_needed": 4
     }
    ],
-   "npv_true_total": -1086414.1331095006,
-   "n_npv_true_pos": 0
+   "npv_true_total": -223878.9312848236,
+   "n_npv_true_pos": 17
   },
   "coverage_12": {
-   "n": 81,
-   "served": 102010.40827617211,
-   "served_pct_resid": 0.7419296417843747,
-   "capex": 11974026.502540337,
-   "npv_model": 1677195.5691138853,
-   "objective": 67268.20324022988,
-   "gap": 0.017254922988124633,
-   "dual_bound": 68428.91090668956,
+   "n": 82,
+   "served": 98838.57621558988,
+   "served_pct_resid": 0.725158039323782,
+   "capex": 11982458.056437956,
+   "npv_model": 3447186.5455088974,
+   "objective": 67182.2780937398,
+   "gap": 0.013782523793211038,
+   "dual_bound": 68108.2194400489,
    "status": 1,
-   "sec": 90.7,
+   "sec": 91.7,
    "tiers": {
-    "M": 57,
-    "L": 24
+    "M": 61,
+    "L": 21
    },
-   "mean_dc_installed": 2.5925925925925926,
+   "mean_dc_installed": 2.5121951219512195,
    "n_hubs_underqueued": 0,
    "sel": [
     {
+     "cid": "S0028",
+     "tier": "M",
+     "served": 887.0,
+     "dc_needed": 2
+    },
+    {
      "cid": "S0035",
-     "tier": "M",
-     "served": 887.0,
-     "dc_needed": 2
-    },
-    {
-     "cid": "S0068",
-     "tier": "M",
-     "served": 887.0,
-     "dc_needed": 2
-    },
-    {
-     "cid": "S0102",
-     "tier": "M",
-     "served": 887.0,
-     "dc_needed": 2
-    },
-    {
-     "cid": "S0106",
      "tier": "M",
      "served": 887.0,
      "dc_needed": 2
@@ -3036,10 +3091,16 @@
      "dc_needed": 2
     },
     {
-     "cid": "S0148",
+     "cid": "S0141",
      "tier": "M",
      "served": 887.0,
      "dc_needed": 2
+    },
+    {
+     "cid": "S0256",
+     "tier": "L",
+     "served": 2154.2,
+     "dc_needed": 4
     },
     {
      "cid": "S0258",
@@ -3054,19 +3115,31 @@
      "dc_needed": 2
     },
     {
-     "cid": "S0316",
+     "cid": "S0280",
      "tier": "M",
      "served": 887.0,
      "dc_needed": 2
     },
     {
-     "cid": "S0317",
+     "cid": "S0293",
+     "tier": "M",
+     "served": 887.0,
+     "dc_needed": 2
+    },
+    {
+     "cid": "S0332",
      "tier": "M",
      "served": 887.0,
      "dc_needed": 2
     },
     {
      "cid": "S0418",
+     "tier": "M",
+     "served": 887.0,
+     "dc_needed": 2
+    },
+    {
+     "cid": "S0537",
      "tier": "M",
      "served": 887.0,
      "dc_needed": 2
@@ -3084,7 +3157,7 @@
      "dc_needed": 4
     },
     {
-     "cid": "S0562",
+     "cid": "S0565",
      "tier": "M",
      "served": 887.0,
      "dc_needed": 2
@@ -3096,28 +3169,34 @@
      "dc_needed": 2
     },
     {
-     "cid": "S0597",
-     "tier": "M",
-     "served": 887.0,
-     "dc_needed": 2
-    },
-    {
      "cid": "S0618",
+     "tier": "L",
+     "served": 2102.5,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0622",
      "tier": "M",
      "served": 887.0,
      "dc_needed": 2
     },
     {
-     "cid": "S0624",
+     "cid": "S0669",
+     "tier": "M",
+     "served": 887.0,
+     "dc_needed": 2
+    },
+    {
+     "cid": "S0707",
      "tier": "M",
      "served": 887.0,
      "dc_needed": 2
     },
     {
      "cid": "S0710",
-     "tier": "L",
-     "served": 2154.2,
-     "dc_needed": 4
+     "tier": "M",
+     "served": 887.0,
+     "dc_needed": 2
     },
     {
      "cid": "S0711",
@@ -3132,37 +3211,19 @@
      "dc_needed": 4
     },
     {
-     "cid": "S0721",
-     "tier": "M",
-     "served": 887.0,
-     "dc_needed": 2
-    },
-    {
-     "cid": "S0725",
-     "tier": "L",
-     "served": 2154.2,
-     "dc_needed": 4
-    },
-    {
      "cid": "S0730",
      "tier": "L",
      "served": 2154.2,
      "dc_needed": 4
     },
     {
-     "cid": "S0736",
-     "tier": "L",
-     "served": 2154.2,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0738",
-     "tier": "L",
-     "served": 2154.2,
-     "dc_needed": 4
-    },
-    {
      "cid": "S0781",
+     "tier": "L",
+     "served": 2154.2,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0800",
      "tier": "L",
      "served": 2154.2,
      "dc_needed": 4
@@ -3180,31 +3241,37 @@
      "dc_needed": 4
     },
     {
-     "cid": "S0850",
-     "tier": "L",
-     "served": 2095.2,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0871",
+     "cid": "S0846",
      "tier": "L",
      "served": 2154.2,
      "dc_needed": 4
     },
     {
-     "cid": "S0880",
+     "cid": "S0853",
+     "tier": "L",
+     "served": 2154.2,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0858",
      "tier": "M",
      "served": 887.0,
      "dc_needed": 2
     },
     {
-     "cid": "S0884",
+     "cid": "S0871",
+     "tier": "L",
+     "served": 1930.7,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0872",
      "tier": "L",
      "served": 2154.2,
      "dc_needed": 4
     },
     {
-     "cid": "S0886",
+     "cid": "S0876",
      "tier": "L",
      "served": 2154.2,
      "dc_needed": 4
@@ -3216,37 +3283,37 @@
      "dc_needed": 2
     },
     {
+     "cid": "S0895",
+     "tier": "M",
+     "served": 887.0,
+     "dc_needed": 2
+    },
+    {
+     "cid": "S0899",
+     "tier": "M",
+     "served": 887.0,
+     "dc_needed": 2
+    },
+    {
+     "cid": "S0935",
+     "tier": "L",
+     "served": 2154.2,
+     "dc_needed": 4
+    },
+    {
      "cid": "S0956",
      "tier": "L",
      "served": 2154.2,
      "dc_needed": 4
     },
     {
-     "cid": "S0957",
-     "tier": "M",
-     "served": 841.2,
-     "dc_needed": 2
-    },
-    {
-     "cid": "S0978",
+     "cid": "S1095",
      "tier": "L",
      "served": 2154.2,
      "dc_needed": 4
     },
     {
-     "cid": "S1152",
-     "tier": "M",
-     "served": 887.0,
-     "dc_needed": 2
-    },
-    {
-     "cid": "S1163",
-     "tier": "M",
-     "served": 887.0,
-     "dc_needed": 2
-    },
-    {
-     "cid": "S1164",
+     "cid": "S1176",
      "tier": "M",
      "served": 887.0,
      "dc_needed": 2
@@ -3265,6 +3332,18 @@
     },
     {
      "cid": "S1180",
+     "tier": "M",
+     "served": 887.0,
+     "dc_needed": 2
+    },
+    {
+     "cid": "S1188",
+     "tier": "M",
+     "served": 887.0,
+     "dc_needed": 2
+    },
+    {
+     "cid": "S1199",
      "tier": "M",
      "served": 887.0,
      "dc_needed": 2
@@ -3300,12 +3379,6 @@
      "dc_needed": 2
     },
     {
-     "cid": "S1228",
-     "tier": "M",
-     "served": 887.0,
-     "dc_needed": 2
-    },
-    {
      "cid": "S1230",
      "tier": "M",
      "served": 887.0,
@@ -3336,13 +3409,19 @@
      "dc_needed": 2
     },
     {
-     "cid": "S1240",
+     "cid": "S1255",
      "tier": "M",
      "served": 887.0,
      "dc_needed": 2
     },
     {
      "cid": "S1267",
+     "tier": "M",
+     "served": 887.0,
+     "dc_needed": 2
+    },
+    {
+     "cid": "S1268",
      "tier": "M",
      "served": 887.0,
      "dc_needed": 2
@@ -3355,12 +3434,6 @@
     },
     {
      "cid": "S1277",
-     "tier": "M",
-     "served": 887.0,
-     "dc_needed": 2
-    },
-    {
-     "cid": "S1278",
      "tier": "M",
      "served": 887.0,
      "dc_needed": 2
@@ -3432,34 +3505,34 @@
      "dc_needed": 2
     },
     {
-     "cid": "S1364",
-     "tier": "L",
-     "served": 2154.2,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S1378",
+     "cid": "S1373",
      "tier": "M",
      "served": 887.0,
      "dc_needed": 2
     },
     {
-     "cid": "S1442",
+     "cid": "S1382",
+     "tier": "M",
+     "served": 887.0,
+     "dc_needed": 2
+    },
+    {
+     "cid": "S1390",
+     "tier": "M",
+     "served": 887.0,
+     "dc_needed": 2
+    },
+    {
+     "cid": "S1446",
      "tier": "L",
-     "served": 2154.2,
+     "served": 1919.6,
      "dc_needed": 4
     },
     {
-     "cid": "S1445",
-     "tier": "L",
-     "served": 2062.2,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S1543",
-     "tier": "L",
-     "served": 2098.5,
-     "dc_needed": 4
+     "cid": "S1459",
+     "tier": "M",
+     "served": 887.0,
+     "dc_needed": 2
     },
     {
      "cid": "S1564",
@@ -3468,10 +3541,10 @@
      "dc_needed": 4
     },
     {
-     "cid": "S1651",
-     "tier": "L",
-     "served": 2154.2,
-     "dc_needed": 4
+     "cid": "S1653",
+     "tier": "M",
+     "served": 887.0,
+     "dc_needed": 2
     },
     {
      "cid": "S1655",
@@ -3480,20 +3553,20 @@
      "dc_needed": 4
     }
    ],
-   "npv_true_total": -2116519.190209515,
-   "n_npv_true_pos": 0
+   "npv_true_total": -1042408.6250232676,
+   "n_npv_true_pos": 14
   },
   "profit_2": {
    "n": 10,
-   "served": 20275.200000000004,
-   "served_pct_resid": 0.14746310819952177,
-   "capex": 1998903.801826446,
-   "npv_model": 608060.4151372279,
-   "objective": 952152.4721628958,
-   "gap": 0.0017147641851206017,
-   "dual_bound": 953785.1891209348,
+   "served": 20275.200000000037,
+   "served_pct_resid": 0.14875491778460584,
+   "capex": 1992874.2224932446,
+   "npv_model": 963638.6739539166,
+   "objective": 1476447.4035753706,
+   "gap": 0.0021195043960207855,
+   "dual_bound": 1479576.740337742,
    "status": 0,
-   "sec": 1.1,
+   "sec": 4.0,
    "tiers": {
     "L": 9,
     "M": 1
@@ -3520,12 +3593,6 @@
      "dc_needed": 4
     },
     {
-     "cid": "S0696",
-     "tier": "L",
-     "served": 2154.2,
-     "dc_needed": 4
-    },
-    {
      "cid": "S0750",
      "tier": "L",
      "served": 2154.2,
@@ -3533,6 +3600,12 @@
     },
     {
      "cid": "S0876",
+     "tier": "L",
+     "served": 2154.2,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0976",
      "tier": "L",
      "served": 2154.2,
      "dc_needed": 4
@@ -3550,7 +3623,7 @@
      "dc_needed": 4
     },
     {
-     "cid": "S1228",
+     "cid": "S1275",
      "tier": "M",
      "served": 887.0,
      "dc_needed": 2
@@ -3562,20 +3635,20 @@
      "dc_needed": 4
     }
    ],
-   "npv_true_total": -104262.2335750068,
-   "n_npv_true_pos": 0
+   "npv_true_total": 132009.25857704278,
+   "n_npv_true_pos": 10
   },
   "profit_5": {
    "n": 23,
-   "served": 49547.520000000004,
-   "served_pct_resid": 0.3603629706625813,
-   "capex": 4999394.151352861,
-   "npv_model": 1415612.2139160105,
-   "objective": 2216412.0091070156,
-   "gap": 0.006197132244281071,
-   "dual_bound": 2230147.4074352644,
+   "served": 49547.52,
+   "served_pct_resid": 0.36351983033612983,
+   "capex": 4987807.142755524,
+   "npv_model": 2386374.1645998615,
+   "objective": 3505111.2768047834,
+   "gap": 0.005116794083908151,
+   "dual_bound": 3523046.209449378,
    "status": 0,
-   "sec": 2.2,
+   "sec": 6.0,
    "tiers": {
     "L": 23
    },
@@ -3607,12 +3680,6 @@
      "dc_needed": 4
     },
     {
-     "cid": "S0709",
-     "tier": "L",
-     "served": 2154.2,
-     "dc_needed": 4
-    },
-    {
      "cid": "S0722",
      "tier": "L",
      "served": 2154.2,
@@ -3626,12 +3693,6 @@
     },
     {
      "cid": "S0731",
-     "tier": "L",
-     "served": 2154.2,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0737",
      "tier": "L",
      "served": 2154.2,
      "dc_needed": 4
@@ -3691,6 +3752,12 @@
      "dc_needed": 4
     },
     {
+     "cid": "S0935",
+     "tier": "L",
+     "served": 2154.2,
+     "dc_needed": 4
+    },
+    {
      "cid": "S0976",
      "tier": "L",
      "served": 2154.2,
@@ -3698,6 +3765,12 @@
     },
     {
      "cid": "S0980",
+     "tier": "L",
+     "served": 2154.2,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S1095",
      "tier": "L",
      "served": 2154.2,
      "dc_needed": 4
@@ -3721,20 +3794,20 @@
      "dc_needed": 4
     }
    ],
-   "npv_true_total": -322718.26226007735,
-   "n_npv_true_pos": 0
+   "npv_true_total": 272422.35181211395,
+   "n_npv_true_pos": 23
   },
   "profit_8": {
    "n": 36,
    "served": 77552.64,
-   "served_pct_resid": 0.5640463888631706,
-   "capex": 7987510.901586595,
-   "npv_model": 2215871.7546638967,
-   "objective": 3434682.46407229,
-   "gap": 0.001412609985453279,
-   "dual_bound": 3439534.3308178997,
+   "served_pct_resid": 0.5689875605261163,
+   "capex": 7995025.5456210915,
+   "npv_model": 3712267.319911531,
+   "objective": 5460760.844164256,
+   "gap": 0.005446645440093943,
+   "dual_bound": 5490503.672315567,
    "status": 0,
-   "sec": 0.9,
+   "sec": 2.1,
    "tiers": {
     "L": 36
    },
@@ -3760,13 +3833,13 @@
      "dc_needed": 4
     },
     {
-     "cid": "S0360",
+     "cid": "S0696",
      "tier": "L",
      "served": 2154.2,
      "dc_needed": 4
     },
     {
-     "cid": "S0696",
+     "cid": "S0697",
      "tier": "L",
      "served": 2154.2,
      "dc_needed": 4
@@ -3862,13 +3935,13 @@
      "dc_needed": 4
     },
     {
-     "cid": "S0822",
+     "cid": "S0800",
      "tier": "L",
      "served": 2154.2,
      "dc_needed": 4
     },
     {
-     "cid": "S0850",
+     "cid": "S0822",
      "tier": "L",
      "served": 2154.2,
      "dc_needed": 4
@@ -3916,6 +3989,12 @@
      "dc_needed": 4
     },
     {
+     "cid": "S0935",
+     "tier": "L",
+     "served": 2154.2,
+     "dc_needed": 4
+    },
+    {
      "cid": "S0961",
      "tier": "L",
      "served": 2154.2,
@@ -3923,12 +4002,6 @@
     },
     {
      "cid": "S0976",
-     "tier": "L",
-     "served": 2154.2,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0978",
      "tier": "L",
      "served": 2154.2,
      "dc_needed": 4
@@ -3958,33 +4031,27 @@
      "dc_needed": 4
     }
    ],
-   "npv_true_total": -638242.4761673176,
-   "n_npv_true_pos": 0
+   "npv_true_total": 301256.2909720476,
+   "n_npv_true_pos": 36
   },
   "profit_12": {
-   "n": 49,
-   "served": 104289.64248932352,
-   "served_pct_resid": 0.7585066896747038,
-   "capex": 11120112.470591426,
-   "npv_model": 3180948.7485255683,
-   "objective": 4503965.825278434,
-   "gap": 0.0074671480812153685,
-   "dual_bound": 4537597.605048521,
+   "n": 48,
+   "served": 101999.46269141602,
+   "served_pct_resid": 0.7483488047829631,
+   "capex": 10797447.852275498,
+   "npv_model": 5066664.239748381,
+   "objective": 7057375.204593042,
+   "gap": 0.005664937163696001,
+   "dual_bound": 7097354.791667688,
    "status": 0,
-   "sec": 3.7,
+   "sec": 9.1,
    "tiers": {
-    "L": 48,
+    "L": 47,
     "M": 1
    },
-   "mean_dc_installed": 3.9591836734693877,
+   "mean_dc_installed": 3.9583333333333335,
    "n_hubs_underqueued": 0,
    "sel": [
-    {
-     "cid": "S0016",
-     "tier": "L",
-     "served": 2154.2,
-     "dc_needed": 4
-    },
     {
      "cid": "S0031",
      "tier": "L",
@@ -3998,25 +4065,25 @@
      "dc_needed": 4
     },
     {
+     "cid": "S0041",
+     "tier": "L",
+     "served": 2154.2,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0042",
+     "tier": "L",
+     "served": 2154.2,
+     "dc_needed": 4
+    },
+    {
      "cid": "S0256",
      "tier": "L",
      "served": 2154.2,
      "dc_needed": 4
     },
     {
-     "cid": "S0293",
-     "tier": "L",
-     "served": 2154.2,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0316",
-     "tier": "L",
-     "served": 2154.2,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0327",
+     "cid": "S0302",
      "tier": "L",
      "served": 2154.2,
      "dc_needed": 4
@@ -4028,19 +4095,7 @@
      "dc_needed": 4
     },
     {
-     "cid": "S0417",
-     "tier": "L",
-     "served": 2154.2,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0419",
-     "tier": "L",
-     "served": 2154.2,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0501",
+     "cid": "S0673",
      "tier": "L",
      "served": 2154.2,
      "dc_needed": 4
@@ -4064,25 +4119,19 @@
      "dc_needed": 4
     },
     {
-     "cid": "S0712",
-     "tier": "L",
-     "served": 2154.2,
-     "dc_needed": 4
-    },
-    {
      "cid": "S0715",
      "tier": "L",
      "served": 2154.2,
      "dc_needed": 4
     },
     {
-     "cid": "S0722",
+     "cid": "S0721",
      "tier": "L",
      "served": 2154.2,
      "dc_needed": 4
     },
     {
-     "cid": "S0725",
+     "cid": "S0722",
      "tier": "L",
      "served": 2154.2,
      "dc_needed": 4
@@ -4112,6 +4161,18 @@
      "dc_needed": 4
     },
     {
+     "cid": "S0740",
+     "tier": "L",
+     "served": 2154.2,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0742",
+     "tier": "L",
+     "served": 2154.2,
+     "dc_needed": 4
+    },
+    {
      "cid": "S0744",
      "tier": "L",
      "served": 2154.2,
@@ -4136,6 +4197,12 @@
      "dc_needed": 4
     },
     {
+     "cid": "S0763",
+     "tier": "L",
+     "served": 2154.2,
+     "dc_needed": 4
+    },
+    {
      "cid": "S0782",
      "tier": "L",
      "served": 2154.2,
@@ -4154,6 +4221,18 @@
      "dc_needed": 4
     },
     {
+     "cid": "S0800",
+     "tier": "L",
+     "served": 2154.2,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0816",
+     "tier": "L",
+     "served": 2154.2,
+     "dc_needed": 4
+    },
+    {
      "cid": "S0822",
      "tier": "L",
      "served": 2154.2,
@@ -4166,19 +4245,7 @@
      "dc_needed": 4
     },
     {
-     "cid": "S0835",
-     "tier": "L",
-     "served": 2154.2,
-     "dc_needed": 4
-    },
-    {
      "cid": "S0841",
-     "tier": "L",
-     "served": 2154.2,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0850",
      "tier": "L",
      "served": 2154.2,
      "dc_needed": 4
@@ -4196,12 +4263,6 @@
      "dc_needed": 4
     },
     {
-     "cid": "S0872",
-     "tier": "L",
-     "served": 2154.2,
-     "dc_needed": 4
-    },
-    {
      "cid": "S0876",
      "tier": "L",
      "served": 2154.2,
@@ -4209,6 +4270,12 @@
     },
     {
      "cid": "S0884",
+     "tier": "L",
+     "served": 2154.2,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0894",
      "tier": "L",
      "served": 2154.2,
      "dc_needed": 4
@@ -4226,6 +4293,12 @@
      "dc_needed": 4
     },
     {
+     "cid": "S0935",
+     "tier": "L",
+     "served": 2154.2,
+     "dc_needed": 4
+    },
+    {
      "cid": "S0961",
      "tier": "L",
      "served": 2154.2,
@@ -4233,12 +4306,6 @@
     },
     {
      "cid": "S0976",
-     "tier": "L",
-     "served": 2154.2,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0978",
      "tier": "L",
      "served": 2154.2,
      "dc_needed": 4
@@ -4262,423 +4329,121 @@
      "dc_needed": 4
     },
     {
-     "cid": "S1298",
-     "tier": "L",
-     "served": 2153.3,
-     "dc_needed": 4
+     "cid": "S1238",
+     "tier": "M",
+     "served": 750.2,
+     "dc_needed": 2
     },
     {
-     "cid": "S1346",
-     "tier": "M",
-     "served": 887.0,
-     "dc_needed": 2
+     "cid": "S1298",
+     "tier": "L",
+     "served": 2154.2,
+     "dc_needed": 4
     }
    ],
-   "npv_true_total": -1130836.3538377876,
-   "n_npv_true_pos": 0
+   "npv_true_total": 214690.69871595275,
+   "n_npv_true_pos": 40
   },
   "baselines_coverage": {
    "2": {
-    "naive_pop_served": 14192.64,
+    "naive_pop_served": 14192.639999999996,
     "naive_sites": 16,
-    "greedy_eff_served": 20401.920000000006,
-    "greedy_sites": 13,
-    "milp_served": 19261.440000000002,
-    "uplift_vs_naive_pct": 35.714285714285744,
-    "uplift_vs_greedy_pct": -5.590062111801252,
-    "milp_cov_obj": 15396.303208779591,
-    "naive_cov_obj": 8177.563252923323,
-    "greedy_cov_obj": 12303.223503201732,
-    "obj_uplift_vs_naive_pct": 88.27495101643765,
-    "obj_uplift_vs_greedy_pct": 25.14040084513567
+    "greedy_eff_served": 19895.040000000005,
+    "greedy_sites": 11,
+    "milp_served": 18501.12,
+    "uplift_vs_naive_pct": 30.357142857142883,
+    "uplift_vs_greedy_pct": -7.006369426751624,
+    "milp_cov_obj": 15353.49201272264,
+    "naive_cov_obj": 8101.176758405464,
+    "greedy_cov_obj": 11065.944499935045,
+    "obj_uplift_vs_naive_pct": 89.52175061224847,
+    "obj_uplift_vs_greedy_pct": 38.74542758471959
    },
    "5": {
-    "naive_pop_served": 34997.86577246645,
+    "naive_pop_served": 35481.59999999999,
     "naive_sites": 40,
-    "greedy_eff_served": 47600.58166452725,
-    "greedy_sites": 29,
-    "milp_served": 46632.95999999998,
-    "uplift_vs_naive_pct": 33.24515358501403,
-    "uplift_vs_greedy_pct": -2.032793782535558,
-    "milp_cov_obj": 35312.31407195001,
-    "naive_cov_obj": 18096.118331130303,
-    "greedy_cov_obj": 24318.509035798197,
-    "obj_uplift_vs_naive_pct": 95.13750642978009,
-    "obj_uplift_vs_greedy_pct": 45.207561943737254
+    "greedy_eff_served": 42529.01404559926,
+    "greedy_sites": 27,
+    "milp_served": 45492.479999999996,
+    "uplift_vs_naive_pct": 28.214285714285726,
+    "uplift_vs_greedy_pct": 6.968104060026725,
+    "milp_cov_obj": 35466.44275842895,
+    "naive_cov_obj": 18358.980631380397,
+    "greedy_cov_obj": 21389.939559622206,
+    "obj_uplift_vs_naive_pct": 93.18307192833646,
+    "obj_uplift_vs_greedy_pct": 65.80899006081795
    },
    "8": {
-    "naive_pop_served": 48085.03441669576,
+    "naive_pop_served": 47484.62685117281,
     "naive_sites": 64,
-    "greedy_eff_served": 61069.22066620253,
+    "greedy_eff_served": 57653.70477741664,
     "greedy_sites": 45,
-    "milp_served": 73244.16,
-    "uplift_vs_naive_pct": 52.32215363574464,
-    "uplift_vs_greedy_pct": 19.9362939316752,
-    "milp_cov_obj": 52747.16917870766,
-    "naive_cov_obj": 24109.48389736939,
-    "greedy_cov_obj": 33877.70640467752,
-    "obj_uplift_vs_naive_pct": 118.78182628564255,
-    "obj_uplift_vs_greedy_pct": 55.69876115174321
+    "milp_served": 72864.00000000004,
+    "uplift_vs_naive_pct": 53.447557308119386,
+    "uplift_vs_greedy_pct": 26.382164478944947,
+    "milp_cov_obj": 52324.016246508574,
+    "naive_cov_obj": 24090.503172047913,
+    "greedy_cov_obj": 30358.30780139379,
+    "obj_uplift_vs_naive_pct": 117.19768936673711,
+    "obj_uplift_vs_greedy_pct": 72.3548512282569
    },
    "12": {
-    "naive_pop_served": 59147.057058222636,
+    "naive_pop_served": 55295.50505816488,
     "naive_sites": 96,
-    "greedy_eff_served": 81524.44788327177,
-    "greedy_sites": 65,
-    "milp_served": 102010.40827617211,
-    "uplift_vs_naive_pct": 72.46911909033113,
-    "uplift_vs_greedy_pct": 25.1286097910562,
-    "milp_cov_obj": 67268.20324022988,
-    "naive_cov_obj": 31326.128372056923,
-    "greedy_cov_obj": 45923.95499840445,
-    "obj_uplift_vs_naive_pct": 114.7351324150018,
-    "obj_uplift_vs_greedy_pct": 46.47737382933808
+    "greedy_eff_served": 72309.12430768787,
+    "greedy_sites": 66,
+    "milp_served": 98838.57621558988,
+    "uplift_vs_naive_pct": 78.74613155558016,
+    "uplift_vs_greedy_pct": 36.68894093505348,
+    "milp_cov_obj": 67182.2780937398,
+    "naive_cov_obj": 30402.81300299632,
+    "greedy_cov_obj": 41994.51996354127,
+    "obj_uplift_vs_naive_pct": 120.9738884593301,
+    "obj_uplift_vs_greedy_pct": 59.97867853249899
    }
   }
  },
  "H": {
   "coverage_2": {
-   "n": 10,
-   "served": 16088.073979591834,
-   "served_pct_resid": 0.11700981464915072,
-   "capex": 1997919.3948990887,
-   "npv_model": -96368.40401504401,
-   "objective": 12579.812605457837,
-   "gap": 0.004833112124835385,
-   "dual_bound": 12640.612250289432,
-   "status": 0,
-   "sec": 3.6,
-   "tiers": {
-    "L": 8,
-    "M": 2
-   },
-   "mean_dc_installed": 3.6,
-   "n_hubs_underqueued": 0,
-   "sel": [
-    {
-     "cid": "S0036",
-     "tier": "L",
-     "served": 1649.6,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0715",
-     "tier": "L",
-     "served": 1942.3,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0730",
-     "tier": "L",
-     "served": 1942.3,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0738",
-     "tier": "L",
-     "served": 1942.3,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0839",
-     "tier": "L",
-     "served": 1870.0,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0841",
-     "tier": "L",
-     "served": 1870.0,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S1231",
-     "tier": "M",
-     "served": 685.3,
-     "dc_needed": 2
-    },
-    {
-     "cid": "S1267",
-     "tier": "M",
-     "served": 604.4,
-     "dc_needed": 2
-    },
-    {
-     "cid": "S1364",
-     "tier": "L",
-     "served": 1711.6,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S1655",
-     "tier": "L",
-     "served": 1870.0,
-     "dc_needed": 4
-    }
-   ],
-   "npv_true_total": -460755.03080596507,
-   "n_npv_true_pos": 0
-  },
-  "coverage_5": {
-   "n": 25,
-   "served": 39735.459183673476,
-   "served_pct_resid": 0.28899908839171606,
-   "capex": 4999677.794660528,
-   "npv_model": -227651.9344492481,
-   "objective": 29747.744142564265,
-   "gap": 0.0005268302618307267,
-   "dual_bound": 29763.416154399765,
-   "status": 0,
-   "sec": 3.1,
-   "tiers": {
-    "L": 19,
-    "M": 6
-   },
-   "mean_dc_installed": 3.52,
-   "n_hubs_underqueued": 0,
-   "sel": [
-    {
-     "cid": "S0036",
-     "tier": "L",
-     "served": 1649.6,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0259",
-     "tier": "L",
-     "served": 1942.3,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0711",
-     "tier": "L",
-     "served": 1942.3,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0712",
-     "tier": "L",
-     "served": 1942.3,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0715",
-     "tier": "L",
-     "served": 1942.3,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0730",
-     "tier": "L",
-     "served": 1942.3,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0738",
-     "tier": "L",
-     "served": 1942.3,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0781",
-     "tier": "L",
-     "served": 1870.0,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0839",
-     "tier": "L",
-     "served": 1870.0,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0841",
-     "tier": "L",
-     "served": 1870.0,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0871",
-     "tier": "L",
-     "served": 1942.3,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0938",
-     "tier": "L",
-     "served": 1942.3,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0956",
-     "tier": "L",
-     "served": 1942.3,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0966",
-     "tier": "L",
-     "served": 1942.3,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0970",
-     "tier": "L",
-     "served": 1942.3,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S1107",
-     "tier": "L",
-     "served": 1870.0,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S1178",
-     "tier": "M",
-     "served": 685.3,
-     "dc_needed": 2
-    },
-    {
-     "cid": "S1180",
-     "tier": "M",
-     "served": 687.1,
-     "dc_needed": 2
-    },
-    {
-     "cid": "S1202",
-     "tier": "M",
-     "served": 659.5,
-     "dc_needed": 2
-    },
-    {
-     "cid": "S1231",
-     "tier": "M",
-     "served": 685.3,
-     "dc_needed": 2
-    },
-    {
-     "cid": "S1267",
-     "tier": "M",
-     "served": 604.4,
-     "dc_needed": 2
-    },
-    {
-     "cid": "S1275",
-     "tier": "M",
-     "served": 687.1,
-     "dc_needed": 2
-    },
-    {
-     "cid": "S1364",
-     "tier": "L",
-     "served": 1711.6,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S1651",
-     "tier": "L",
-     "served": 1649.6,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S1655",
-     "tier": "L",
-     "served": 1870.0,
-     "dc_needed": 4
-    }
-   ],
-   "npv_true_total": -1198751.2570648945,
-   "n_npv_true_pos": 0
-  },
-  "coverage_8": {
-   "n": 41,
-   "served": 61889.923469387744,
-   "served_pct_resid": 0.45013023205820135,
-   "capex": 7999356.945985531,
-   "npv_model": -682612.5059848037,
-   "objective": 44689.191441250514,
-   "gap": 0.003621769990852259,
-   "dual_bound": 44851.04541372789,
+   "n": 9,
+   "served": 16210.331632653071,
+   "served_pct_resid": 0.11893182554433487,
+   "capex": 1996601.2474896577,
+   "npv_model": 317824.6013700922,
+   "objective": 12748.181833083681,
+   "gap": 0.004208621294698836,
+   "dual_bound": 12801.83410261509,
    "status": 0,
    "sec": 4.6,
    "tiers": {
-    "L": 30,
-    "M": 11
+    "L": 8,
+    "M": 1
    },
-   "mean_dc_installed": 3.4634146341463414,
+   "mean_dc_installed": 3.7777777777777777,
    "n_hubs_underqueued": 0,
    "sel": [
     {
-     "cid": "S0035",
-     "tier": "M",
-     "served": 685.3,
-     "dc_needed": 2
-    },
-    {
-     "cid": "S0036",
+     "cid": "S0618",
      "tier": "L",
-     "served": 1649.6,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0259",
-     "tier": "L",
-     "served": 1942.3,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0360",
-     "tier": "L",
-     "served": 1649.6,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0711",
-     "tier": "L",
-     "served": 1942.3,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0712",
-     "tier": "L",
-     "served": 1942.3,
+     "served": 1963.0,
      "dc_needed": 4
     },
     {
      "cid": "S0715",
      "tier": "L",
-     "served": 1942.3,
+     "served": 1963.0,
      "dc_needed": 4
     },
     {
      "cid": "S0730",
      "tier": "L",
-     "served": 1942.3,
+     "served": 1963.0,
      "dc_needed": 4
     },
     {
      "cid": "S0738",
      "tier": "L",
-     "served": 1942.3,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0754",
-     "tier": "L",
-     "served": 1711.6,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0781",
-     "tier": "L",
-     "served": 1870.0,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0835",
-     "tier": "L",
-     "served": 1711.6,
+     "served": 1963.0,
      "dc_needed": 4
     },
     {
@@ -4688,165 +4453,187 @@
      "dc_needed": 4
     },
     {
-     "cid": "S0841",
+     "cid": "S0876",
      "tier": "L",
-     "served": 1870.0,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0846",
-     "tier": "L",
-     "served": 1711.6,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0858",
-     "tier": "L",
-     "served": 1942.3,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0871",
-     "tier": "L",
-     "served": 1942.3,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0884",
-     "tier": "L",
-     "served": 1629.0,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0891",
-     "tier": "L",
-     "served": 1629.0,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0938",
-     "tier": "L",
-     "served": 1942.3,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0956",
-     "tier": "L",
-     "served": 1942.3,
+     "served": 1963.0,
      "dc_needed": 4
     },
     {
      "cid": "S0962",
      "tier": "L",
-     "served": 1711.6,
+     "served": 1963.0,
      "dc_needed": 4
     },
     {
-     "cid": "S0966",
+     "cid": "S1180",
+     "tier": "M",
+     "served": 692.2,
+     "dc_needed": 2
+    },
+    {
+     "cid": "S1655",
      "tier": "L",
-     "served": 1942.3,
+     "served": 1870.0,
      "dc_needed": 4
-    },
+    }
+   ],
+   "npv_true_total": -219243.24887578646,
+   "n_npv_true_pos": 0
+  },
+  "coverage_5": {
+   "n": 24,
+   "served": 39601.14795918367,
+   "served_pct_resid": 0.2905453711353953,
+   "capex": 4991842.183017106,
+   "npv_model": 602620.4602093508,
+   "objective": 30352.746225615563,
+   "gap": 0.0017253694074740665,
+   "dual_bound": 30405.115925386064,
+   "status": 0,
+   "sec": 5.8,
+   "tiers": {
+    "L": 19,
+    "M": 5
+   },
+   "mean_dc_installed": 3.5833333333333335,
+   "n_hubs_underqueued": 0,
+   "sel": [
     {
-     "cid": "S0970",
+     "cid": "S0036",
      "tier": "L",
-     "served": 1942.3,
+     "served": 1715.1,
      "dc_needed": 4
     },
     {
-     "cid": "S1107",
+     "cid": "S0134",
+     "tier": "M",
+     "served": 692.2,
+     "dc_needed": 2
+    },
+    {
+     "cid": "S0259",
+     "tier": "L",
+     "served": 1938.9,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0561",
+     "tier": "L",
+     "served": 1963.0,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0618",
+     "tier": "L",
+     "served": 1963.0,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0711",
+     "tier": "L",
+     "served": 1963.0,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0715",
+     "tier": "L",
+     "served": 1963.0,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0730",
+     "tier": "L",
+     "served": 1963.0,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0738",
+     "tier": "L",
+     "served": 1963.0,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0751",
+     "tier": "L",
+     "served": 1963.0,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0781",
      "tier": "L",
      "served": 1870.0,
      "dc_needed": 4
     },
     {
-     "cid": "S1152",
-     "tier": "M",
-     "served": 687.1,
-     "dc_needed": 2
+     "cid": "S0821",
+     "tier": "L",
+     "served": 1715.1,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0839",
+     "tier": "L",
+     "served": 1870.0,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0841",
+     "tier": "L",
+     "served": 1870.0,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0853",
+     "tier": "L",
+     "served": 1963.0,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0871",
+     "tier": "L",
+     "served": 1963.0,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0876",
+     "tier": "L",
+     "served": 1963.0,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0962",
+     "tier": "L",
+     "served": 1963.0,
+     "dc_needed": 4
     },
     {
      "cid": "S1178",
      "tier": "M",
-     "served": 685.3,
+     "served": 683.6,
      "dc_needed": 2
     },
     {
      "cid": "S1180",
      "tier": "M",
-     "served": 687.1,
-     "dc_needed": 2
-    },
-    {
-     "cid": "S1200",
-     "tier": "M",
-     "served": 685.3,
-     "dc_needed": 2
-    },
-    {
-     "cid": "S1202",
-     "tier": "M",
-     "served": 659.5,
+     "served": 692.2,
      "dc_needed": 2
     },
     {
      "cid": "S1231",
      "tier": "M",
-     "served": 685.3,
-     "dc_needed": 2
-    },
-    {
-     "cid": "S1240",
-     "tier": "M",
-     "served": 687.1,
+     "served": 683.6,
      "dc_needed": 2
     },
     {
      "cid": "S1267",
      "tier": "M",
-     "served": 604.4,
+     "served": 692.2,
      "dc_needed": 2
-    },
-    {
-     "cid": "S1275",
-     "tier": "M",
-     "served": 687.1,
-     "dc_needed": 2
-    },
-    {
-     "cid": "S1344",
-     "tier": "M",
-     "served": 585.5,
-     "dc_needed": 2
-    },
-    {
-     "cid": "S1364",
-     "tier": "L",
-     "served": 1711.6,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S1445",
-     "tier": "L",
-     "served": 1629.0,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S1545",
-     "tier": "L",
-     "served": 1629.0,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S1609",
-     "tier": "L",
-     "served": 1870.0,
-     "dc_needed": 4
     },
     {
      "cid": "S1651",
      "tier": "L",
-     "served": 1649.6,
+     "served": 1715.1,
      "dc_needed": 4
     },
     {
@@ -4856,91 +4643,49 @@
      "dc_needed": 4
     }
    ],
-   "npv_true_total": -2082973.6132776497,
+   "npv_true_total": -656425.2334668038,
    "n_npv_true_pos": 0
   },
-  "coverage_12": {
-   "n": 64,
-   "served": 88722.89540816325,
-   "served_pct_resid": 0.6452885261476498,
-   "capex": 11989074.518408567,
-   "npv_model": -1427098.438521364,
-   "objective": 60876.02171280445,
-   "gap": 0.005407433201467348,
-   "dual_bound": 61205.20473378752,
+  "coverage_8": {
+   "n": 38,
+   "served": 62847.32142857143,
+   "served_pct_resid": 0.46109770222191754,
+   "capex": 7992325.193945313,
+   "npv_model": 841891.5628724697,
+   "objective": 45506.2843754898,
+   "gap": 0.002752466241286365,
+   "dual_bound": 45631.53888699971,
    "status": 0,
-   "sec": 9.6,
+   "sec": 6.9,
    "tiers": {
-    "L": 41,
-    "M": 23
+    "L": 31,
+    "M": 7
    },
-   "mean_dc_installed": 3.28125,
+   "mean_dc_installed": 3.6315789473684212,
    "n_hubs_underqueued": 0,
    "sel": [
     {
-     "cid": "S0028",
-     "tier": "L",
-     "served": 1711.6,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0035",
-     "tier": "M",
-     "served": 685.3,
-     "dc_needed": 2
-    },
-    {
      "cid": "S0036",
      "tier": "L",
-     "served": 1649.6,
+     "served": 1715.1,
      "dc_needed": 4
-    },
-    {
-     "cid": "S0080",
-     "tier": "M",
-     "served": 685.3,
-     "dc_needed": 2
     },
     {
      "cid": "S0259",
      "tier": "L",
-     "served": 1942.3,
+     "served": 1938.9,
      "dc_needed": 4
     },
     {
-     "cid": "S0280",
-     "tier": "M",
-     "served": 685.3,
-     "dc_needed": 2
-    },
-    {
-     "cid": "S0307",
-     "tier": "M",
-     "served": 687.1,
-     "dc_needed": 2
-    },
-    {
-     "cid": "S0317",
-     "tier": "M",
-     "served": 659.5,
-     "dc_needed": 2
-    },
-    {
-     "cid": "S0360",
+     "cid": "S0561",
      "tier": "L",
-     "served": 1649.6,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0504",
-     "tier": "L",
-     "served": 1870.0,
+     "served": 1963.0,
      "dc_needed": 4
     },
     {
      "cid": "S0618",
      "tier": "L",
-     "served": 1942.3,
+     "served": 1963.0,
      "dc_needed": 4
     },
     {
@@ -4952,49 +4697,25 @@
     {
      "cid": "S0711",
      "tier": "L",
-     "served": 1942.3,
+     "served": 1963.0,
      "dc_needed": 4
     },
     {
      "cid": "S0715",
      "tier": "L",
-     "served": 1942.3,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0721",
-     "tier": "L",
-     "served": 1870.0,
+     "served": 1963.0,
      "dc_needed": 4
     },
     {
      "cid": "S0730",
      "tier": "L",
-     "served": 1942.3,
+     "served": 1963.0,
      "dc_needed": 4
     },
     {
      "cid": "S0738",
      "tier": "L",
-     "served": 1942.3,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0744",
-     "tier": "L",
-     "served": 1649.6,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0754",
-     "tier": "L",
-     "served": 1711.6,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0771",
-     "tier": "L",
-     "served": 1942.3,
+     "served": 1963.0,
      "dc_needed": 4
     },
     {
@@ -5004,15 +4725,15 @@
      "dc_needed": 4
     },
     {
-     "cid": "S0784",
+     "cid": "S0800",
      "tier": "L",
-     "served": 1942.3,
+     "served": 1963.0,
      "dc_needed": 4
     },
     {
-     "cid": "S0835",
+     "cid": "S0821",
      "tier": "L",
-     "served": 1711.6,
+     "served": 1715.1,
      "dc_needed": 4
     },
     {
@@ -5030,109 +4751,85 @@
     {
      "cid": "S0846",
      "tier": "L",
-     "served": 1711.6,
+     "served": 1715.1,
      "dc_needed": 4
     },
     {
      "cid": "S0853",
      "tier": "L",
-     "served": 1711.6,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0858",
-     "tier": "L",
-     "served": 1942.3,
+     "served": 1963.0,
      "dc_needed": 4
     },
     {
      "cid": "S0871",
      "tier": "L",
-     "served": 1942.3,
+     "served": 1963.0,
      "dc_needed": 4
     },
     {
-     "cid": "S0872",
+     "cid": "S0876",
      "tier": "L",
-     "served": 1942.3,
+     "served": 1963.0,
      "dc_needed": 4
     },
     {
      "cid": "S0884",
      "tier": "L",
-     "served": 1629.0,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0886",
-     "tier": "L",
-     "served": 1629.0,
+     "served": 1656.5,
      "dc_needed": 4
     },
     {
      "cid": "S0891",
      "tier": "L",
-     "served": 1629.0,
+     "served": 1656.5,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0935",
+     "tier": "L",
+     "served": 1938.9,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0938",
+     "tier": "L",
+     "served": 1963.0,
      "dc_needed": 4
     },
     {
      "cid": "S0956",
      "tier": "L",
-     "served": 1942.3,
+     "served": 1963.0,
      "dc_needed": 4
     },
     {
      "cid": "S0962",
      "tier": "L",
-     "served": 1711.6,
+     "served": 1963.0,
      "dc_needed": 4
     },
     {
      "cid": "S0970",
      "tier": "L",
-     "served": 1942.3,
+     "served": 1963.0,
      "dc_needed": 4
-    },
-    {
-     "cid": "S0976",
-     "tier": "L",
-     "served": 1649.6,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0978",
-     "tier": "L",
-     "served": 1629.0,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S1152",
-     "tier": "M",
-     "served": 687.1,
-     "dc_needed": 2
-    },
-    {
-     "cid": "S1159",
-     "tier": "M",
-     "served": 685.3,
-     "dc_needed": 2
     },
     {
      "cid": "S1178",
      "tier": "M",
-     "served": 685.3,
+     "served": 683.6,
      "dc_needed": 2
     },
     {
      "cid": "S1180",
      "tier": "M",
-     "served": 687.1,
+     "served": 692.2,
      "dc_needed": 2
     },
     {
      "cid": "S1200",
      "tier": "M",
-     "served": 685.3,
+     "served": 683.6,
      "dc_needed": 2
     },
     {
@@ -5142,99 +4839,33 @@
      "dc_needed": 2
     },
     {
-     "cid": "S1228",
-     "tier": "M",
-     "served": 604.4,
-     "dc_needed": 2
-    },
-    {
      "cid": "S1231",
      "tier": "M",
-     "served": 685.3,
-     "dc_needed": 2
-    },
-    {
-     "cid": "S1236",
-     "tier": "M",
-     "served": 576.8,
-     "dc_needed": 2
-    },
-    {
-     "cid": "S1238",
-     "tier": "M",
-     "served": 659.5,
-     "dc_needed": 2
-    },
-    {
-     "cid": "S1239",
-     "tier": "M",
-     "served": 685.3,
+     "served": 683.6,
      "dc_needed": 2
     },
     {
      "cid": "S1240",
      "tier": "M",
-     "served": 687.1,
+     "served": 692.2,
      "dc_needed": 2
     },
     {
      "cid": "S1267",
      "tier": "M",
-     "served": 604.4,
+     "served": 692.2,
      "dc_needed": 2
-    },
-    {
-     "cid": "S1269",
-     "tier": "M",
-     "served": 685.3,
-     "dc_needed": 2
-    },
-    {
-     "cid": "S1288",
-     "tier": "M",
-     "served": 659.5,
-     "dc_needed": 2
-    },
-    {
-     "cid": "S1314",
-     "tier": "M",
-     "served": 585.5,
-     "dc_needed": 2
-    },
-    {
-     "cid": "S1344",
-     "tier": "M",
-     "served": 585.5,
-     "dc_needed": 2
-    },
-    {
-     "cid": "S1346",
-     "tier": "M",
-     "served": 685.3,
-     "dc_needed": 2
-    },
-    {
-     "cid": "S1364",
-     "tier": "L",
-     "served": 1711.6,
-     "dc_needed": 4
     },
     {
      "cid": "S1442",
      "tier": "L",
-     "served": 1443.0,
+     "served": 1474.0,
      "dc_needed": 4
     },
     {
-     "cid": "S1445",
+     "cid": "S1459",
      "tier": "L",
-     "served": 1629.0,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S1545",
-     "tier": "L",
-     "served": 1629.0,
+     "served": 1963.0,
      "dc_needed": 4
     },
     {
@@ -5252,7 +4883,7 @@
     {
      "cid": "S1651",
      "tier": "L",
-     "served": 1649.6,
+     "served": 1715.1,
      "dc_needed": 4
     },
     {
@@ -5262,651 +4893,199 @@
      "dc_needed": 4
     }
    ],
-   "npv_true_total": -3425460.0756409755,
+   "npv_true_total": -1135320.6677584904,
    "n_npv_true_pos": 0
   },
-  "profit_2": {
-   "n": 8,
-   "served": 15466.454081632652,
-   "served_pct_resid": 0.112488724732813,
-   "capex": 1907946.7877412634,
-   "npv_model": 296030.0951198249,
-   "objective": 328965.6753284735,
-   "gap": 0.00648297525604834,
-   "dual_bound": 331098.3516617173,
+  "coverage_12": {
+   "n": 62,
+   "served": 89885.2040816325,
+   "served_pct_resid": 0.6594690135345513,
+   "capex": 11956946.877384182,
+   "npv_model": 707787.2553495135,
+   "objective": 61804.9876134747,
+   "gap": 0.005626806700260173,
+   "dual_bound": 62152.7523318877,
    "status": 0,
-   "sec": 1.0,
+   "sec": 8.8,
    "tiers": {
-    "L": 8
+    "L": 41,
+    "M": 21
    },
-   "mean_dc_installed": 4.0,
+   "mean_dc_installed": 3.3225806451612905,
    "n_hubs_underqueued": 0,
    "sel": [
     {
-     "cid": "S0031",
-     "tier": "L",
-     "served": 1942.3,
-     "dc_needed": 4
+     "cid": "S0035",
+     "tier": "M",
+     "served": 683.6,
+     "dc_needed": 2
     },
     {
-     "cid": "S0316",
+     "cid": "S0036",
      "tier": "L",
-     "served": 1942.3,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0417",
-     "tier": "L",
-     "served": 1942.3,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0419",
-     "tier": "L",
-     "served": 1942.3,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0749",
-     "tier": "L",
-     "served": 1942.3,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0872",
-     "tier": "L",
-     "served": 1942.3,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0876",
-     "tier": "L",
-     "served": 1942.3,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0980",
-     "tier": "L",
-     "served": 1870.0,
-     "dc_needed": 4
-    }
-   ],
-   "npv_true_total": -398744.7682968438,
-   "n_npv_true_pos": 0
-  },
-  "profit_5": {
-   "n": 21,
-   "served": 40644.642857142855,
-   "served_pct_resid": 0.29561165203666423,
-   "capex": 4991184.451468211,
-   "npv_model": 606622.4645896268,
-   "objective": 676333.4853561395,
-   "gap": 0.008754083956025902,
-   "dual_bound": 682254.1654692186,
-   "status": 0,
-   "sec": 1.8,
-   "tiers": {
-    "L": 21
-   },
-   "mean_dc_installed": 4.0,
-   "n_hubs_underqueued": 0,
-   "sel": [
-    {
-     "cid": "S0031",
-     "tier": "L",
-     "served": 1942.3,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0147",
-     "tier": "L",
-     "served": 1942.3,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0316",
-     "tier": "L",
-     "served": 1942.3,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0417",
-     "tier": "L",
-     "served": 1942.3,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0419",
-     "tier": "L",
-     "served": 1942.3,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0429",
-     "tier": "L",
-     "served": 1942.3,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0501",
-     "tier": "L",
-     "served": 1942.3,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0712",
-     "tier": "L",
-     "served": 1942.3,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0721",
-     "tier": "L",
-     "served": 1870.0,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0730",
-     "tier": "L",
-     "served": 1942.3,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0736",
-     "tier": "L",
-     "served": 1942.3,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0738",
-     "tier": "L",
-     "served": 1942.3,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0742",
-     "tier": "L",
-     "served": 1942.3,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0747",
-     "tier": "L",
-     "served": 1942.3,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0749",
-     "tier": "L",
-     "served": 1942.3,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0785",
-     "tier": "L",
-     "served": 1942.3,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0840",
-     "tier": "L",
-     "served": 1942.3,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0872",
-     "tier": "L",
-     "served": 1942.3,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0876",
-     "tier": "L",
-     "served": 1942.3,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0894",
-     "tier": "L",
-     "served": 1942.3,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0980",
-     "tier": "L",
-     "served": 1870.0,
-     "dc_needed": 4
-    }
-   ],
-   "npv_true_total": -1029068.7683014971,
-   "n_npv_true_pos": 0
-  },
-  "profit_8": {
-   "n": 33,
-   "served": 63808.16326530612,
-   "served_pct_resid": 0.46408173944545966,
-   "capex": 7924529.347259138,
-   "npv_model": 804738.2362596485,
-   "objective": 906906.6682890416,
-   "gap": 0.006848144881944774,
-   "dual_bound": 913117.2965478868,
-   "status": 0,
-   "sec": 1.6,
-   "tiers": {
-    "L": 33
-   },
-   "mean_dc_installed": 4.0,
-   "n_hubs_underqueued": 0,
-   "sel": [
-    {
-     "cid": "S0031",
-     "tier": "L",
-     "served": 1942.3,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0101",
-     "tier": "L",
-     "served": 1942.3,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0147",
-     "tier": "L",
-     "served": 1942.3,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0170",
-     "tier": "L",
-     "served": 1942.3,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0293",
-     "tier": "L",
-     "served": 1870.0,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0316",
-     "tier": "L",
-     "served": 1942.3,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0417",
-     "tier": "L",
-     "served": 1942.3,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0419",
-     "tier": "L",
-     "served": 1942.3,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0429",
-     "tier": "L",
-     "served": 1942.3,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0501",
-     "tier": "L",
-     "served": 1942.3,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0562",
-     "tier": "L",
-     "served": 1870.0,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0673",
-     "tier": "L",
-     "served": 1942.3,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0712",
-     "tier": "L",
-     "served": 1942.3,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0721",
-     "tier": "L",
-     "served": 1870.0,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0730",
-     "tier": "L",
-     "served": 1942.3,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0733",
-     "tier": "L",
-     "served": 1942.3,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0736",
-     "tier": "L",
-     "served": 1942.3,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0738",
-     "tier": "L",
-     "served": 1942.3,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0742",
-     "tier": "L",
-     "served": 1942.3,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0747",
-     "tier": "L",
-     "served": 1942.3,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0749",
-     "tier": "L",
-     "served": 1942.3,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0782",
-     "tier": "L",
-     "served": 1942.3,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0785",
-     "tier": "L",
-     "served": 1942.3,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0840",
-     "tier": "L",
-     "served": 1942.3,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0872",
-     "tier": "L",
-     "served": 1942.3,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0876",
-     "tier": "L",
-     "served": 1942.3,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0887",
-     "tier": "L",
-     "served": 1942.3,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0894",
-     "tier": "L",
-     "served": 1942.3,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0951",
-     "tier": "L",
-     "served": 1942.3,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0956",
-     "tier": "L",
-     "served": 1942.3,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0980",
-     "tier": "L",
-     "served": 1870.0,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S1363",
-     "tier": "L",
-     "served": 1942.3,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S1648",
-     "tier": "L",
-     "served": 1942.3,
-     "dc_needed": 4
-    }
-   ],
-   "npv_true_total": -1689160.2868274876,
-   "n_npv_true_pos": 0
-  },
-  "profit_12": {
-   "n": 50,
-   "served": 96611.0969387755,
-   "served_pct_resid": 0.7026600300444452,
-   "capex": 11989739.106843403,
-   "npv_model": 877721.3822781254,
-   "objective": 1053933.7468698223,
-   "gap": 0.005554655627730835,
-   "dual_bound": 1059787.9858881282,
-   "status": 0,
-   "sec": 4.3,
-   "tiers": {
-    "L": 50
-   },
-   "mean_dc_installed": 4.0,
-   "n_hubs_underqueued": 0,
-   "sel": [
-    {
-     "cid": "S0031",
-     "tier": "L",
-     "served": 1942.3,
+     "served": 1715.1,
      "dc_needed": 4
     },
     {
      "cid": "S0080",
+     "tier": "M",
+     "served": 683.6,
+     "dc_needed": 2
+    },
+    {
+     "cid": "S0106",
+     "tier": "M",
+     "served": 607.8,
+     "dc_needed": 2
+    },
+    {
+     "cid": "S0134",
+     "tier": "M",
+     "served": 692.2,
+     "dc_needed": 2
+    },
+    {
+     "cid": "S0258",
+     "tier": "M",
+     "served": 683.6,
+     "dc_needed": 2
+    },
+    {
+     "cid": "S0259",
      "tier": "L",
-     "served": 1942.3,
+     "served": 1938.9,
      "dc_needed": 4
     },
     {
-     "cid": "S0101",
-     "tier": "L",
-     "served": 1942.3,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0147",
-     "tier": "L",
-     "served": 1942.3,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0148",
-     "tier": "L",
-     "served": 1942.3,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0170",
-     "tier": "L",
-     "served": 1942.3,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0285",
-     "tier": "L",
-     "served": 1942.3,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0293",
-     "tier": "L",
-     "served": 1870.0,
-     "dc_needed": 4
+     "cid": "S0280",
+     "tier": "M",
+     "served": 683.6,
+     "dc_needed": 2
     },
     {
      "cid": "S0307",
-     "tier": "L",
-     "served": 1942.3,
-     "dc_needed": 4
+     "tier": "M",
+     "served": 692.2,
+     "dc_needed": 2
     },
     {
-     "cid": "S0316",
+     "cid": "S0317",
      "tier": "L",
-     "served": 1942.3,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0417",
-     "tier": "L",
-     "served": 1942.3,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0419",
-     "tier": "L",
-     "served": 1942.3,
+     "served": 1870.0,
      "dc_needed": 4
     },
     {
      "cid": "S0429",
+     "tier": "M",
+     "served": 683.6,
+     "dc_needed": 2
+    },
+    {
+     "cid": "S0561",
      "tier": "L",
-     "served": 1942.3,
+     "served": 1963.0,
      "dc_needed": 4
     },
     {
-     "cid": "S0501",
+     "cid": "S0570",
+     "tier": "M",
+     "served": 607.8,
+     "dc_needed": 2
+    },
+    {
+     "cid": "S0618",
      "tier": "L",
-     "served": 1942.3,
+     "served": 1963.0,
      "dc_needed": 4
     },
     {
-     "cid": "S0562",
+     "cid": "S0710",
      "tier": "L",
      "served": 1870.0,
      "dc_needed": 4
     },
     {
-     "cid": "S0673",
+     "cid": "S0711",
      "tier": "L",
-     "served": 1942.3,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0712",
-     "tier": "L",
-     "served": 1942.3,
+     "served": 1963.0,
      "dc_needed": 4
     },
     {
      "cid": "S0715",
      "tier": "L",
-     "served": 1942.3,
+     "served": 1963.0,
      "dc_needed": 4
     },
     {
      "cid": "S0721",
      "tier": "L",
-     "served": 1870.0,
+     "served": 1938.9,
      "dc_needed": 4
     },
     {
      "cid": "S0730",
      "tier": "L",
-     "served": 1942.3,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0733",
-     "tier": "L",
-     "served": 1942.3,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0736",
-     "tier": "L",
-     "served": 1942.3,
+     "served": 1963.0,
      "dc_needed": 4
     },
     {
      "cid": "S0738",
      "tier": "L",
-     "served": 1942.3,
+     "served": 1963.0,
      "dc_needed": 4
     },
     {
-     "cid": "S0742",
+     "cid": "S0746",
      "tier": "L",
-     "served": 1942.3,
+     "served": 1715.1,
      "dc_needed": 4
     },
     {
-     "cid": "S0747",
+     "cid": "S0751",
      "tier": "L",
-     "served": 1942.3,
+     "served": 1963.0,
      "dc_needed": 4
     },
     {
-     "cid": "S0749",
+     "cid": "S0754",
      "tier": "L",
-     "served": 1942.3,
+     "served": 1715.1,
      "dc_needed": 4
     },
     {
-     "cid": "S0782",
-     "tier": "L",
-     "served": 1942.3,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0785",
-     "tier": "L",
-     "served": 1942.3,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0816",
-     "tier": "L",
-     "served": 1942.3,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0826",
+     "cid": "S0781",
      "tier": "L",
      "served": 1870.0,
      "dc_needed": 4
     },
     {
-     "cid": "S0838",
+     "cid": "S0784",
      "tier": "L",
-     "served": 1942.3,
+     "served": 1963.0,
      "dc_needed": 4
     },
     {
-     "cid": "S0840",
+     "cid": "S0800",
      "tier": "L",
-     "served": 1942.3,
+     "served": 1963.0,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0821",
+     "tier": "L",
+     "served": 1715.1,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0835",
+     "tier": "L",
+     "served": 1622.1,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0839",
+     "tier": "L",
+     "served": 1870.0,
      "dc_needed": 4
     },
     {
@@ -5916,81 +5095,951 @@
      "dc_needed": 4
     },
     {
+     "cid": "S0846",
+     "tier": "L",
+     "served": 1715.1,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0853",
+     "tier": "L",
+     "served": 1963.0,
+     "dc_needed": 4
+    },
+    {
      "cid": "S0858",
      "tier": "L",
-     "served": 1942.3,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0860",
-     "tier": "L",
-     "served": 1942.3,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0864",
-     "tier": "L",
-     "served": 1942.3,
+     "served": 1938.9,
      "dc_needed": 4
     },
     {
      "cid": "S0871",
      "tier": "L",
-     "served": 1942.3,
+     "served": 1963.0,
      "dc_needed": 4
     },
     {
      "cid": "S0872",
      "tier": "L",
-     "served": 1942.3,
+     "served": 1938.9,
      "dc_needed": 4
     },
     {
      "cid": "S0876",
      "tier": "L",
-     "served": 1942.3,
+     "served": 1963.0,
      "dc_needed": 4
     },
     {
-     "cid": "S0887",
+     "cid": "S0884",
      "tier": "L",
-     "served": 1942.3,
+     "served": 1656.5,
      "dc_needed": 4
     },
     {
-     "cid": "S0894",
+     "cid": "S0891",
      "tier": "L",
-     "served": 1942.3,
+     "served": 1656.5,
      "dc_needed": 4
     },
     {
-     "cid": "S0921",
+     "cid": "S0935",
      "tier": "L",
-     "served": 1942.3,
-     "dc_needed": 4
-    },
-    {
-     "cid": "S0951",
-     "tier": "L",
-     "served": 1942.3,
+     "served": 1938.9,
      "dc_needed": 4
     },
     {
      "cid": "S0956",
      "tier": "L",
-     "served": 1942.3,
+     "served": 1963.0,
      "dc_needed": 4
     },
     {
-     "cid": "S0957",
+     "cid": "S0962",
      "tier": "L",
-     "served": 1942.3,
+     "served": 1963.0,
      "dc_needed": 4
     },
     {
      "cid": "S0970",
      "tier": "L",
-     "served": 1942.3,
+     "served": 1963.0,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S1178",
+     "tier": "M",
+     "served": 683.6,
+     "dc_needed": 2
+    },
+    {
+     "cid": "S1180",
+     "tier": "M",
+     "served": 692.2,
+     "dc_needed": 2
+    },
+    {
+     "cid": "S1200",
+     "tier": "M",
+     "served": 683.6,
+     "dc_needed": 2
+    },
+    {
+     "cid": "S1202",
+     "tier": "M",
+     "served": 659.5,
+     "dc_needed": 2
+    },
+    {
+     "cid": "S1231",
+     "tier": "M",
+     "served": 683.6,
+     "dc_needed": 2
+    },
+    {
+     "cid": "S1236",
+     "tier": "M",
+     "served": 585.5,
+     "dc_needed": 2
+    },
+    {
+     "cid": "S1238",
+     "tier": "M",
+     "served": 659.5,
+     "dc_needed": 2
+    },
+    {
+     "cid": "S1239",
+     "tier": "M",
+     "served": 683.6,
+     "dc_needed": 2
+    },
+    {
+     "cid": "S1267",
+     "tier": "M",
+     "served": 692.2,
+     "dc_needed": 2
+    },
+    {
+     "cid": "S1288",
+     "tier": "M",
+     "served": 659.5,
+     "dc_needed": 2
+    },
+    {
+     "cid": "S1314",
+     "tier": "M",
+     "served": 607.8,
+     "dc_needed": 2
+    },
+    {
+     "cid": "S1346",
+     "tier": "M",
+     "served": 683.6,
+     "dc_needed": 2
+    },
+    {
+     "cid": "S1442",
+     "tier": "L",
+     "served": 1474.0,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S1446",
+     "tier": "L",
+     "served": 1474.0,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S1459",
+     "tier": "L",
+     "served": 1963.0,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S1550",
+     "tier": "L",
+     "served": 1656.5,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S1564",
+     "tier": "L",
+     "served": 1870.0,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S1609",
+     "tier": "L",
+     "served": 1870.0,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S1651",
+     "tier": "L",
+     "served": 1715.1,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S1655",
+     "tier": "L",
+     "served": 1870.0,
+     "dc_needed": 4
+    }
+   ],
+   "npv_true_total": -2044611.245882416,
+   "n_npv_true_pos": 0
+  },
+  "profit_2": {
+   "n": 9,
+   "served": 17501.78571428572,
+   "served_pct_resid": 0.12840695504914165,
+   "capex": 1998918.3684471506,
+   "npv_model": 665667.8270441915,
+   "objective": 736002.6283168091,
+   "gap": 0.00885144955499336,
+   "dual_bound": 742517.3184536978,
+   "status": 0,
+   "sec": 2.7,
+   "tiers": {
+    "L": 9
+   },
+   "mean_dc_installed": 4.0,
+   "n_hubs_underqueued": 0,
+   "sel": [
+    {
+     "cid": "S0031",
+     "tier": "L",
+     "served": 1963.0,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0721",
+     "tier": "L",
+     "served": 1938.9,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0730",
+     "tier": "L",
+     "served": 1963.0,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0742",
+     "tier": "L",
+     "served": 1963.0,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0800",
+     "tier": "L",
+     "served": 1963.0,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0872",
+     "tier": "L",
+     "served": 1938.9,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0876",
+     "tier": "L",
+     "served": 1963.0,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0935",
+     "tier": "L",
+     "served": 1938.9,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0980",
+     "tier": "L",
+     "served": 1870.0,
+     "dc_needed": 4
+    }
+   ],
+   "npv_true_total": -116848.53379341765,
+   "n_npv_true_pos": 0
+  },
+  "profit_5": {
+   "n": 22,
+   "served": 42948.596938775954,
+   "served_pct_resid": 0.3151049068118578,
+   "capex": 4999671.479859051,
+   "npv_model": 1411713.7841660103,
+   "objective": 1640816.1751500308,
+   "gap": 0.009898303911938482,
+   "dual_bound": 1657057.4723152902,
+   "status": 0,
+   "sec": 9.4,
+   "tiers": {
+    "L": 22
+   },
+   "mean_dc_installed": 4.0,
+   "n_hubs_underqueued": 0,
+   "sel": [
+    {
+     "cid": "S0031",
+     "tier": "L",
+     "served": 1963.0,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0041",
+     "tier": "L",
+     "served": 1963.0,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0709",
+     "tier": "L",
+     "served": 1963.0,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0712",
+     "tier": "L",
+     "served": 1963.0,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0715",
+     "tier": "L",
+     "served": 1963.0,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0721",
+     "tier": "L",
+     "served": 1938.9,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0730",
+     "tier": "L",
+     "served": 1963.0,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0738",
+     "tier": "L",
+     "served": 1963.0,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0742",
+     "tier": "L",
+     "served": 1963.0,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0747",
+     "tier": "L",
+     "served": 1938.9,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0782",
+     "tier": "L",
+     "served": 1938.9,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0785",
+     "tier": "L",
+     "served": 1963.0,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0800",
+     "tier": "L",
+     "served": 1963.0,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0853",
+     "tier": "L",
+     "served": 1963.0,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0872",
+     "tier": "L",
+     "served": 1938.9,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0876",
+     "tier": "L",
+     "served": 1963.0,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0887",
+     "tier": "L",
+     "served": 1963.0,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0894",
+     "tier": "L",
+     "served": 1938.9,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0935",
+     "tier": "L",
+     "served": 1938.9,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0951",
+     "tier": "L",
+     "served": 1963.0,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0956",
+     "tier": "L",
+     "served": 1963.0,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0980",
+     "tier": "L",
+     "served": 1870.0,
+     "dc_needed": 4
+    }
+   ],
+   "npv_true_total": -341963.2762248847,
+   "n_npv_true_pos": 0
+  },
+  "profit_8": {
+   "n": 34,
+   "served": 66408.29081632652,
+   "served_pct_resid": 0.4872237926431714,
+   "capex": 7918886.139584077,
+   "npv_model": 2122406.745323182,
+   "objective": 2427568.886823128,
+   "gap": 0.0089174437349986,
+   "dual_bound": 2449216.5957842064,
+   "status": 0,
+   "sec": 3.2,
+   "tiers": {
+    "L": 34
+   },
+   "mean_dc_installed": 4.0,
+   "n_hubs_underqueued": 0,
+   "sel": [
+    {
+     "cid": "S0031",
+     "tier": "L",
+     "served": 1963.0,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0041",
+     "tier": "L",
+     "served": 1963.0,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0170",
+     "tier": "L",
+     "served": 1938.9,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0302",
+     "tier": "L",
+     "served": 1938.9,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0673",
+     "tier": "L",
+     "served": 1938.9,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0709",
+     "tier": "L",
+     "served": 1963.0,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0712",
+     "tier": "L",
+     "served": 1963.0,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0715",
+     "tier": "L",
+     "served": 1963.0,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0721",
+     "tier": "L",
+     "served": 1938.9,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0730",
+     "tier": "L",
+     "served": 1963.0,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0738",
+     "tier": "L",
+     "served": 1963.0,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0742",
+     "tier": "L",
+     "served": 1963.0,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0747",
+     "tier": "L",
+     "served": 1938.9,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0749",
+     "tier": "L",
+     "served": 1963.0,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0778",
+     "tier": "L",
+     "served": 1963.0,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0782",
+     "tier": "L",
+     "served": 1938.9,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0785",
+     "tier": "L",
+     "served": 1963.0,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0800",
+     "tier": "L",
+     "served": 1963.0,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0816",
+     "tier": "L",
+     "served": 1963.0,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0838",
+     "tier": "L",
+     "served": 1963.0,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0840",
+     "tier": "L",
+     "served": 1938.9,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0853",
+     "tier": "L",
+     "served": 1963.0,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0871",
+     "tier": "L",
+     "served": 1963.0,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0872",
+     "tier": "L",
+     "served": 1938.9,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0876",
+     "tier": "L",
+     "served": 1963.0,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0887",
+     "tier": "L",
+     "served": 1963.0,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0894",
+     "tier": "L",
+     "served": 1938.9,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0935",
+     "tier": "L",
+     "served": 1938.9,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0951",
+     "tier": "L",
+     "served": 1963.0,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0955",
+     "tier": "L",
+     "served": 1963.0,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0956",
+     "tier": "L",
+     "served": 1963.0,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0970",
+     "tier": "L",
+     "served": 1963.0,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0980",
+     "tier": "L",
+     "served": 1870.0,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S1459",
+     "tier": "L",
+     "served": 1963.0,
+     "dc_needed": 4
+    }
+   ],
+   "npv_true_total": -671366.6204650254,
+   "n_npv_true_pos": 0
+  },
+  "profit_12": {
+   "n": 51,
+   "served": 99331.76020408163,
+   "served_pct_resid": 0.7287764274857125,
+   "capex": 11979888.836418437,
+   "npv_model": 2843304.416736733,
+   "objective": 3294491.2575490642,
+   "gap": 0.004752113667209043,
+   "dual_bound": 3310147.054480564,
+   "status": 0,
+   "sec": 6.9,
+   "tiers": {
+    "L": 51
+   },
+   "mean_dc_installed": 4.0,
+   "n_hubs_underqueued": 0,
+   "sel": [
+    {
+     "cid": "S0031",
+     "tier": "L",
+     "served": 1963.0,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0041",
+     "tier": "L",
+     "served": 1963.0,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0170",
+     "tier": "L",
+     "served": 1938.9,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0219",
+     "tier": "L",
+     "served": 1963.0,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0302",
+     "tier": "L",
+     "served": 1938.9,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0307",
+     "tier": "L",
+     "served": 1963.0,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0673",
+     "tier": "L",
+     "served": 1938.9,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0709",
+     "tier": "L",
+     "served": 1963.0,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0712",
+     "tier": "L",
+     "served": 1963.0,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0715",
+     "tier": "L",
+     "served": 1963.0,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0721",
+     "tier": "L",
+     "served": 1938.9,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0730",
+     "tier": "L",
+     "served": 1963.0,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0738",
+     "tier": "L",
+     "served": 1963.0,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0742",
+     "tier": "L",
+     "served": 1963.0,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0747",
+     "tier": "L",
+     "served": 1938.9,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0749",
+     "tier": "L",
+     "served": 1963.0,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0770",
+     "tier": "L",
+     "served": 1963.0,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0771",
+     "tier": "L",
+     "served": 1963.0,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0778",
+     "tier": "L",
+     "served": 1963.0,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0782",
+     "tier": "L",
+     "served": 1938.9,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0785",
+     "tier": "L",
+     "served": 1963.0,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0800",
+     "tier": "L",
+     "served": 1963.0,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0816",
+     "tier": "L",
+     "served": 1963.0,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0838",
+     "tier": "L",
+     "served": 1963.0,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0840",
+     "tier": "L",
+     "served": 1938.9,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0841",
+     "tier": "L",
+     "served": 1870.0,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0853",
+     "tier": "L",
+     "served": 1963.0,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0858",
+     "tier": "L",
+     "served": 1938.9,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0860",
+     "tier": "L",
+     "served": 1938.9,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0864",
+     "tier": "L",
+     "served": 1938.9,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0871",
+     "tier": "L",
+     "served": 1963.0,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0872",
+     "tier": "L",
+     "served": 1938.9,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0876",
+     "tier": "L",
+     "served": 1963.0,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0887",
+     "tier": "L",
+     "served": 1963.0,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0894",
+     "tier": "L",
+     "served": 1938.9,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0895",
+     "tier": "L",
+     "served": 1963.0,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0921",
+     "tier": "L",
+     "served": 1938.9,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0926",
+     "tier": "L",
+     "served": 1870.0,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0935",
+     "tier": "L",
+     "served": 1938.9,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0947",
+     "tier": "L",
+     "served": 1938.9,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0951",
+     "tier": "L",
+     "served": 1963.0,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0953",
+     "tier": "L",
+     "served": 1963.0,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0955",
+     "tier": "L",
+     "served": 1963.0,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0956",
+     "tier": "L",
+     "served": 1963.0,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0957",
+     "tier": "L",
+     "served": 1938.9,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0962",
+     "tier": "L",
+     "served": 1963.0,
+     "dc_needed": 4
+    },
+    {
+     "cid": "S0970",
+     "tier": "L",
+     "served": 1963.0,
      "dc_needed": 4
     },
     {
@@ -6006,99 +6055,99 @@
      "dc_needed": 4
     },
     {
-     "cid": "S1363",
+     "cid": "S1459",
      "tier": "L",
-     "served": 1942.3,
+     "served": 1963.0,
      "dc_needed": 4
     },
     {
      "cid": "S1648",
      "tier": "L",
-     "served": 1942.3,
+     "served": 1938.9,
      "dc_needed": 4
     }
    ],
-   "npv_true_total": -2570733.9610740542,
+   "npv_true_total": -1119972.665800648,
    "n_npv_true_pos": 0
   },
   "baselines_coverage": {
    "2": {
-    "naive_pop_served": 9985.522959183672,
+    "naive_pop_served": 10119.834183673469,
     "naive_sites": 16,
-    "greedy_eff_served": 17178.061224489797,
+    "greedy_eff_served": 17395.02551020408,
     "greedy_sites": 9,
-    "milp_served": 16088.073979591834,
-    "uplift_vs_naive_pct": 61.11398516985687,
-    "uplift_vs_greedy_pct": -6.345228548516458,
-    "milp_cov_obj": 12579.812605457837,
-    "naive_cov_obj": 6320.752451879807,
-    "greedy_cov_obj": 11103.334087170559,
-    "obj_uplift_vs_naive_pct": 99.02397224426294,
-    "obj_uplift_vs_greedy_pct": 13.297614092268816
+    "milp_served": 16210.331632653071,
+    "uplift_vs_naive_pct": 60.18376722817776,
+    "uplift_vs_greedy_pct": -6.810532567808281,
+    "milp_cov_obj": 12748.181833083681,
+    "naive_cov_obj": 6370.54630390245,
+    "greedy_cov_obj": 11217.887641653171,
+    "obj_uplift_vs_naive_pct": 100.11128127699878,
+    "obj_uplift_vs_greedy_pct": 13.641553920975014
    },
    "5": {
-    "naive_pop_served": 25765.369897959183,
+    "naive_pop_served": 25962.531887755096,
     "naive_sites": 40,
-    "greedy_eff_served": 42197.83163265306,
-    "greedy_sites": 22,
-    "milp_served": 39735.459183673476,
-    "uplift_vs_naive_pct": 54.220410345518985,
-    "uplift_vs_greedy_pct": -5.835305639435228,
-    "milp_cov_obj": 29747.744142564265,
-    "naive_cov_obj": 15205.105940234353,
-    "greedy_cov_obj": 24806.588995561717,
-    "obj_uplift_vs_naive_pct": 95.64312316857011,
-    "obj_uplift_vs_greedy_pct": 19.918720578176206
+    "greedy_eff_served": 42238.29719387755,
+    "greedy_sites": 23,
+    "milp_served": 39601.14795918367,
+    "uplift_vs_naive_pct": 52.53191842148899,
+    "uplift_vs_greedy_pct": -6.243502721213245,
+    "milp_cov_obj": 30352.746225615563,
+    "naive_cov_obj": 15435.641027221558,
+    "greedy_cov_obj": 26240.354180384853,
+    "obj_uplift_vs_naive_pct": 96.64065892752308,
+    "obj_uplift_vs_greedy_pct": 15.672014245542453
    },
    "8": {
-    "naive_pop_served": 39701.12103094168,
+    "naive_pop_served": 40748.039890278436,
     "naive_sites": 64,
-    "greedy_eff_served": 66210.69658902133,
-    "greedy_sites": 37,
-    "milp_served": 61889.923469387744,
-    "uplift_vs_naive_pct": 55.889611835275076,
-    "uplift_vs_greedy_pct": -6.525793175766159,
-    "milp_cov_obj": 44689.191441250514,
-    "naive_cov_obj": 21413.39964748062,
-    "greedy_cov_obj": 37001.082899323046,
-    "obj_uplift_vs_naive_pct": 108.6973211958354,
-    "obj_uplift_vs_greedy_pct": 20.77806361193857
+    "greedy_eff_served": 66919.92628563469,
+    "greedy_sites": 36,
+    "milp_served": 62847.32142857143,
+    "uplift_vs_naive_pct": 54.23397443852356,
+    "uplift_vs_greedy_pct": -6.085788020267902,
+    "milp_cov_obj": 45506.2843754898,
+    "naive_cov_obj": 21845.153526858736,
+    "greedy_cov_obj": 37989.594804803695,
+    "obj_uplift_vs_naive_pct": 108.31295289153987,
+    "obj_uplift_vs_greedy_pct": 19.786179898227374
    },
    "12": {
-    "naive_pop_served": 53287.4828465724,
+    "naive_pop_served": 50654.096506726586,
     "naive_sites": 96,
-    "greedy_eff_served": 83796.98926329051,
-    "greedy_sites": 58,
-    "milp_served": 88722.89540816325,
-    "uplift_vs_naive_pct": 66.49856714684388,
-    "uplift_vs_greedy_pct": 5.878380820336537,
-    "milp_cov_obj": 60876.02171280445,
-    "naive_cov_obj": 28580.54359613687,
-    "greedy_cov_obj": 48302.469360308874,
-    "obj_uplift_vs_naive_pct": 112.9981240840809,
-    "obj_uplift_vs_greedy_pct": 26.030868647116257
+    "greedy_eff_served": 82416.38628208109,
+    "greedy_sites": 57,
+    "milp_served": 89885.2040816325,
+    "uplift_vs_naive_pct": 77.44903232001433,
+    "uplift_vs_greedy_pct": 9.062297118910777,
+    "milp_cov_obj": 61804.9876134747,
+    "naive_cov_obj": 28126.768289477495,
+    "greedy_cov_obj": 47621.75935944914,
+    "obj_uplift_vs_naive_pct": 119.73725163653643,
+    "obj_uplift_vs_greedy_pct": 29.783083289658663
    }
   },
   "cross_eval": {
    "coverage_2": {
-    "flat_portfolio_served_under_H": 14031.648596938776,
-    "H_optimal_served": 16088.073979591834,
-    "flat_portfolio_served_under_F": 19198.079999999998
+    "flat_portfolio_served_under_H": 12853.842474489793,
+    "H_optimal_served": 16210.331632653071,
+    "flat_portfolio_served_under_F": 18501.120000000054
    },
    "coverage_5": {
-    "flat_portfolio_served_under_H": 34938.137755102034,
-    "H_optimal_served": 39735.459183673476,
-    "flat_portfolio_served_under_F": 46696.319999999134
+    "flat_portfolio_served_under_H": 33622.57653061224,
+    "H_optimal_served": 39601.14795918367,
+    "flat_portfolio_served_under_F": 45492.479999999996
    },
    "coverage_8": {
-    "flat_portfolio_served_under_H": 55069.75446428571,
-    "H_optimal_served": 61889.923469387744,
-    "flat_portfolio_served_under_F": 72800.63999999997
+    "flat_portfolio_served_under_H": 54027.981505102034,
+    "H_optimal_served": 62847.32142857143,
+    "flat_portfolio_served_under_F": 71153.28
    },
    "coverage_12": {
-    "flat_portfolio_served_under_H": 64808.609693877544,
-    "H_optimal_served": 88722.89540816325,
-    "flat_portfolio_served_under_F": 96762.39055960371
+    "flat_portfolio_served_under_H": 65006.20216836734,
+    "H_optimal_served": 89885.2040816325,
+    "flat_portfolio_served_under_F": 95483.52
    }
   }
  }
