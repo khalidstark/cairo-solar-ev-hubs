@@ -6,7 +6,7 @@ Egypt's EV market is tiny but doubling (about 7,900 sold in 2025, about 18,500 l
 
 ![Web app: Greater Cairo with 54 proposed hubs for an 8 M USD budget, the demand heat layer and the plan panel](docs/img/plan-coverage-8m.jpg)
 
-*Web app (`web/`), desktop, max-coverage plan at USD 8 M: 63 hubs, 68,492 kWh/day served in 2030, portfolio NPV -0.51 M USD, median payback 7.0 years.*
+*Web app (`web/`), desktop, max-coverage plan at USD 8 M: 63 hubs, 68,498 kWh/day served in 2030, portfolio NPV -0.51 M USD, median payback 7.0 years.* The Compare tab shows 68,492 for the same plan (sum before per-site rounding).
 
 | | |
 |---|---|
