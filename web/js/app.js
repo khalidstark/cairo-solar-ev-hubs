@@ -19,11 +19,13 @@ const S = {
 };
 
 /* ---------- formatting ---------- */
-const nf = (n, d = 0) => Number(n).toLocaleString('en-US', {minimumFractionDigits: d, maximumFractionDigits: d});
+const NA = 'n/a';
+const has = v => v !== null && v !== undefined && v !== '' && isFinite(Number(v));
+const nf = (n, d = 0) => has(n) ? Number(n).toLocaleString('en-US', {minimumFractionDigits: d, maximumFractionDigits: d}) : NA;
 const MINUS = '−';
 const fmtM = (usd, d = 2, sign = false) => { const v = usd / 1e6; return (v < 0 ? MINUS : (sign && v > 0 ? '+' : '')) + '$' + nf(Math.abs(v), d) + 'M'; };
-const fmtK = usd => (usd < 0 ? MINUS : '') + '$' + nf(Math.abs(usd) / 1000, 0) + 'k';
-const pct = (v, d = 1) => nf(v * 100, d) + '%';
+const fmtK = usd => !has(usd) ? NA : (usd < 0 ? MINUS : '') + '$' + nf(Math.abs(usd) / 1000, 0) + 'k';
+const pct = (v, d = 1) => has(v) ? nf(v * 100, d) + '%' : NA;
 const bLabel = b => '$' + b + ' M';
 
 function animateNum(el, to, fmt, dur = 700) {
@@ -286,12 +288,12 @@ function renderCard(p) {
   const frcN = +(s.tt_frc || '').replace('FRC', '');
   p.innerHTML = `<button class="back" id="backList">Back to all hubs</button>
   <div><h3 class="site-title" dir="auto">${esc(noEmoji(s.name))}</h3>
-  <div class="badges"><span class="badge">${TYPES[s.type] || s.type}</span><span class="badge acc">Tier ${s.tier}: ${tierName(s.tier)}</span><span class="badge ${s.lot_src === 'mapped' ? '' : 'warn'}">Lot ${s.lot_src === 'mapped' ? 'mapped in OSM' : 'assumed'}</span></div></div>
+  <div class="badges"><span class="badge">${TYPES[s.type] || s.type}</span><span class="badge acc">Tier ${s.tier}: ${tierName(s.tier)}</span><span class="badge ${s.lot_src === 'assumed' ? 'warn' : ''}">${s.lot_src === 'mapped' ? 'Lot mapped in OSM' : s.lot_src === 'satellite' ? 'Lot measured on satellite image' : 'Lot size assumed'}</span></div></div>
   <div class="grid2">
     ${m('Served in 2030', nf(s.served), 'kWh/day')}${m('Canopy', nf(s.kwp), 'kWp')}
     ${m('PV generation', nf(s.pv_mwh), 'MWh/yr')}${m('PV share of energy', pct(s.pv_share, 0))}
     ${m('Capital cost', fmtK(s.capex))}${m('NPV', `<i class="${s.npv < 0 ? 'neg' : 'pos'}" style="font-style:normal">${fmtK(s.npv)}</i>`)}
-    ${m('IRR', pct(s.irr))}${m('Payback', nf(s.payback, 1), 'years')}
+    ${m('IRR', pct(s.irr))}${has(s.payback) ? m('Payback', nf(s.payback, 1), 'years') : m('Payback', 'over 12', 'years')}
     ${m('CO₂ avoided', nf(s.co2_2030), 't/yr')}${m('Revenue 2030', fmtK(s.rev_2030), '/yr')}
   </div>
   <dl class="ctx">
@@ -299,9 +301,9 @@ function renderCard(p) {
     <dt>Existing chargers within 3 km</dt><dd>${s.chg_3km} (${nf(s.chg_kw_3km)} kW)</dd>
     <dt>Distance to HV grid</dt><dd>${nf(s.d_grid_m)} m</dd>
     <dt>Distance to a main road</dt><dd>${nf(s.d_main_road_m)} m</dd>
-    <dt>TomTom road class</dt><dd>${s.tt_frc}, ${FRC[frcN] || 'unclassified'}</dd>
-    <dt>Free-flow speed</dt><dd>${nf(s.tt_free_kmh)} km/h (traffic ratio ${nf(s.tt_ratio, 2)})</dd>
-    <dt>Lot area</dt><dd>${nf(s.lot_m2)} m²</dd>
+    <dt>TomTom road class</dt><dd>${s.tt_frc ? s.tt_frc + ', ' + (FRC[frcN] || 'unclassified') : NA + ' (no TomTom traffic data for this site)'}</dd>
+    <dt>Free-flow speed</dt><dd>${has(s.tt_free_kmh) && s.tt_free_kmh > 0 ? nf(s.tt_free_kmh) + ' km/h' + (has(s.tt_ratio) ? ' (current / free-flow ' + nf(s.tt_ratio, 2) + ')' : '') : NA}</dd>
+    <dt>Lot area</dt><dd>${nf(s.lot_m2)} m²${s.lot_src === 'assumed' ? ' (assumed by host type, not measured)' : s.lot_src === 'satellite' ? ' (satellite image)' : ' (OSM polygon)'}</dd>
     <dt>Population within 3 km</dt><dd>${nf(s.pop_3km)}</dd>
     <dt>PV yield</dt><dd>${nf(s.pv_kwh_kwp)} kWh/kWp</dd>
   </dl>`;
@@ -327,7 +329,7 @@ function renderCompare() {
   <button class="btnline" id="toggleBefore">${S.before ? 'Show proposed hubs on the map' : 'Show existing chargers only on the map'}</button>
   <h2 class="h2">Existing network against proposed hubs</h2>
   <div class="stat3">
-    <div><span>Existing chargers</span><b>${nf(M.n_existing)}</b><small>${nf(exW, 1)} MW, TomTom and OSM</small></div>
+    <div><span>Existing chargers</span><b>${nf(M.n_existing)}</b><small>${nf(exW, 1)} MW; TomTom, Open Charge Map, OSM</small></div>
     <div><span>Proposed hubs</span><b style="color:var(--accent)">${nf(s.n)}</b><small>${nf(propKw / 1000, 1)} MW, ${nf(propKw / 1000 / exW * 100, 0)}% of today's capacity</small></div>
   </div>
   <div class="bar-row"><div class="lab"><span>Share of unserved 2030 demand captured</span><span>${pct(share, 0)}</span></div><div class="track"><i class="a" style="width:${Math.min(100, share * 100)}%"></i></div>
@@ -342,8 +344,8 @@ function renderCompare() {
 function renderSens() {
   const D = S.data.sens, rows = D.rows.filter(r => r.case !== 'Base').sort((a, b) => Math.abs(b.delta) - Math.abs(a.delta));
   const max = Math.max(...rows.map(r => Math.abs(r.delta)));
-  $('#p-sens').innerHTML = `<div><h3>What moves the NPV</h3><p>Base portfolio: Max NPV at $8 M, 37 hubs, ${fmtM(D.base_capex)} capex, NPV <b class="neg">${fmtM(D.base_npv)}</b>. Each bar changes one assumption.</p></div>
-  <div class="torn">${rows.map((r, i) => `<div class="row"><div class="lab"><span>${esc(r.case)}${r.npv > 0 ? '<span class="flip">flips positive</span>' : ''}</span><span>${fmtM(r.delta, 2, true)}</span></div>
+  $('#p-sens').innerHTML = `<div><h3>What moves the NPV</h3><p>Base portfolio: Max NPV at $8 M, ${S.data.solutions['profit_8'].summary.n} hubs, ${fmtM(D.base_capex)} capex, NPV <b class="${D.base_npv < 0 ? 'neg' : 'pos'}">${fmtM(D.base_npv, 2, true)}</b>. Each bar changes one assumption.</p></div>
+  <div class="torn">${rows.map((r, i) => `<div class="row"><div class="lab"><span>${esc(r.case)}${(D.base_npv < 0 && r.npv > 0) ? '<span class="flip">flips positive</span>' : (D.base_npv >= 0 && r.npv < 0) ? '<span class="flip">turns negative</span>' : ''}</span><span>${fmtM(r.delta, 2, true)}</span></div>
     <div class="t"><i class="${r.delta >= 0 ? 'up' : 'dn'}" style="width:${Math.abs(r.delta) / max * 50}%;animation-delay:${i * 40}ms"></i></div></div>`).join('')}</div>
   <div class="axis"><span>NPV falls</span><span>Change from base</span><span>NPV rises</span></div>
   <button class="btnline" id="loadBase">Load the base portfolio on the map</button>`;
@@ -357,21 +359,27 @@ function renderVerdict() {
   const worst = sn.rows.filter(r => r.case !== 'Base').sort((a, b) => a.delta - b.delta).slice(0, 3);
   const ph = D.phasing12 ? D.or.phasing : D.or.phasing;
   const tot = ph.reduce((a, x) => a + x.capex, 0);
+  const posBase = sn.base_npv >= 0;
+  const neg = sn.rows.filter(r => r.case !== 'Base' && r.npv < 0).sort((a, b) => a.npv - b.npv);
+  const best = sn.rows.filter(r => r.case !== 'Base').sort((a, b) => b.delta - a.delta).slice(0, 3);
   $('#p-verdict').innerHTML = `
-  <div class="verdict-hero">At base assumptions the portfolio loses <span>${fmtM(-sn.base_npv)}</span> over 12 years.</div>
-  <p>On ${fmtM(sn.base_capex, 1)} of capital the NPV is ${fmtM(sn.base_npv)}, about ${nf(-sn.base_npv / sn.base_capex * 100, 1)}% of capex, with a median payback of <b>${nf(base.median_payback, 1)} years</b> against a 12-year horizon and a 12% discount rate. Mean IRR is ${pct(base.mean_irr)}. Hubs earn their money back but not the cost of capital.</p>
-  <div><h3>What flips it positive</h3><p style="margin-bottom:8px">Resulting portfolio NPV when one assumption changes.</p>
+  <div class="verdict-hero">${posBase ? `At base inputs the max-NPV plan clears its 12% hurdle by only <span>${fmtM(sn.base_npv)}</span> over 12 years.` : `At base inputs the portfolio loses <span>${fmtM(-sn.base_npv)}</span> over 12 years.`}</div>
+  <p>On ${fmtM(sn.base_capex, 1)} of capital the NPV is ${fmtM(sn.base_npv, 2, true)}, about ${nf(Math.abs(sn.base_npv) / sn.base_capex * 100, 1)}% of capex, with a median payback of <b>${nf(base.median_payback, 1)} years</b> against a 12-year horizon and a 12% discount rate. Mean IRR is ${pct(base.mean_irr)}. ${posBase ? `${base.npv_positive} of ${base.n} hubs are positive, each by a small amount. The coverage plan at the same budget is still negative (${fmtM(cov8.npv)}). Tariffs and the exchange rate are published values; charger and canopy costs, demand, host share and the discount rate are assumed, so the sign is not secure.` : 'Hubs earn their money back but not the cost of capital.'}</p>
+  ${posBase ? `<div><h3>What turns it negative</h3><p style="margin-bottom:8px">Resulting portfolio NPV when one assumption changes.</p>
+  <ul class="flips bad">${neg.map(r => `<li><span>${esc(r.case)}</span><span>${fmtM(r.npv)}</span></li>`).join('')}</ul></div>
+  <div><h3>What helps most</h3>
+  <ul class="flips">${best.map(r => `<li><span>${esc(r.case)}</span><span>${fmtM(r.npv, 2, true)}</span></li>`).join('')}</ul></div>` : `<div><h3>What flips it positive</h3><p style="margin-bottom:8px">Resulting portfolio NPV when one assumption changes.</p>
   <ul class="flips">${flips.map(r => `<li><span>${esc(r.case)}</span><span>${fmtM(r.npv, 2, true)}</span></li>`).join('')}</ul></div>
   <div><h3>What makes it worse</h3>
-  <ul class="flips bad">${worst.map(r => `<li><span>${esc(r.case)}</span><span>${fmtM(r.npv)}</span></li>`).join('')}</ul></div>
-  <p>The economics are decided by tariffs, capex and the discount rate, not by siting. A realistic route to positive NPV is a mix: a modest price uplift, cheaper chargers and host revenue share closer to zero.</p>
+  <ul class="flips bad">${worst.map(r => `<li><span>${esc(r.case)}</span><span>${fmtM(r.npv)}</span></li>`).join('')}</ul></div>`}
+  <p>The economics are decided by tariffs, capex, demand and the discount rate more than by siting. A model variant that limits each hub to what its chargers can serve without long queues (in the docs, not in this app) gives lower numbers.</p>
   <div><h3>The price of coverage</h3>
   <p>At $8 M, siting for coverage serves ${nf(cov8.served_kwh_day)} kWh/day and reaches ${pct(cov8.pop_cov_after)} of the population, with NPV ${fmtM(cov8.npv)}. Siting for profit serves ${nf(base.served_kwh_day)} kWh/day, reaches ${pct(base.pop_cov_after)}, with NPV ${fmtM(base.npv)}. The gap, ${fmtM(base.npv - cov8.npv)}, is what wider geographic reach costs.</p></div>
   <div><h3>Batteries stay out</h3><p>Every plan has 0 kWh of storage. Under a flat tariff a battery saves nothing, and under an illustrative time-of-use tariff its simple payback is about ${nf(D.or.battery_lp[1].simple_payback_yr, 0)} years.</p></div>
   <div><h3>Build in three phases</h3>
   <div class="phase" role="img" aria-label="Phasing of the 12 million plan">${ph.map(x => `<div style="flex:${x.capex / tot}">${x.sites}</div>`).join('')}</div>
-  <p style="margin-top:8px">The $12 M plan (91 hubs) in three stages: ${ph.map(x => fmtM(x.capex, 1) + ' for ' + x.sites + ' hubs').join(', then ')}. Phase 1 alone serves ${nf(ph[0].served)} kWh/day.</p></div>
-  <div class="note">Demand is a modelled proxy built from population and fleet assumptions, not observed charging sessions. Treat the numbers as a ranking tool, not a forecast.</div>`;
+  <p style="margin-top:8px">The $12 M plan (${ph.reduce((a, x) => a + x.sites, 0)} hubs) in three stages: ${ph.map(x => fmtM(x.capex, 1) + ' for ' + x.sites + ' hubs').join(', then ')}. Phase 1 alone serves ${nf(ph[0].served)} kWh/day.</p></div>
+  <div class="note">Demand is a modelled proxy built from population and fleet assumptions, not observed charging sessions. Charger and canopy costs, host share and the discount rate are assumptions; tariffs and the exchange rate are published values. Treat the numbers as a ranking tool, not a forecast.</div>`;
 }
 
 /* ---------- about ---------- */
@@ -385,19 +393,31 @@ function renderAbout() {
   <p>All nine budgets for both objectives were solved ahead of time. The slider switches between stored solutions.</p>
   <h3>Data sources</h3>
   <ul><li><b>OpenStreetMap via Geofabrik:</b> host sites, parking lots, roads, power lines, substations and existing chargers.</li>
-  <li><b>TomTom EV Search and Traffic Flow:</b> existing chargers, road class and free-flow speed.</li>
+  <li><b>TomTom EV Search and Traffic Flow:</b> existing chargers, road class and free-flow speed${S.data.meta.flow_snapshot ? ' (one snapshot, ' + esc(S.data.meta.flow_snapshot) + ')' : ''}. Sites without TomTom traffic data show n/a.</li>
+  <li><b>Open Charge Map public export:</b> cross-check of the charger list.</li>
   <li><b>WorldPop:</b> population on a 1 km grid.</li><li><b>PVGIS:</b> solar yield per kWp for each site.</li></ul>
   <h3>Demand is a proxy</h3>
-  <p>EV charging demand is modelled from population, a 2030 fleet path (${nf(a.fleet_now)} EVs today) and ${a.kwh_ev_day} kWh per EV per day of public charging. It is a modelled proxy, not measured sessions. Existing chargers are subtracted to get unserved demand.</p>
+  <p>EV charging demand is modelled from population, an assumed fleet path (${nf(a.fleet_now)} EVs in Greater Cairo at the end of 2025, itself 60% of the national count by assumption) and ${a.kwh_ev_day} kWh per EV per day of public charging. It is a modelled proxy, not measured sessions. Existing chargers are subtracted to get unserved demand.</p>
   <h3>Charger tiers</h3>
   <table><tbody>${Object.entries(t).map(([k, x]) => `<tr><td>Tier ${k}</td><td>${tierName(k)}, up to ${x.maxkwp} kWp</td></tr>`).join('')}</tbody></table>
-  <h3>Key assumptions</h3>
+  <h3>Inputs: published or assumed</h3>
   <table><tbody>
-  <tr><td>Exchange rate</td><td>EGP ${a.fx} per USD</td></tr><tr><td>Price, AC / DC</td><td>EGP ${a.price_ac} / ${a.price_dc} per kWh</td></tr>
-  <tr><td>Grid purchase price</td><td>EGP ${a.grid_cost} per kWh</td></tr><tr><td>Solar canopy</td><td>$${a.capex_kwp} per kWp</td></tr>
-  <tr><td>DC charger 60 / 90 kW</td><td>$${nf(a.capex_dc60)} / $${nf(a.capex_dc90)}</td></tr><tr><td>Host revenue share</td><td>${a.host_share * 100}%</td></tr>
-  <tr><td>Discount rate, horizon</td><td>${a.disc * 100}%, ${a.years} years</td></tr><tr><td>Grid emission factor</td><td>${a.ef_grid} kg CO₂ per kWh</td></tr></tbody></table>
-  <h3>Limits</h3><p>Lots marked assumed have no mapped footprint, so canopy size is estimated. Existing-charger counts are a snapshot of two public sources and may miss private or new sites.</p>`;
+  <tr><td>Exchange rate</td><td>EGP ${a.fx} per USD</td><td>published, 30 Nov 2026</td></tr>
+  <tr><td>Retail price, AC / DC</td><td>EGP ${a.price_ac} / ${a.price_dc} per kWh</td><td>published (Infinity, Aug 2026)</td></tr>
+  <tr><td>Supply price to the station</td><td>EGP ${a.grid_cost} per kWh</td><td>published (EgyptERA, April 2026, low voltage)</td></tr>
+  <tr><td>Host tariff for surplus solar</td><td>EGP ${a.host_tariff} per kWh, sold at ${a.host_pv_price * 100}%</td><td>tariff published; the ${a.host_pv_price * 100}% is assumed</td></tr>
+  <tr><td>Grid emission factor</td><td>${a.ef_grid} kg CO₂e per kWh</td><td>published (Ember, Egypt 2025, lifecycle)</td></tr>
+  <tr><td>Solar canopy</td><td>$${a.capex_kwp} per kWp</td><td>assumed</td></tr>
+  <tr><td>DC charger 60 / 90 kW</td><td>$${nf(a.capex_dc60)} / $${nf(a.capex_dc90)}</td><td>assumed</td></tr>
+  <tr><td>AC charger 22 kW</td><td>$${nf(a.capex_ac)}</td><td>assumed</td></tr>
+  <tr><td>Host revenue share</td><td>${a.host_share * 100}%</td><td>assumed</td></tr>
+  <tr><td>Discount rate, horizon</td><td>${a.disc * 100}%, ${a.years} years</td><td>assumed</td></tr>
+  <tr><td>Share of energy on DC</td><td>${a.dc_share * 100}%</td><td>assumed</td></tr>
+  <tr><td>Public charging per EV</td><td>${a.kwh_ev_day} kWh/day</td><td>assumed</td></tr>
+  <tr><td>Fleet growth to 2030</td><td>×7.5 on the end-2025 stock</td><td>assumed</td></tr>
+  <tr><td>Use of existing chargers</td><td>${S.data.meta.exist_util * 100}% of nameplate</td><td>assumed</td></tr>
+  <tr><td>Petrol car emissions</td><td>${a.ice_kg_km} kg CO₂ per km</td><td>assumed (8 l/100 km)</td></tr></tbody></table>
+  <h3>Limits</h3><p>Lots marked assumed have no mapped footprint, so their canopy size rests on an assumed lot area per host type. Host building loads and hourly charging shapes are assumed. Existing-charger counts are a snapshot of three public sources and may miss private or new sites. The full register is in docs/ASSUMPTIONS.md.</p>`;
 }
 function openAbout(o) {
   const d = $('#about'); d.hidden = !o;
