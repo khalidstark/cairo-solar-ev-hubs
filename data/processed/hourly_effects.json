@@ -1,20 +1,20 @@
 {
- "profile_source": "fallback_assumption",
+ "profile_source": "population_surface",
  "ranking": {
   "solar": {
    "F_vs_H": {
-    "spearman": 0.8474518378073512,
-    "top10_overlap": 5,
-    "top25_overlap": 8,
-    "top50_overlap": 18,
-    "top100_overlap": 59
+    "spearman": 0.9268345553382213,
+    "top10_overlap": 4,
+    "top25_overlap": 13,
+    "top50_overlap": 30,
+    "top100_overlap": 80
    },
    "FQ_vs_H": {
-    "spearman": 0.9671036444145776,
-    "top10_overlap": 10,
-    "top25_overlap": 23,
-    "top50_overlap": 41,
-    "top100_overlap": 82
+    "spearman": 0.9273927975711904,
+    "top10_overlap": 7,
+    "top25_overlap": 16,
+    "top50_overlap": 32,
+    "top100_overlap": 77
    },
    "F_vs_FQ": {
     "spearman": 0.8950960603842416,
@@ -26,29 +26,29 @@
    "median_site_npv": {
     "F": -34120.90649297333,
     "FQ": -43110.66362839373,
-    "H": -48994.9677293944
+    "H": -51894.267248721924
    },
    "share_npv_pos": {
     "F": 0.0,
     "FQ": 0.0,
     "H": 0.0
    },
-   "n_sites_best_tier_changes_F_to_H": 11
+   "n_sites_best_tier_changes_F_to_H": 0
   },
   "chargers_only": {
    "F_vs_H": {
-    "spearman": 0.751439837759351,
-    "top10_overlap": 2,
-    "top25_overlap": 5,
-    "top50_overlap": 11,
-    "top100_overlap": 45
+    "spearman": 0.7344504578018312,
+    "top10_overlap": 3,
+    "top25_overlap": 8,
+    "top50_overlap": 21,
+    "top100_overlap": 53
    },
    "FQ_vs_H": {
-    "spearman": 0.751439837759351,
-    "top10_overlap": 2,
-    "top25_overlap": 5,
-    "top50_overlap": 11,
-    "top100_overlap": 45
+    "spearman": 0.7344504578018312,
+    "top10_overlap": 3,
+    "top25_overlap": 8,
+    "top50_overlap": 21,
+    "top100_overlap": 53
    },
    "F_vs_FQ": {
     "spearman": 1.0,
@@ -60,14 +60,14 @@
    "median_site_npv": {
     "F": -10251.34963005408,
     "FQ": -10251.34963005408,
-    "H": -16765.262662611625
+    "H": -24865.291028952648
    },
    "share_npv_pos": {
     "F": 0.062,
     "FQ": 0.062,
-    "H": 0.014
+    "H": 0.0
    },
-   "n_sites_best_tier_changes_F_to_H": 3
+   "n_sites_best_tier_changes_F_to_H": 237
   }
  },
  "queue_cap_kwh_day": {
@@ -77,35 +77,50 @@
    "L": 2596.6836734693875
   },
   "hourly": {
-   "compound": {
-    "S": 191.13520408163262,
-    "M": 705.9948979591836,
-    "L": 2000.8928571428569
+   "cluster0": {
+    "S": 185.10841836734693,
+    "M": 685.3316326530612,
+    "L": 1942.3469387755101
    },
-   "fuel": {
-    "S": 207.49362244897958,
-    "M": 767.9846938775509,
-    "L": 2183.418367346939
+   "cluster1": {
+    "S": 158.41836734693877,
+    "M": 585.4591836734694,
+    "L": 1649.6173469387752
    },
-   "hospital": {
-    "S": 219.54719387755097,
-    "M": 812.7551020408162,
-    "L": 2307.3979591836733
+   "cluster2": {
+    "S": 138.61607142857144,
+    "M": 511.41581632653055,
+    "L": 1442.9846938775509
    },
-   "mall": {
-    "S": 176.4987244897959,
-    "M": 654.3367346938775,
-    "L": 1852.8061224489793
+   "cluster3": {
+    "S": 163.1536989795918,
+    "M": 604.4005102040816,
+    "L": 1711.6071428571427
    },
-   "parking": {
+   "cluster4": {
+    "S": 116.6613520408163,
+    "M": 430.48469387755097,
+    "L": 1215.688775510204
+   },
+   "cluster5": {
+    "S": 186.39987244897958,
+    "M": 687.0535714285713,
+    "L": 1942.3469387755101
+   },
+   "cluster6": {
+    "S": 156.69642857142856,
+    "M": 576.8494897959183,
+    "L": 1628.9540816326528
+   },
+   "cluster7": {
+    "S": 178.2206632653061,
+    "M": 659.5025510204081,
+    "L": 1870.0255102040812
+   },
+   "cluster8": {
     "S": 207.9241071428571,
     "M": 767.9846938775509,
     "L": 2179.974489795918
-   },
-   "university": {
-    "S": 173.05484693877548,
-    "M": 638.8392857142857,
-    "L": 1811.4795918367345
    }
   },
   "deliverable": {
@@ -117,7 +132,7 @@
  "mean_pv_to_ev_share_best_solar": {
   "F": 0.4334558281532088,
   "FQ": 0.4356290041540482,
-  "H": 0.39861785458287546
+  "H": 0.4822193827363658
  },
  "break_even_kwh_day": {
   "fixed_2DC_no_queue": {
@@ -133,29 +148,41 @@
    }
   },
   "queue_sized_hourly": {
-   "compound": {
-    "kwh_day": 700.0,
-    "dc_units": 2
-   },
-   "fuel": {
-    "kwh_day": 700.0,
-    "dc_units": 2
-   },
-   "hospital": {
-    "kwh_day": 700.0,
-    "dc_units": 2
-   },
-   "mall": {
+   "cluster0_peak0.084": {
     "kwh_day": 910.0,
     "dc_units": 3
    },
-   "parking": {
-    "kwh_day": 700.0,
-    "dc_units": 2
-   },
-   "university": {
+   "cluster1_peak0.103": {
     "kwh_day": 910.0,
     "dc_units": 3
+   },
+   "cluster2_peak0.120": {
+    "kwh_day": 910.0,
+    "dc_units": 3
+   },
+   "cluster3_peak0.096": {
+    "kwh_day": 910.0,
+    "dc_units": 3
+   },
+   "cluster4_peak0.143": {
+    "kwh_day": 1110.0,
+    "dc_units": 4
+   },
+   "cluster5_peak0.086": {
+    "kwh_day": 910.0,
+    "dc_units": 3
+   },
+   "cluster6_peak0.105": {
+    "kwh_day": 910.0,
+    "dc_units": 3
+   },
+   "cluster7_peak0.087": {
+    "kwh_day": 910.0,
+    "dc_units": 3
+   },
+   "cluster8_peak0.077": {
+    "kwh_day": 700.0,
+    "dc_units": 2
    }
   }
  },
@@ -173,21 +200,21 @@
    "saving_usd_yr": 5139.355745918901,
    "payback_yr": 12.161057356193036
   },
-  "hospital_hourly|flat 2.2": {
+  "hourly_peakiest_cluster|flat 2.2": {
    "saving_usd_yr": 0.0,
    "payback_yr": null
   },
-  "hospital_hourly|illustrative TOU": {
-   "saving_usd_yr": 5139.355745918826,
-   "payback_yr": 12.161057356193213
+  "hourly_peakiest_cluster|illustrative TOU": {
+   "saving_usd_yr": 5139.355745918858,
+   "payback_yr": 12.161057356193139
   },
-  "compound_hourly|flat 2.2": {
+  "hourly_flattest_cluster|flat 2.2": {
    "saving_usd_yr": 0.0,
    "payback_yr": null
   },
-  "compound_hourly|illustrative TOU": {
-   "saving_usd_yr": 5139.355745918826,
-   "payback_yr": 12.161057356193213
+  "hourly_flattest_cluster|illustrative TOU": {
+   "saving_usd_yr": 5139.355745918901,
+   "payback_yr": 12.161057356193036
   }
  }
 }

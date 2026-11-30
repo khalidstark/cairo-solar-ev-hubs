@@ -66,3 +66,13 @@ MILP gaps are <= 0.9% for F and H and 1.7% for FQ at USD 12 M (time limit). Unde
 
 ## Limits added
 The hourly shapes are assumptions; the M(t)/M/c cap uses DC sessions only (AC ignored, as before); capex of tiers is not re-sized to the queue (tiers S/M/L keep 1/2/4 DC); hub load is still a share of a 3.5 km reach that is not exclusive across hubs; MILP economics stay linear per kWh.
+
+## 8. Update: real population surface replaces the fallback profile (2026-11-30)
+`/Users/khalid/projects/_shared_data/population/READY` now exists. `hourly_demand.py` adapter (`surface_shapes`, `cluster_shapes`) takes each site's arrival shape from the functional unit that contains it (`hourly_demand.parquet`, column `attr` = trip attraction, normalised to sum 1; 97.7% of candidates fall inside a unit, the rest keep the public shape), clusters the shapes into 8 (k-means) and uses them as the hourly profile; `profile_source = population_surface` in the output JSONs. The previous fallback results are kept as `*_fallback.json`. The surface shape is itself partly assumed (README: shape from the TfC OD survey interview time, night hours 0-5 an assumed floor, no counter validation), and it describes people arriving at a place, not EV dwell, so host-specific dwell is no longer in the profile.
+Changes against the fallback numbers (F = original, H = hourly):
+- Queue cap Qmax (kWh/day at 20% worst-hour wait): tier M 430-768 by cluster (fallback 639-813), tier L 1,216-2,180, tier S 117-208; the surface is peakier than the fallback in most units (peak hour 8-14% of the day).
+- Break-even (2-DC chargers-only hub, 12 y, 12%): 910 kWh/day in 7 of 9 clusters, 1,110 in the peakiest (peak 14%), 700 in the flattest; fallback gave 700-910.
+- Ranking vs flat (500 sites, solar): Spearman 0.93 (fallback 0.85), top-10/25/50 overlap 4/13/30 (fallback 5/8/18); chargers-only Spearman 0.73, top-25 overlap 8.
+- Median site NPV (solar): -34 k (F) to -52 k (H) (fallback -49 k); chargers-only -10 k to -25 k (fallback -17 k); share of chargers-only sites with NPV>0: 6.2% to 0% (fallback 1.4%).
+- MILP (USD 8 M, coverage): 58 hubs / 72,801 kWh/day (F) vs 41 hubs / 61,890 (H) (fallback H: 46 / 72,455); re-simulated portfolio NPV -1.14 M vs -2.08 M. F-optimal portfolio re-assigned under H capacities serves 11-13% less than the H-optimal one at USD 2-8 M and 27% less at 12 M (fallback 5-8%, 22%). Profit mode 8 M: H portfolio NPV -1.69 M (F -0.64 M). Gaps <= 1.7% (FQ at 12 M), H <= 0.9%. MILP vs greedy on access-weighted coverage +13 to +26% (H), but 6-7% fewer raw kWh than greedy at USD 2-8 M.
+- Battery LP still USD 0 under the flat tariff and 12.2 y payback under the illustrative ToU, whatever the shape.

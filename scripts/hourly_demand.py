@@ -50,6 +50,23 @@ class PopAdapter:
         if fn is None: raise NotImplementedError("pop_api has no hourly_shape/hourly_profile: adapt PopAdapter.hourly_shape to README.md")
         v = np.asarray(fn(lat, lon), float); return v / v.sum()
 POP = PopAdapter()
+
+# ---- real surface helpers (population_surface); attraction curve = arrivals at destination, the right driver for destination chargers
+_SURF = {}
+def surface_shapes(lat, lon, field="attr"):
+    """(n x 24 shapes summing to 1, unit ids) from the population surface for points; NaN rows where no unit within 300 m. None if surface unavailable."""
+    m = POP.load()
+    if m is None: return None
+    import geopandas as gpd
+    if field not in _SURF:
+        h = m.load_hourly().pivot(index="unit_id", columns="hour", values=field); _SURF[field] = h.div(h.sum(axis=1), axis=0)
+    g = gpd.GeoDataFrame(geometry=gpd.points_from_xy(np.asarray(lon), np.asarray(lat)), crs=4326); uid = m.assign_units(g).values
+    out = np.full((len(uid), 24), np.nan); ok = uid >= 0; out[ok] = _SURF[field].reindex(uid[ok]).values; return out, uid
+def cluster_shapes(S, K=8, seed=0):
+    """k-means the shapes; rows with NaN get the PUBLIC fallback centroid (index K). Returns labels, centroids (K+1 x 24)."""
+    from sklearn.cluster import KMeans
+    ok = ~np.isnan(S).any(1); km = KMeans(K, n_init=5, random_state=seed).fit(S[ok]); lab = np.full(len(S), K); lab[ok] = km.labels_
+    C = np.vstack([km.cluster_centers_ / km.cluster_centers_.sum(1, keepdims=True), PUBLIC]); return lab, C
 def shape_for(host, lat=None, lon=None):
     """24-vector shape (sum 1) for one site. Real surface if available, else FALLBACK mix. Returns (shape, source_label)."""
     try:

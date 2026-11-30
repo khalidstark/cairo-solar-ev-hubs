@@ -19,7 +19,7 @@ P = "data/processed/"; BUD = [2, 5, 8, 12]
 if sys.argv[1] == "summary":
     out = {v: json.load(open(P + f"hourly_milp_{v}.json")) for v in ("F", "FQ", "H")}
     # true (non-linearised) NPV of each selected portfolio: re-simulate each hub at its served load under that variant's economics
-    Zs = pickle.load(open(P + "solutions.pkl", "rb")); Cs = Zs["C"].set_index("cid"); pv_, hod_ = load_pv(); cfo = pd.read_parquet(P + "hourly_options.parquet")
+    CENTS = np.load(P + "hourly_shape_centroids.npy"); Zs = pickle.load(open(P + "solutions.pkl", "rb")); Cs = Zs["C"].set_index("cid"); pv_, hod_ = load_pv(); cfo = pd.read_parquet(P + "hourly_options.parquet")
     import importlib.util; spec = importlib.util.spec_from_file_location("h11", "scripts/11_hourly_effects.py")
     def simh(*a, **k): raise RuntimeError
     for v in out:
@@ -29,7 +29,7 @@ if sys.argv[1] == "summary":
             rows = [op.loc[(s_["cid"], s_["tier"])] for s_ in o["sel"]]; L = np.array([s_["served"] for s_ in o["sel"]]); L = np.maximum(L, 1.0)
             kwp = np.array([r_.kwp for r_ in rows]); bt = np.array([r_.batt for r_ in rows]); host = np.array([r_.host for r_ in rows]); pc = np.array([r_.pcap for r_ in rows]); capq = np.array([r_[f"cap_{v}"] for r_ in rows]); cpx = np.array([r_.capex for r_ in rows]); tv = np.array([r_.tv for r_ in rows])
             ys_ = np.array([Cs.loc[s_["cid"], "pv_kwh_kwp"] for s_ in o["sel"]]) / PV_REF if False else np.array([Cs.loc[s_["cid"], "pv_kwh_kwp"] for s_ in o["sel"]]) / pv_.sum()
-            shp = np.tile(EV_SHAPE, (len(rows), 1)) if v != "H" else np.stack([hd.shape_for(h)[0] for h in host])
+            shp = np.tile(EV_SHAPE, (len(rows), 1)) if v != "H" else np.stack([CENTS[int(r_.cl)] for r_ in rows])
             L2 = np.minimum(L, capq)
             hp = np.stack([HOST_PROF[h] for h in host]); soc = np.zeros(len(L2)); pmax = bt / 2.0; acc = {k: np.zeros(len(L2)) for k in ("ev", "pv_ev", "pv_host", "bat_ev", "bat_host", "grid_ev", "spill")}
             for t in range(8760):
@@ -45,7 +45,7 @@ if sys.argv[1] == "summary":
     sys.exit()
 V = sys.argv[1]
 Z = pickle.load(open(P + "solutions.pkl", "rb")); C = Z["C"]; R = Z["R"]; cells = Z["cells"]    # repo-internal pipeline output
-cf = pd.read_parquet(P + "hourly_options.parquet"); cx = cells[["x", "y"]].values
+cf = pd.read_parquet(P + "hourly_options.parquet"); import os; CENT = np.load(P + "hourly_shape_centroids.npy") if os.path.exists(P + "hourly_shape_centroids.npy") else None; cx = cells[["x", "y"]].values
 sc, cap, Ld = f"score_{V}", f"cap_{V}", f"Ld_{V}"
 d = cf[cf.sf > 0]; opts = d.loc[d.groupby(["cid", "tier"])[sc].idxmax()].reset_index(drop=True)     # best solar option per site x tier, as in 07
 opts["tvd"] = opts.tv / (1 + A["disc"]) ** A["years"]
@@ -93,7 +93,7 @@ def solve(budget, mode, tl=90, gap=0.01):
     # charger count needed for the served load at the queue target (host hourly shape if H, else flat peak shape)
     need = []
     for r_ in sel.itertuples():
-        shp = hd.shape_for(r_.host)[0] if V == "H" else hd.erlang_peak_shape(0.08)
+        shp = CENT[int(r_.cl)] if V == "H" else hd.erlang_peak_shape(0.08)
         need.append(hd.chargers_needed(max(r_.served, 1.0), shp))
     sel["dc_needed"] = need; sel["dc_installed"] = sel.tier.map(lambda t: TIERS[t]["dc"])
     npv_obj = float((sel.unit_margin * sel.served - sel.capex + sel.tvd).sum())     # NPV under this variant's economics at the served loads
