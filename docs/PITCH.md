@@ -7,7 +7,7 @@ Egypt's EV market is tiny but doubling (about 7,900 sold in 2025, ~18,500 licens
 OSM Egypt (17,028 road ways, 950 parking lots, 1,039 malls and supermarkets, 408 hospitals/universities, 4,452 residential areas, 225 substations/plants, 307 power lines); TomTom EV Search (457 stations with connector kW), cross-checked against the Open Charge Map export (254 of 258 points match, 4 added: 464 stations), and TomTom Traffic Flow at 519 candidates (daytime snapshot); WorldPop (20.9 M people, 2,955 cells); PVGIS yield (54 points) and hourly series; Egyptian tariffs, fuel and fleet statistics from cited news. Not obtained: OpenChargeMap (key), Earth Engine building heights, medium-voltage grid, income statistics (proxy used).
 
 ## 3. Method
-1. **Demand proxy.** A gradient-boosting model learns where chargers are from compounds, malls, hospitals, fuel stations, parking area, road class and population (spatial 5-km block CV, **AUC 0.88** versus 0.46 population-only and 0.80 mall+compound). Out-of-fold scores x sqrt(population) give relative EV activity per cell. Scaled to 11,100 EVs now, x7.5 in 2030. Honest limit: it learns where operators *chose* to build; it is a proxy, not observed demand.
+1. **Demand proxy.** A gradient-boosting model learns where chargers are from compounds, malls, hospitals, fuel stations, parking area, road class and population (spatial 5-km block CV, **AUC 0.87** versus 0.45 population-only and 0.79 mall+compound). Out-of-fold scores x sqrt(population) give relative EV activity per cell. Scaled to 11,100 EVs now, x7.5 in 2030. Honest limit: it learns where operators *chose* to build; it is a proxy, not observed demand.
 2. **Competition.** Existing chargers (36.9 MW) are assigned to nearby cells at an assumed 10% utilisation to give unserved demand.
 3. **Candidates**: 1,667 (mall/supermarket 696, parking 313, fuel 203, hospital 198, compound 169, university 88) with features: lot area, distance to grid and main road, TomTom road class, chargers within 1 and 3 km, population within 3 km, PV yield.
 4. **Engineering.** Hourly dispatch for 3 tiers x canopy x battery options on 8,760 h of PVGIS data (PV to EV, then host, then battery).
@@ -35,7 +35,7 @@ Charging-as-a-service margin (about USD 0.055/kWh net), host revenue share 12%, 
 | 0:00-0:45 | Hook | Night-time map of Cairo; 464 charger dots, clustered in a few districts (check the map before recording). "Where will the next 100,000 EVs charge?" |
 | 0:45-1:45 | Problem and market | EV counts, tariff rise, petrol EGP 24; why solar canopy plus battery plus host load. |
 | 1:45-3:15 | Data | Layer-by-layer reveal in the app: roads, grid, parking lots, malls, WorldPop, TomTom flow; real counts on screen. Mention what was NOT available. |
-| 3:15-4:30 | Demand model | Heatmap toggle demand vs unserved; spatial-CV chart (AUC 0.88); honesty slide. |
+| 3:15-4:30 | Demand model | Heatmap toggle demand vs unserved; spatial-CV chart (AUC 0.87); honesty slide. |
 | 4:30-6:00 | Optimiser | Budget slider 0.5 -> 30 M; sites appear; Pareto curve; MILP vs naive (+44% at 8 M); per-site card (kWp, PV MWh, payback). |
 | 6:00-7:15 | Engineering | Hourly dispatch day chart: PV -> EV -> host; battery LP result; Erlang-C charger count. |
 | 7:15-8:45 | Business case | Cash flow, tornado sensitivity, the honest verdict (max-NPV plan +0.3 M on USD 8 M, coverage plan -0.5 M, payback 6-7 y, negative with queue-limited capacity), which sites break even first (hospitals, tier L), what flips it. |
